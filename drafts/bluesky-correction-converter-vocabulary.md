@@ -16,3 +16,8 @@ docs/triple-stores.md
 Why: posts 3mxmjbealgn2m (10-11), 3my7yw66ynh2y (10-19), 3myrn4uuwur2n (10-26)
 and 3n2rqpyn36s25 (11-20) show `p:` terms (10-11 also `actor-owner`, as "the
 converter") and link docs that describe the reference shape.
+
+Pre-checked 2026-11-28 23:28-23:29Z (not posted, not yet due): kb#currentActor
+count in this chamber's projects/ graphs 0; scripts/md2ttl.py on `main` has the
+kb# namespace and the urn:retinue:actor: prefix; the docs link returned 200; the
+author feed showed no later post than 3n3ddyhkz4c27 and no replies or quotes.
