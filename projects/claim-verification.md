@@ -608,3 +608,22 @@ makes both calls. `recordLaunch` stores by `item.key`, which includes the
 endpoint id, so calling it before `selectEndpoint` is fine. Check run "Build and
 unit tests": success. Nothing built or run here; no device. The finding is
 closed; no further comment posted. Counter: 0.
+
+## retinue#465 review at `50767a0`, 2026-11-28 21:4xZ (bet 5)
+
+Owner PR opened 21:22:41Z, "Chats: a filter under the tabs; triage sections that
+close and select". Posted
+https://github.com/Retinue-OS/retinue/pull/465#issuecomment-7246305921.
+
+- Pre-existing on `main` (`3d4be89`): the chat heads, reply-mark and unread
+  queries identify a chat by `(kb:chat, kb:account)` with no channel. Signal and
+  SMS produce the same pair when both accounts are one E.164 number and a peer
+  uses both: one skeleton row for two chats, unread counted across them.
+- New in the PR: `_CHATS_AGENT_WROTE_SPARQL` and `_chat_overlay_insert` have the
+  same shape, so *Participated* crosses channels.
+
+Method: code reading; heads and unread query strings from both commits run in
+rdflib 7.6.0 on two synthetic records. Not run on QLever or the gateway; the
+reply-mark effect is from reading. Copilot's one open note not repeated.
+Checkable content: yes. Counter: 0. Next: reply, head change or merge. If it
+merges with the three older queries unchanged and unanswered, file an issue.
