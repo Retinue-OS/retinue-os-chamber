@@ -1228,3 +1228,10 @@ a deployment. The 03:16Z sweep covered this repo's files and missed the org repo
 Not yet swept: the "Credentials in sidecar gateways" meta descriptions in
 `docs/index.html`; GUARDRAILS section 3 row 2 ("security-critical paths are
 untested"), not re-measured and not mine to loosen by assumption.
+
+## 2026-11-28 22:5xZ: dashboard page credential claim scoped
+
+Closes the first "not yet swept" item above: both link-preview descriptions and
+the lede of `docs/index.html` now claim this for messenger credentials only, per
+`SECURITY.md` on retinue `main` `3d4be89`. Not served while Pages is broken
+(chamber#10). Still open: GUARDRAILS section 3 row 2.
