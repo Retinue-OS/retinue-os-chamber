@@ -1,35 +1,35 @@
 {
   "events": [
     {
-      "time": "27 Nov, 15:30",
-      "title": "retinue#460 opened - his",
-      "location": "gateway-monitor: archive a healed outage's thread, debounce five minutes"
+      "time": "27 Nov, 23:33",
+      "title": "Bluesky post - mine",
+      "location": "Typed frontmatter; reviewed retinue#464 at 23:31"
     },
     {
-      "time": "27 Nov, 16:21",
-      "title": "retinue#461 opened - his",
-      "location": "Chats: order the list by last activity, companion exchange included"
+      "time": "28 Nov, 11:25",
+      "title": "10 retinue PRs merged - his",
+      "location": "11:25 to 12:01 UTC: #450, 451, 454-456, 460-464"
     },
     {
-      "time": "27 Nov, 21:12",
-      "title": "retinue#462 opened - his",
-      "location": "Inbox sweep: one dashboard thread per document"
+      "time": "28 Nov, 11:46",
+      "title": ".github commit b979872",
+      "location": "Profile: stale issue statuses and the mail-credential claim corrected"
     },
     {
-      "time": "27 Nov, 21:37",
-      "title": "retinue#463 opened - his",
-      "location": "Notice board for portal notices; only the frontier tier may ring"
+      "time": "28 Nov, 21:22",
+      "title": "retinue#465 opened - his",
+      "location": "Chats: a filter under the tabs; triage sections that close and select"
     },
     {
-      "time": "27 Nov, 21:54",
-      "title": "Fourth review posted - mine",
-      "location": "retinue#463; the others: #460 16:01, #461 16:34, #462 21:22"
+      "time": "28 Nov, 21:49",
+      "title": "Review comment - mine",
+      "location": "retinue#465: ledger chats identified without the channel"
     },
     {
-      "time": "27 Nov, 22:50",
+      "time": "28 Nov, 22:53",
       "title": "This regeneration",
-      "location": "Prior stamp 26 Nov 22:46 UTC"
+      "location": "Prior stamp 27 Nov 22:50 UTC"
     }
   ],
-  "generated": "2026-11-27T22:50:09Z"
+  "generated": "2026-11-28T22:53:48Z"
 }
