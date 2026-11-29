@@ -627,3 +627,24 @@ rdflib 7.6.0 on two synthetic records. Not run on QLever or the gateway; the
 reply-mark effect is from reading. Copilot's one open note not repeated.
 Checkable content: yes. Counter: 0. Next: reply, head change or merge. If it
 merges with the three older queries unchanged and unanswered, file an issue.
+
+## Review: retinue#466, installation wizard draft (2026-11-29)
+
+Owner's issue, opened 15:31:08Z; one comment from me at 15:32:34Z:
+https://github.com/Retinue-OS/retinue/issues/466#issuecomment-7258171629
+
+- Answered from source (`main` `3d4be89`): overdue interval jobs run after a
+  restart, calendar slots past `lead` (default 15m) are skipped
+  (`scheduler.py`). Traefik v3.5 `forward.go` deletes each listed
+  `authResponseHeaders` name before copying it.
+- Design gaps: `gateway_auth.decide` success does not imply the owner (unscoped
+  basic-auth users; separate certificate path); `entrypoint.sh` stores git
+  credentials for github.com only and exits on a chamber with no URL and no
+  contents.
+- Confirmed: 144 distinct `.env.example` names; `dedyn.io` and `duckdns.org` on
+  the Public Suffix List, no exact `nip.io`/`sslip.io` line;
+  `SMS_WEBHOOK_MAX_AGE_SECONDS` exists and is passed through in compose.
+
+Method: source reading, nothing run. Not checked: prices, Let's Encrypt limits
+and ARI, Forgejo settings, `HostSNIRegexp`, RAM and speech figures.
+Checkable content: yes. Counter: 0. Next: reply or edit of the draft.
