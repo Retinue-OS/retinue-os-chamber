@@ -648,3 +648,10 @@ https://github.com/Retinue-OS/retinue/issues/466#issuecomment-7258171629
 Method: source reading, nothing run. Not checked: prices, Let's Encrypt limits
 and ARI, Forgejo settings, `HostSNIRegexp`, RAM and speech figures.
 Checkable content: yes. Counter: 0. Next: reply or edit of the draft.
+
+## 2026-11-29 16:07Z: chat keying filed as retinue#468
+
+My 11-28 comment on retinue#465 went unanswered and the PR merged. On `main` at
+`cc7bbce` the three older queries and the new agent-participation query still key
+on `(chat, account)` (source reading; the rdflib run was on `3d4be89` and
+`50767a0`). Filed https://github.com/Retinue-OS/retinue/issues/468.
