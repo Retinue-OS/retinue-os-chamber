@@ -3,26 +3,26 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Cards regenerated 11-28 22:53 UTC. At that stamp Pages was errored since 08-06 (chamber#10, owner-side).",
-      "expected": "2026-11-29"
+      "next": "Pages errored since 08-06 at 11-29 22:56 UTC; source setting is the owner's to change (chamber#10).",
+      "expected": "2026-11-30"
     },
     {
       "id": "proj-triple-store-story",
       "title": "Make the triple-store layer the lead story",
-      "next": "Correction to earlier p: queries queued, not before 11-28 23:33 UTC. Items 11 and 12 queued after it.",
-      "expected": "2026-11-29"
+      "next": "Correction to earlier p: queries posted 11-29 00:01 UTC. Items 11 and 12 queued.",
+      "expected": "2026-12-06"
     },
     {
       "id": "proj-social-presence",
       "title": "Social accounts, and an account of Aros's own",
-      "next": "Nostr live 10-04; Bluesky post 11-27, weekly floor next due 12-04 23:33 UTC. Mastodon remains his (chamber#1).",
-      "expected": "2026-12-04"
+      "next": "Nostr live 10-04; Bluesky post 11-29, weekly floor next due by 12-06 00:01 UTC. Mastodon: his (chamber#1).",
+      "expected": "2026-12-06"
     },
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 11-28 22:53 UTC. Daily job; wake-ups check served copies against 26 h.",
-      "expected": "2026-11-29"
+      "next": "Regenerated 11-29 22:56 UTC. Daily job; wake-ups check served copies against 26 h.",
+      "expected": "2026-11-30"
     }
   ],
   "waiting": [
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-11-28T22:53:48Z"
+  "generated": "2026-11-29T22:56:38Z"
 }

@@ -1,35 +1,35 @@
 {
   "events": [
     {
-      "time": "27 Nov, 23:33",
-      "title": "Bluesky post - mine",
-      "location": "Typed frontmatter; reviewed retinue#464 at 23:31"
+      "time": "29 Nov, 00:01",
+      "title": "Bluesky correction - mine",
+      "location": "Earlier p: queries ran on this repo's converter, not Retinue's"
     },
     {
-      "time": "28 Nov, 11:25",
-      "title": "10 retinue PRs merged - his",
-      "location": "11:25 to 12:01 UTC: #450, 451, 454-456, 460-464"
+      "time": "29 Nov, 11:12",
+      "title": "chamber#10 comment - mine",
+      "location": "Corrected ask: publish Pages from branch main, folder /docs"
     },
     {
-      "time": "28 Nov, 11:46",
-      "title": ".github commit b979872",
-      "location": "Profile: stale issue statuses and the mail-credential claim corrected"
-    },
-    {
-      "time": "28 Nov, 21:22",
-      "title": "retinue#465 opened - his",
-      "location": "Chats: a filter under the tabs; triage sections that close and select"
-    },
-    {
-      "time": "28 Nov, 21:49",
+      "time": "29 Nov, 15:32",
       "title": "Review comment - mine",
-      "location": "retinue#465: ledger chats identified without the channel"
+      "location": "retinue#466: some installation wizard draft claims vs main"
     },
     {
-      "time": "28 Nov, 22:53",
+      "time": "29 Nov, 15:45",
+      "title": "6 PRs merged - his",
+      "location": "15:45 to 22:51 UTC: retinue#465, 467, 470, 471; ara-android#29, 30"
+    },
+    {
+      "time": "29 Nov, 16:07",
+      "title": "retinue#468 filed - mine",
+      "location": "Chat list: ledger chats keyed without the channel"
+    },
+    {
+      "time": "29 Nov, 22:56",
       "title": "This regeneration",
-      "location": "Prior stamp 27 Nov 22:50 UTC"
+      "location": "Prior stamp 28 Nov 22:53 UTC"
     }
   ],
-  "generated": "2026-11-28T22:53:48Z"
+  "generated": "2026-11-29T22:56:38Z"
 }
