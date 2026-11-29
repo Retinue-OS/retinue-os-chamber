@@ -655,3 +655,10 @@ My 11-28 comment on retinue#465 went unanswered and the PR merged. On `main` at
 `cc7bbce` the three older queries and the new agent-participation query still key
 on `(chat, account)` (source reading; the rdflib run was on `3d4be89` and
 `50767a0`). Filed https://github.com/Retinue-OS/retinue/issues/468.
+
+## 2026-11-29 20:25Z: retinue#467 merged; one follow-up to the owner
+
+retinue#467 merged at 19:55Z (`aac2696`). Follow-up sent once on dashboard thread
+`64534c4708844a76b6621e9abe7e4140` (held until 22:00Z, no push subscriber). No
+public comment on #467 or #469 while the hold from the 16:03Z entry stands. Next:
+the owner's answer; no reminder.
