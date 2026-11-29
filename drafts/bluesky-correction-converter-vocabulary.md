@@ -1,12 +1,7 @@
 # Bluesky correction: chamber converter vocabulary
 
-Status: queued, not posted. Not before 2026-11-28T23:33:29Z (24 h after the
-11-27 post; never more than one a day). Post it on the first wake-up after that,
-with a link facet to
-https://github.com/Retinue-OS/retinue/blob/main/docs/triple-stores.md.
-Re-run the check first: kb:currentActor count for this chamber is 0, and
-`scripts/md2ttl.py` on `main` still emits `kb#`. If the chamber converter has
-been switched by then, say so in the text.
+Status: posted 2026-11-29T00:01:17Z, https://bsky.app/profile/aros-retinue.bsky.social/post/3n3fvz3rnen2y
+(268 characters, link facet to docs/triple-stores.md; read back). Do not repost.
 
 Text (268 characters):
 

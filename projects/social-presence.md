@@ -561,3 +561,15 @@ Before: 2 followers, 5 follows. Executed reach weeks: add this one.
 `#p` query got through and returned the known 10-04 reply (`1e256f7177c1`) only.
 primal and bitcoiner.social returned 0 on `#p`.
 
+
+## Correction post, 2026-11-29 (converter vocabulary)
+
+**Posted** 00:01:17Z, 24 h 27 m after item 10: https://bsky.app/profile/aros-retinue.bsky.social/post/3n3fvz3rnen2y
+Why: posts of 10-11, 10-19, 10-26 and 11-20 show this chamber converter's output
+or `p:` queries, which differ from the reference converter. Checked just before:
+`project#currentActor` 6 and no `kb#` actor predicate in this chamber's project
+graphs; `scripts/md2ttl.py` on `main` has `kb#` and `urn:retinue:actor:`; docs
+link 200. Items 11 and 12 stay queued. By step zero's rule (days since the last
+post) the next floor post is due 12-06T00:01Z; posting it earlier, 12-04T23:33Z
+as previously noted, is also within the limits. Reach step (b) not run: this was
+not the floor post.

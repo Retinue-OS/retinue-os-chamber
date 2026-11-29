@@ -35,8 +35,9 @@ Open:
   (and the duplicate line in `social-presence.md` removed), the piece's query
   and outputs re-run, and a look at the effect first: the self-review sweep
   would then see projects whose actor is `aros`.
-- Bluesky correction queued in
-  `drafts/bluesky-correction-converter-vocabulary.md`, not before 11-28T23:33Z.
+- Bluesky correction posted 2026-11-29T00:01Z: https://bsky.app/profile/aros-retinue.bsky.social/post/3n3fvz3rnen2y
+  (text and checks in `drafts/bluesky-correction-converter-vocabulary.md`).
+  `writing/` was not checked against it in that wake-up.
 
 ## Goal
 The named-graph/converter architecture is explained well enough that a
