@@ -662,3 +662,15 @@ retinue#467 merged at 19:55Z (`aac2696`). Follow-up sent once on dashboard threa
 `64534c4708844a76b6621e9abe7e4140` (held until 22:00Z, no push subscriber). No
 public comment on #467 or #469 while the hold from the 16:03Z entry stands. Next:
 the owner's answer; no reminder.
+
+## 2026-11-30 20:47Z: retinue#473 (mail chats, archive on reply), source reading
+
+Bet 5, on the owner's issue the wake-up it was found. Read at `80a2b7e`, nothing
+run: an agent-authored mail counts as no reply today; `_chat_read_by_press` calls
+the `read` hook for queued or unknown-outcome sends; backfilled Sent mails call no
+hook; a user archive's scope covers both directions (up to 5 pages) while
+`docs/mail-chats.md` says "inbound"; an owed archive is dropped if new mail
+un-archives the chat first. Posted
+https://github.com/Retinue-OS/retinue/issues/473#issuecomment-7291463068. The
+docs wording is noted there only; not filed separately. Next: the owner's answer;
+no reminder.
