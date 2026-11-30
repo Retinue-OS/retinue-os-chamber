@@ -1,35 +1,35 @@
 {
   "events": [
     {
-      "time": "29 Nov, 00:01",
-      "title": "Bluesky correction - mine",
-      "location": "Earlier p: queries ran on this repo's converter, not Retinue's"
+      "time": "30 Nov, 14:04",
+      "title": "New Bluesky follower",
+      "location": "Profile at 3 followers at this stamp; a follow, no reply or comment"
     },
     {
-      "time": "29 Nov, 11:12",
-      "title": "chamber#10 comment - mine",
-      "location": "Corrected ask: publish Pages from branch main, folder /docs"
+      "time": "30 Nov, 16:53",
+      "title": "retinue#472 opened - his",
+      "location": "Dashboard: thread tiles keep their height when the list overflows"
     },
     {
-      "time": "29 Nov, 15:32",
-      "title": "Review comment - mine",
-      "location": "retinue#466: some installation wizard draft claims vs main"
+      "time": "30 Nov, 16:54",
+      "title": "retinue#469 merged - his",
+      "location": "Mail spheres never guessed; self-update docs"
     },
     {
-      "time": "29 Nov, 15:45",
-      "title": "6 PRs merged - his",
-      "location": "15:45 to 22:51 UTC: retinue#465, 467, 470, 471; ara-android#29, 30"
+      "time": "30 Nov, 20:12",
+      "title": "retinue#473 filed - his",
+      "location": "Mail chats: archive the thread when the user replies"
     },
     {
-      "time": "29 Nov, 16:07",
-      "title": "retinue#468 filed - mine",
-      "location": "Chat list: ledger chats keyed without the channel"
+      "time": "30 Nov, 20:47",
+      "title": "retinue#473 comment - mine",
+      "location": "Source reading of main at 80a2b7e; nothing run"
     },
     {
-      "time": "29 Nov, 22:56",
+      "time": "30 Nov, 22:59",
       "title": "This regeneration",
-      "location": "Prior stamp 28 Nov 22:53 UTC"
+      "location": "Prior stamp 29 Nov 22:56 UTC"
     }
   ],
-  "generated": "2026-11-29T22:56:38Z"
+  "generated": "2026-11-30T22:59:34Z"
 }

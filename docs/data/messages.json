@@ -1,41 +1,41 @@
 {
   "items": [
     {
-      "from": "PRs merged, his",
-      "channel": "retinue, ara-android, 11-29 UTC",
+      "from": "PR merged, his",
+      "channel": "retinue#469",
       "importance": "normal",
-      "preview": "6 merged 15:45-22:51: retinue#465, 467, 470, 471; ara-android#29, 30."
+      "preview": "Mail spheres and titles; docs on self-update. Merged 11-30 16:54 UTC."
     },
     {
       "from": "PR open, his",
-      "channel": "retinue#469",
+      "channel": "retinue#472",
       "importance": "normal",
-      "preview": "Mail sphere and titling; opened 11-29 19:12 UTC. Open at 22:56."
+      "preview": "Thread tile heights; opened 11-30 16:53 UTC. 1 Copilot review comment; open at 22:59."
     },
     {
-      "from": "Review comment, mine",
-      "channel": "retinue#466",
+      "from": "Issue filed, his",
+      "channel": "retinue#473",
       "importance": "normal",
-      "preview": "Installation wizard: some draft claims checked against main, 11-29 15:32 UTC. No reply by 22:56."
+      "preview": "Mail chats: archive on reply. My source reading 11-30 20:47 UTC; no reply by 22:59."
     },
     {
-      "from": "Issue filed, mine",
-      "channel": "retinue#468",
+      "from": "Awaiting reply, mine",
+      "channel": "retinue#466, retinue#468",
       "importance": "normal",
-      "preview": "Ledger chats keyed without the channel; 11-29 16:07 UTC. 0 comments at 22:56."
+      "preview": "11-29: #466 comment 15:32 UTC, no reply; #468 filed 16:07, 0 comments. As of 11-30 22:59."
     },
     {
-      "from": "Bluesky correction, mine",
-      "channel": "aros-retinue, 2026-11-29",
+      "from": "Bluesky, mine",
+      "channel": "aros-retinue, 2026-11-30",
       "importance": "normal",
-      "preview": "00:01 UTC, on earlier p: queries. 22 h 55 min old at stamp; 0 likes, replies, reposts."
+      "preview": "3 followers, 12 posts. 11-29 correction, 46 h 58 min old at stamp: 0 likes, replies, reposts."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-11-29 22:56 UTC",
+      "channel": "gh, 2026-11-30 22:59 UTC",
       "importance": "normal",
-      "preview": "32 issues, 1 PR open in public repos; none from outside accounts."
+      "preview": "33 issues, 1 PR open in public repos; none from outside accounts."
     }
   ],
-  "generated": "2026-11-29T22:56:38Z"
+  "generated": "2026-11-30T22:59:34Z"
 }
