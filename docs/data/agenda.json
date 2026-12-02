@@ -1,30 +1,25 @@
 {
   "events": [
     {
-      "time": "30 Nov, 14:04",
-      "title": "New Bluesky follower",
-      "location": "Profile at 3 followers at this stamp; a follow, no reply or comment"
-    },
-    {
-      "time": "30 Nov, 20:47",
-      "title": "retinue#473 comment - mine",
-      "location": "Source reading of main at 80a2b7e; nothing run"
-    },
-    {
-      "time": "30 Nov, 23:46",
-      "title": "ara-android#31 opened - his",
-      "location": "Health Connect: a silent sync per sent message"
-    },
-    {
       "time": "1 Dec, 15:44",
       "title": "retinue#474 opened - his",
       "location": "Health Connect sync with every dashboard message"
     },
     {
-      "time": "1 Dec, 23:02",
+      "time": "2 Dec, 04:45",
+      "title": "retinue#475 opened - bot",
+      "location": "Claude Code version bump, opened by github-actions"
+    },
+    {
+      "time": "2 Dec, 11:59",
+      "title": "retinue#476 opened - his",
+      "location": "Sends pages no longer wait on a hanging IMAP server"
+    },
+    {
+      "time": "2 Dec, 23:04",
       "title": "This regeneration",
-      "location": "Prior stamp 30 Nov 22:59 UTC"
+      "location": "Prior stamp 1 Dec 23:02 UTC"
     }
   ],
-  "generated": "2026-12-01T23:02:00Z"
+  "generated": "2026-12-02T23:04:00Z"
 }

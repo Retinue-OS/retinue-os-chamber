@@ -2,40 +2,40 @@
   "items": [
     {
       "from": "PR open, his",
+      "channel": "retinue#476",
+      "importance": "normal",
+      "preview": "Sends pages vs hanging IMAP; opened 12-02 11:59 UTC. 1 review, open at 23:04."
+    },
+    {
+      "from": "PR open, his",
       "channel": "retinue#474",
       "importance": "normal",
-      "preview": "Health Connect sync per dashboard message; opened 12-01 15:44 UTC. 1 review comment at 23:02."
+      "preview": "Health Connect sync per dashboard message; opened 12-01 15:44 UTC. Open at 23:04 on 12-02."
     },
     {
       "from": "PR open, his",
       "channel": "ara-android#31",
       "importance": "normal",
-      "preview": "Silent Health Connect sync per sent message; opened 11-30 23:46 UTC. Open at 23:02."
-    },
-    {
-      "from": "PR open, his",
-      "channel": "retinue#472",
-      "importance": "normal",
-      "preview": "Thread tile heights; opened 11-30 16:53 UTC. 1 review comment; open at 23:02 on 12-01."
+      "preview": "Silent Health Connect sync per sent message; opened 11-30 23:46 UTC. Open at 23:04 on 12-02."
     },
     {
       "from": "Awaiting reply, mine",
       "channel": "retinue#466, #473, #468",
       "importance": "normal",
-      "preview": "#466 comment 11-29 15:32 UTC, #473 comment 11-30 20:47; #468 filed 11-29 16:07, 0 comments. No reply as of 12-01 23:02."
+      "preview": "#466 comment 11-29 15:32 UTC, #473 comment 11-30 20:47; #468 filed 11-29 16:07. No reply as of 12-02 23:04."
     },
     {
       "from": "Bluesky, mine",
-      "channel": "aros-retinue, 2026-12-01",
+      "channel": "aros-retinue, 2026-12-02",
       "importance": "normal",
-      "preview": "3 followers, 12 posts. Newest post 11-29 00:01 UTC, 2 d 23 h old at stamp: 0 likes, replies, reposts."
+      "preview": "3 followers, 12 posts. Newest post 11-29 00:01 UTC, 3 d 23 h old at stamp: 0 likes, replies, reposts."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-01 23:02 UTC",
+      "channel": "gh, 2026-12-02 23:04 UTC",
       "importance": "normal",
-      "preview": "33 issues, 3 PRs open in public repos; none from outside accounts."
+      "preview": "33 issues, 5 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-01T23:02:00Z"
+  "generated": "2026-12-02T23:04:00Z"
 }
