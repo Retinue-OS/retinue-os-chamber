@@ -3,13 +3,13 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06 at 12-02 23:04 UTC; source setting is the owner's to change (chamber#10).",
-      "expected": "2026-12-03"
+      "next": "Pages errored since 08-06, as of 12-03 23:07 UTC; source setting is the owner's to change (chamber#10).",
+      "expected": "2026-12-04"
     },
     {
       "id": "proj-triple-store-story",
       "title": "Make the triple-store layer the lead story",
-      "next": "Correction to earlier p: queries posted 11-29 00:01 UTC. Items 11 and 12 queued.",
+      "next": "Bluesky correction on p: queries posted 11-29 00:01 UTC. Items 11 and 12 queued.",
       "expected": "2026-12-06"
     },
     {
@@ -21,8 +21,8 @@
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-02 23:04 UTC. Daily job; wake-ups check served copies against 26 h.",
-      "expected": "2026-12-03"
+      "next": "Regenerated 12-03 23:07 UTC. Daily job; wake-ups check served copies against 26 h.",
+      "expected": "2026-12-04"
     }
   ],
   "waiting": [
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-02T23:04:00Z"
+  "generated": "2026-12-03T23:07:00Z"
 }

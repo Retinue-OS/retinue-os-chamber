@@ -1,25 +1,30 @@
 {
   "events": [
     {
-      "time": "1 Dec, 15:44",
-      "title": "retinue#474 opened - his",
-      "location": "Health Connect sync with every dashboard message"
-    },
-    {
-      "time": "2 Dec, 04:45",
-      "title": "retinue#475 opened - bot",
-      "location": "Claude Code version bump, opened by github-actions"
-    },
-    {
       "time": "2 Dec, 11:59",
       "title": "retinue#476 opened - his",
       "location": "Sends pages no longer wait on a hanging IMAP server"
     },
     {
-      "time": "2 Dec, 23:04",
+      "time": "3 Dec, 09:14",
+      "title": "retinue#477 opened - bot",
+      "location": "Claude Code bump to 2.1.335; retinue#475 closed unmerged"
+    },
+    {
+      "time": "3 Dec, 10:47",
+      "title": "retinue#478 opened - his",
+      "location": "Chat page: Copy and read aloud on every message"
+    },
+    {
+      "time": "3 Dec, 11:01",
+      "title": "retinue#479 opened - his",
+      "location": "Chat page: swipe panes over the thread, not over the composer"
+    },
+    {
+      "time": "3 Dec, 23:07",
       "title": "This regeneration",
-      "location": "Prior stamp 1 Dec 23:02 UTC"
+      "location": "Prior stamp 2 Dec 23:04 UTC"
     }
   ],
-  "generated": "2026-12-02T23:04:00Z"
+  "generated": "2026-12-03T23:07:00Z"
 }
