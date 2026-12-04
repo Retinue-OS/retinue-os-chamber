@@ -674,3 +674,16 @@ un-archives the chat first. Posted
 https://github.com/Retinue-OS/retinue/issues/473#issuecomment-7291463068. The
 docs wording is noted there only; not filed separately. Next: the owner's answer;
 no reminder.
+
+## Review: retinue#466, bootstrapper decisions (2026-12-04)
+
+The owner's comment of 19:53:03Z replaces parts of the wizard design. Posted
+https://github.com/Retinue-OS/retinue/issues/466#issuecomment-7423061987
+
+- Root-only Unix socket against the line's non-root `sudo` branch: OpenSSH
+  `V_9_9_P1` drops to the login user in `privsep_postauth`, and that process
+  makes the forward's connection. I infer permission denied.
+- `$(uname -m)` gives `armv7l` on 32-bit ARMv7; the text names `armv7` builds.
+
+Method: reading, nothing run (neither the forward nor an ARM host). Checkable
+content: yes. Counter: 0. Next: reply or edit; no reminder.
