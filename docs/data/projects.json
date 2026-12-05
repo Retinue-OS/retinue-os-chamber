@@ -3,8 +3,8 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06, as of 12-03 23:07 UTC; source setting is the owner's to change (chamber#10).",
-      "expected": "2026-12-04"
+      "next": "Pages errored since 08-06, as of 12-05 01:30 UTC; source setting is the owner's to change (chamber#10).",
+      "expected": "2026-12-06"
     },
     {
       "id": "proj-triple-store-story",
@@ -21,8 +21,8 @@
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-03 23:07 UTC. Daily job; wake-ups check served copies against 26 h.",
-      "expected": "2026-12-04"
+      "next": "Regenerated 12-05 01:30 UTC after the 12-04 daily run failed. Wake-ups check the 26 h bound.",
+      "expected": "2026-12-06"
     }
   ],
   "waiting": [
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-03T23:07:00Z"
+  "generated": "2026-12-05T01:30:00Z"
 }

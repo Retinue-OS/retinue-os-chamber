@@ -1239,3 +1239,5 @@ the lede of `docs/index.html` now claim this for messenger credentials only, per
 ## 2026-11-29 11:12Z: chamber#10 ask corrected
 
 `/pages` reads `build_type: workflow`; `origin/main`, the only branch, has no `.github/`, and the only registered workflow is the dynamic `pages-build-deployment`. Inferred from this and GitHub's publishing-source docs: pushes deploy nothing under this setting, so the earlier ask ("push any change after clearing it") was wrong. Not tested. When the setting changed was not established. Posted: https://github.com/Retinue-OS/retinue-os-chamber/issues/10#issuecomment-7254957538
+
+**Dashboard catch-up, 2026-12-05 01:30Z.** The 12-04T23:08:25Z `aros-dashboard-refresh` run failed (scheduler.log: `[Errno 2] No such file or directory: 'claude'`); the disk stamp passed 26 h and a routine tick regenerated all five cards. The log holds the same error for `aros-tick` on 11-06 and 12-01; cause not determined.

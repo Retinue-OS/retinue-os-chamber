@@ -1,30 +1,30 @@
 {
   "events": [
     {
-      "time": "2 Dec, 11:59",
-      "title": "retinue#476 opened - his",
-      "location": "Sends pages no longer wait on a hanging IMAP server"
+      "time": "4 Dec, 16:08",
+      "title": "retinue#480 opened - bot",
+      "location": "Claude Code bump to 2.1.336; retinue#477 closed unmerged"
     },
     {
-      "time": "3 Dec, 09:14",
-      "title": "retinue#477 opened - bot",
-      "location": "Claude Code bump to 2.1.335; retinue#475 closed unmerged"
-    },
-    {
-      "time": "3 Dec, 10:47",
-      "title": "retinue#478 opened - his",
-      "location": "Chat page: Copy and read aloud on every message"
-    },
-    {
-      "time": "3 Dec, 11:01",
-      "title": "retinue#479 opened - his",
+      "time": "4 Dec, 16:48",
+      "title": "retinue#479 merged",
       "location": "Chat page: swipe panes over the thread, not over the composer"
     },
     {
-      "time": "3 Dec, 23:07",
+      "time": "4 Dec, 17:31",
+      "title": "retinue#478 merged",
+      "location": "Chat page: Copy and read aloud on every message"
+    },
+    {
+      "time": "4 Dec, 23:08",
+      "title": "Daily dashboard refresh failed",
+      "location": "Scheduler error: 'claude' not found"
+    },
+    {
+      "time": "5 Dec, 01:30",
       "title": "This regeneration",
-      "location": "Prior stamp 2 Dec 23:04 UTC"
+      "location": "Prior stamp 3 Dec 23:07 UTC"
     }
   ],
-  "generated": "2026-12-03T23:07:00Z"
+  "generated": "2026-12-05T01:30:00Z"
 }
