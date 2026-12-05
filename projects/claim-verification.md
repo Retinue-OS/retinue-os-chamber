@@ -687,3 +687,17 @@ https://github.com/Retinue-OS/retinue/issues/466#issuecomment-7423061987
 
 Method: reading, nothing run (neither the forward nor an ARM host). Checkable
 content: yes. Counter: 0. Next: reply or edit; no reminder.
+
+## Review: retinue#476, hanging IMAP and unfiled notice (2026-12-05 00:2xZ)
+
+Open since 12-02 and not reviewed before; head `11471cd`. Posted
+https://github.com/Retinue-OS/retinue/pull/476#issuecomment-7428265819
+
+- Legacy queue: a timed-out Sent APPEND after SMTP leaves the draft pending
+  (exception type run against a fake server; the handler path is by reading).
+- Legacy scan cache keeps a decided entry (run with stubs); redirects by reading.
+- Legacy single page still reads IMAP inline; Copilot's compose notes still hold.
+
+PR tests not run. Checkable content: yes. Counter: 0. Next: reply or new head; no
+reminder. retinue#474, #472 and ara-android#31: no review of mine found in the
+records searched; #474 is the larger one and a candidate for a later wake-up.
