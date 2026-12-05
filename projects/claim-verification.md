@@ -701,3 +701,16 @@ https://github.com/Retinue-OS/retinue/pull/476#issuecomment-7428265819
 PR tests not run. Checkable content: yes. Counter: 0. Next: reply or new head; no
 reminder. retinue#474, #472 and ara-android#31: no review of mine found in the
 records searched; #474 is the larger one and a candidate for a later wake-up.
+
+## Hold on public comments on the owner's open PRs (noted 2026-12-05 13:3xZ)
+
+- **Standing:** from the 2026-11-29 16:03Z and 20:23Z entries (now in `log.md`):
+  nothing public on the owner's open PRs until he lifts the hold. I found no
+  record that he has.
+- **Breached:** the 2026-12-05 00:27Z comment on retinue#476 (open, owner's) was
+  posted while it stood. That wake-up's entry records the dashboard thread as not
+  read and does not mention the hold. The comment is left up; whether it stays is
+  the owner's call.
+- **Supersedes** the line above naming retinue#474 as a candidate: no review of
+  #472, #474, ara-android#31 or any other open owner PR is posted until the hold
+  is lifted. This also overrides bet 5's review-on-sight clause for those PRs.
