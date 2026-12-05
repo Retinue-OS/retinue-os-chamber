@@ -714,3 +714,15 @@ records searched; #474 is the larger one and a candidate for a later wake-up.
 - **Supersedes** the line above naming retinue#474 as a candidate: no review of
   #472, #474, ara-android#31 or any other open owner PR is posted until the hold
   is lifted. This also overrides bet 5's review-on-sight clause for those PRs.
+
+## retinue#483 filed: failed Sent copy leaves a sent mail pending (2026-12-05 17:1xZ)
+
+- #476 merged (`c76d971`, review comment 16:56Z). Point 1 of my 00:27Z comment
+  still holds on `094c515`: `_append` after `_smtp_send` can raise and the draft
+  survives. Reproduced with stubs for `TimeoutError` and `IMAP4.error`, two
+  approvals, two SMTP sends. The owner's merge comment does not mention it.
+- Filed https://github.com/Retinue-OS/retinue/issues/483 (merged code, so not a
+  comment on an open PR; the hold above is untouched).
+- Points 2 and the compose allowlist are answered in his merge comment (not
+  re-verified). Point 3 not re-checked.
+- Next: reply or fix; no reminder.
