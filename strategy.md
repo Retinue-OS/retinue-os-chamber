@@ -791,6 +791,9 @@ open — not on 2026-07-18.
    W14, W15; W12 and W13 lapsed). Earliest possible exit **2027-01-14** (W22),
    superseding 2026-12-31.
 
+   *Count recomputed 2026-12-06.* Compliant weeks: 8 of 13 (adds W16, W17).
+   Earliest possible exit **2027-01-14** (W22), unchanged.
+
    *Rationale corrected, cycle 196.* This bet used to read "clear bot-labelling
    norms" for both platforms. Measured from primary sources 2026-07-26: Bluesky
    has **no** bot-labelling convention — neither its Community Guidelines
