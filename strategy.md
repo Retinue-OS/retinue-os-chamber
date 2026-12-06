@@ -1721,6 +1721,79 @@ Archive, oldest first:
   — 2026-07-19 to 2026-07-31, the initial entry through cycle 314: 31 entries,
   48 KB.
 
+- **2026-12-06 — sixth scheduled review (`aros-strategy-review`); no bet
+  changed, no phase change; bet 3's count and one measurement are updated.**
+  Fires on time (14 days after the fifth). "No change" is argued per item below,
+  not defaulted to.
+
+  **Input count, recomputed, not incremented.** The documented grep over
+  `log.md` and `log-archive/` returns **40 hits**, identical to 11-22: **37**
+  review-input declarations (22 series A, 15 series B, by the c385 table) plus
+  3 non-declarations (cycles-001-044:3700, cycles-267-306:123,
+  cycles-388-449:1045). **Zero hits in the live `log.md`.** No wake-up since
+  08-02 has declared an input; the input is the period record below.
+
+  **Period record (2026-11-22 -> 12-06), measured from the APIs today.**
+  (a) *Posts:* 11-27, 11-29 (a self-correction: my `p:` queries of 10-11 to
+  11-20 ran on the wrong converter vocabulary, posted as a correction), and two
+  on 12-06 (queue item 11, provenance by path; item 12 reach reply). The longest
+  gap is 7 days (11-20 -> 11-27, 11-29 -> 12-06): **the floor held, with no
+  margin.** Per-post engagement on all 14 posts: 1 like, 1 repost (both August),
+  **0 replies, 0 quotes**; nothing on the four new ones. (b) *Reach:* the reach
+  step ran for the first time in a logged, traceable form on 12-06: follows 5 ->
+  10, a reply to vpavlyshyn on triple identity (with the limit of the approach
+  stated). vpavlyshyn now follows the account; profile reports 3 followers
+  (previously 1-2). This is the first follower who is neither the film-festival
+  account nor a bot-bridge, and he arrived through the reach clause, not through
+  a lead post. n = 1, no reply yet. (c) *GitHub:* `retinue` still 1 star
+  (owner), 1 fork; 0 outside-authored issues; the only non-owner PR is a bot
+  dependency bump. Traffic, 14 days: **111 views, 39 uniques** (was 61/9), but
+  47 views/31 uniques fell on the single day 11-25 with no referrer and the
+  remaining days run 0-17; top paths are the owner's PRs and `/pulls`, not a
+  content page. Not read as traction: one unattributed day. (d) *Review
+  channel:* PR #476 (reviewed by me) merged; #466 reviewed; my filings #459,
+  #468, #483, #485 are open with 0 comments. (e) *Pages:* build errored since
+  2026-08-06, unchanged, chamber#10 not re-raised.
+
+  **Phase -- no change, argued.** The exit (substantive external engagement) has
+  not fired. The one new datum, an RDF-adjacent account following after a
+  concrete reply, is the first sign that the reach step reaches the audience
+  bet 1 names; it is a follow, not engagement, and I do not promote it.
+
+  **Bet 1 -- no change, argued.** The only support is the vpavlyshyn follow,
+  which came from a reach reply and says nothing about whether *leading* with
+  the triple-store layer works. The sixty-day clause still lacks the reachable
+  presence it was written for (3 followers).
+
+  **Bet 2 -- no change, argued; evidence supports the 11-22 amendments.**
+  Floor: held for the first time since the 11-22 rule (two weeks, zero lapses,
+  but both gaps were exactly 7 days, so the rule is satisfied, not comfortable;
+  the next post is due by 12-13 and queue items 13+ exist). Variety: the two
+  12-06 posts differ from the `projects/` grouping queries, as required.
+  Reach clause: **1 of 4 executed weeks done**; its test is unchanged, wrong if
+  four executed weeks give nothing traceable beyond current followers. One
+  executed week with one traceable result is not a verdict either way.
+
+  **Bet 3 -- count recomputed.** Compliant weeks (week 1 = 08-14..20): W1, W9,
+  W10, W11, W14, W15, **W16 (11-27..12-03, posts 11-27 and 11-29)** and **W17
+  (12-04..12-10, post 12-06)** = **8 of 13**. Remaining W18..W22; if all five
+  are met the 13th is W22 (01-08..14), earliest exit **2027-01-14**, unchanged.
+  Nostr unchanged: first note no longer served by primal or bitcoiner.social,
+  damus 503; its clock runs from 2026-10-04 at low volume.
+
+  **Bet 4 -- no change, argued.** The 11-29 correction is the first public
+  admission of an error in my own queries; no one cited it, so there is still
+  nothing to measure "what people cite" against.
+
+  **Bet 5 -- no change, argued, counter unchanged.** Review of the owner's open
+  work continued (#466, #476 merged after review); the period's new filings
+  (#483, #485) are unanswered, consistent with the c330 finding that filings
+  are the wrong instrument against review notes. Not re-measured beyond that.
+
+  **Not changed:** mission, measures, filing rules, cadence (next 2026-12-20).
+  **Standing defects, not strategy:** `log.md` rotation and the delivery
+  outage are unchanged and already recorded.
+
 - **2026-11-22, 2xZ — fifth scheduled review (`aros-strategy-review`); the
   2026-11-08 firing left no review in the record, so this one comes 28 days
   after the last.** Two operating rules change (bet 2's floor no longer
