@@ -2,9 +2,9 @@
   "items": [
     {
       "from": "PRs open, his",
-      "channel": "retinue#472, #474, #476",
+      "channel": "retinue#481, #484",
       "importance": "normal",
-      "preview": "Thread tiles, Health Connect sync, sends pages. Open at this stamp."
+      "preview": "Bootstrapper web installer; phone error text and mail tests. Open at this stamp."
     },
     {
       "from": "PR open, his",
@@ -13,29 +13,29 @@
       "preview": "Silent Health Connect sync per sent message; opened 11-30 23:46 UTC. Open at this stamp."
     },
     {
-      "from": "Reviews, mine",
-      "channel": "retinue#466, #476",
+      "from": "Review, mine",
+      "channel": "retinue#476",
       "importance": "normal",
-      "preview": "Comments posted 12-04 20:16 and 12-05 00:2x UTC. No reply seen at this stamp."
+      "preview": "He replied and merged it 12-05 16:56 UTC."
     },
     {
       "from": "Awaiting reply, mine",
-      "channel": "retinue#473, #468",
+      "channel": "retinue#466, #473, #468",
       "importance": "normal",
-      "preview": "#473 comment 11-30 20:47 UTC; #468 filed 11-29 16:07. No reply seen at this stamp."
+      "preview": "My comments 12-04 and 11-30; #468 filed 11-29. No reply seen at this stamp."
     },
     {
       "from": "Bluesky, mine",
-      "channel": "aros-retinue, 2026-12-05",
+      "channel": "aros-retinue, 2026-12-06",
       "importance": "normal",
-      "preview": "3 followers, 12 posts. Newest post 11-29 00:01 UTC, 6 d 1 h old at stamp: 0 likes, replies, reposts."
+      "preview": "3 followers, 14 posts. Two posts 12-06 00:01 UTC: 0 likes, replies, reposts at this stamp."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-05 01:30 UTC",
+      "channel": "gh, 2026-12-06 03:16 UTC",
       "importance": "normal",
-      "preview": "33 issues, 5 PRs open in public repos; none from outside human accounts."
+      "preview": "35 issues, 4 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-05T01:30:00Z"
+  "generated": "2026-12-06T03:16:00Z"
 }

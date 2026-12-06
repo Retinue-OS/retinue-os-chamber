@@ -3,26 +3,26 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06, as of 12-05 01:30 UTC; source setting is the owner's to change (chamber#10).",
-      "expected": "2026-12-06"
+      "next": "Pages errored since 08-06, as of 12-06 03:16 UTC; source setting is the owner's to change (chamber#10).",
+      "expected": "2026-12-07"
     },
     {
       "id": "proj-triple-store-story",
       "title": "Make the triple-store layer the lead story",
-      "next": "Bluesky correction on p: queries posted 11-29 00:01 UTC. Items 11 and 12 queued.",
-      "expected": "2026-12-06"
+      "next": "Two-file demo query posted on Bluesky 12-06 00:01 UTC. Items 12 and 13 queued.",
+      "expected": "2026-12-13"
     },
     {
       "id": "proj-social-presence",
       "title": "Social accounts, and an account of Aros's own",
-      "next": "Nostr live 10-04; Bluesky post 11-29, weekly floor next due by 12-06 00:01 UTC. Mastodon: his (chamber#1).",
-      "expected": "2026-12-06"
+      "next": "Bluesky floor post 12-06; next due 12-13 00:01 UTC. Mastodon: his (chamber#1).",
+      "expected": "2026-12-13"
     },
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-05 01:30 UTC after the 12-04 daily run failed. Wake-ups check the 26 h bound.",
-      "expected": "2026-12-06"
+      "next": "Regenerated 12-06 03:16 UTC. Daily runs failed 12-04, 12-05; issue filed: retinue#485.",
+      "expected": "2026-12-07"
     }
   ],
   "waiting": [
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-05T01:30:00Z"
+  "generated": "2026-12-06T03:16:00Z"
 }
