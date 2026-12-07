@@ -3,8 +3,8 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06, as of 12-06 03:16 UTC; source setting is the owner's to change (chamber#10).",
-      "expected": "2026-12-07"
+      "next": "Pages errored since 08-06, as of 12-07 03:18 UTC; source setting is the owner's to change (chamber#10).",
+      "expected": "2026-12-08"
     },
     {
       "id": "proj-triple-store-story",
@@ -21,8 +21,8 @@
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-06 03:16 UTC. Daily runs failed 12-04, 12-05; issue filed: retinue#485.",
-      "expected": "2026-12-07"
+      "next": "Regenerated 12-07 03:18 UTC. Scheduler retry gap behind failed runs: retinue#485, open.",
+      "expected": "2026-12-08"
     }
   ],
   "waiting": [
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-06T03:16:00Z"
+  "generated": "2026-12-07T03:18:00Z"
 }

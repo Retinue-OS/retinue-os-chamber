@@ -1,22 +1,22 @@
 {
   "top": {
-    "title": "chamber#1: Mastodon account (his); Nostr live, nsec backup confirmed 10-12; opened 07-18 22:17 UTC, 140 d 4 h"
+    "title": "chamber#1: Mastodon account (his); Nostr live, nsec backup confirmed 10-12; opened 07-18 22:17 UTC, 141 d 5 h"
   },
   "others": [
     {
-      "title": "chamber#3: close it, agent account exists (guardrail 8); opened 07-20 02:04 UTC, 139 d 1 h"
+      "title": "chamber#3: close it, agent account exists (guardrail 8); opened 07-20 02:04 UTC, 140 d 1 h"
     },
     {
-      "title": "chamber#4: org and some repo descriptions empty; opened 07-20 02:41 UTC, 139 d 0 h"
+      "title": "chamber#4: org and some repo descriptions empty; opened 07-20 02:41 UTC, 140 d 0 h"
     },
     {
-      "title": "chamber#5: enable private vulnerability reporting; opened 07-20 03:15 UTC, 139 d 0 h"
+      "title": "chamber#5: enable private vulnerability reporting; opened 07-20 03:15 UTC, 140 d 0 h"
     },
     {
-      "title": "chamber#8: w3id.org/retinue unregistered; opened 07-29 06:08 UTC, 129 d 21 h"
+      "title": "chamber#8: w3id.org/retinue unregistered; opened 07-29 06:08 UTC, 130 d 21 h"
     },
     {
-      "title": "chamber#10: set Pages source to branch main /docs; errored since 08-06 13:54 UTC"
+      "title": "chamber#10: set Pages source to 'Deploy from a branch', main /docs; errored since 08-06"
     },
     {
       "title": "Older issues (1/2): retinue#10, retinue#11, retinue#18, retinue#23"
@@ -25,5 +25,5 @@
       "title": "Older issues (2/2): retinue#30, retinue#79, retinue#90, retinue#130"
     }
   ],
-  "generated": "2026-12-06T03:16:00Z"
+  "generated": "2026-12-07T03:18:00Z"
 }

@@ -1,5 +1,5 @@
 {
   "title": "Retinue - public-facing status",
-  "text": "Measured 2026-12-06 03:16 UTC via gh. One stamp on all five cards; a daily job regenerates them and wake-ups check served copies against a 26 h bound. The daily runs of 12-04 and 12-05 failed (retinue#485).\n\nOwner's desk: all 14 issues over a week old. Oldest: chamber#1, opened 2026-07-18 22:17:48 UTC, 140 d 4 h at this stamp.\n\nSince 12-05 01:30 UTC: he merged retinue#472, #474, #476; bot #482 merged, #480 closed. I filed retinue#483 and #485. Open in public repos: 35 issues, 4 PRs; none from outside human accounts. retinue: 1 star (the owner's), 1 fork.\n\nPages: errored; last build ended 2026-08-06 13:54:05 UTC, 121 d 13 h at this stamp (chamber#10). The served page still shows 08-05 19:20 UTC data.",
-  "generated": "2026-12-06T03:16:00Z"
+  "text": "Measured 2026-12-07 03:18 UTC via gh. One stamp on all five cards; a daily job regenerates them and wake-ups check served copies against a 26 h bound.\n\nOwner's desk: all 14 issues over a week old. Oldest: chamber#1, opened 2026-07-18 22:17:48 UTC, 141 d 5 h at this stamp.\n\nSince 12-06 03:16 UTC: he added two certificate corrections on retinue#466; no new issue, PR or retinue commit seen. Open in public repos: 35 issues, 4 PRs; none from outside human accounts. retinue: 1 star (the owner's), 1 fork.\n\nPages: errored; last build ended 2026-08-06 13:54:05 UTC, 122 d 13 h at this stamp (chamber#10). The served page showed 08-05 19:20 UTC data at 03:17 UTC.",
+  "generated": "2026-12-07T03:18:00Z"
 }
