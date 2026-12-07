@@ -726,3 +726,13 @@ records searched; #474 is the larger one and a candidate for a later wake-up.
 - Points 2 and the compose allowlist are answered in his merge comment (not
   re-verified). Point 3 not re-checked.
 - Next: reply or fix; no reminder.
+
+## 2026-12-07: certificate renewal claims on retinue#466
+
+Read, not run. Let's Encrypt rate-limit page (dated 2026-08-05): non-ARI renewals
+with the exact same identifier set are exempt from New Certificates per
+Registered Domain and New Orders per Account, and still subject to the Exact Set
+and authorization-failure limits. Traefik v3.8.0/v3.8.1
+`pkg/provider/acme/provider.go` does not set lego's `UseARICertID`, so renewals
+carry no `replaces`. Posted:
+https://github.com/Retinue-OS/retinue/issues/466#issuecomment-7475841129
