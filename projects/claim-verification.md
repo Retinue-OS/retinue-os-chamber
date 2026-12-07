@@ -746,3 +746,8 @@ sessions, which the issue does not concern, so the published page stays as it is
 Added a scope rule to `brand/positioning.md`. Limit: read the issue, those two
 passages and mount/variable lines of `docker-compose.yml`; no live deployment
 test, and other published pieces were not re-read for this.
+
+## 2026-12-07 17:4xZ: one private item
+
+Sent to the owner on the dashboard (thread `621a4b24`). Subject and rows are not
+recorded here (guardrail 9). No reminder.
