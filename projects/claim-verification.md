@@ -736,3 +736,13 @@ and authorization-failure limits. Traefik v3.8.0/v3.8.1
 `pkg/provider/acme/provider.go` does not set lego's `UseARICertID`, so renewals
 carry no `replaces`. Posted:
 https://github.com/Retinue-OS/retinue/issues/466#issuecomment-7475841129
+
+## 2026-12-07 17:0xZ: credential claim checked against retinue#486
+
+The owner opened retinue#486 (design: a separate signer service). Compared its
+scope with the credential sentence in `docs/index.html` and
+`brand/positioning.md`. Both name the Signal keys and the WhatsApp and Telegram
+sessions, which the issue does not concern, so the published page stays as it is.
+Added a scope rule to `brand/positioning.md`. Limit: read the issue, those two
+passages and mount/variable lines of `docker-compose.yml`; no live deployment
+test, and other published pieces were not re-read for this.

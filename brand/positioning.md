@@ -61,6 +61,10 @@ and the mail gateway, and a same-user session can read a daemon's environment.
 The claim covers messenger credentials. This also supersedes
 "the agent never holds the credentials to your accounts" below.
 
+*Updated 2026-12-07.* Name only what sits in a sidecar: the Signal keys and the
+WhatsApp and Telegram sessions. Make no isolation claim for anything configured
+in the deployment checkout; see retinue#486 (open design issue).
+
 State this precisely, because the precise version is the true one: what the
 sidecars remove from the model's reach are the **messaging and personal-data
 credentials**. The agent container does still hold capability tokens for the
