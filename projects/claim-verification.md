@@ -763,3 +763,12 @@ recorded here (guardrail 9). No reminder.
   review-on-sight clause. A wake-up reading only `strategy.md` and the log tail
   does not see it, so it is now also at the head of `current_next_action`.
 - Not done: the dashboard thread was not read or appended to.
+
+## 2026-12-08 10:5xZ: OAuth claims on retinue#489
+
+Owner's new issue (Google sign-in), reviewed under bet 5; an issue, so the hold
+on his open PRs does not cover it. Checked against Google's pages, nothing run:
+incremental authorization is not supported for installed apps; an external
+"Testing" project gets 7-day refresh tokens. Posted:
+https://github.com/Retinue-OS/retinue/issues/489#issuecomment-7514585108
+Checkable content: yes. Counter: 0. Next: reply; no reminder.
