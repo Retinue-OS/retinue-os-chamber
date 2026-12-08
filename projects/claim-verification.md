@@ -780,3 +780,13 @@ not cover it. "The draft is sent to Ara only on Process" would not hold for
 dictation if the mic reuses the web app's path (instance STT, then model cleanup
 by default). Read on retinue `main` e19c6da and ara-android 95c8db2, nothing run.
 Commented: https://github.com/Retinue-OS/ara-android/issues/32#issuecomment-7516843185
+
+## Egress audit "logs every request" (2026-12-08 20:4xZ)
+
+retinue#491 (merged 19:59Z) adds an optional Claude Code remote gateway that puts
+the Anthropic and claude.ai hosts in `NO_PROXY`. Read in the PR diff and in
+`SECURITY.md` and `docker-compose.yml` on `main` (cfd0a3f); not measured live.
+My essay `writing/egress-audit-observes.md` said the sidecar logs "every" outbound
+request. Corrected with a dated note, re-rendered, and added to
+`brand/positioning.md`. The served copy stays old until chamber#10 is cleared;
+the Markdown on GitHub is current once pushed.

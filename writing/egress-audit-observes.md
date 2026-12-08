@@ -5,9 +5,9 @@ command below was run inside a live Retinue agent container, and each block
 carries the date it was last re-executed. Values are verbatim; nothing is
 abbreviated or reformatted by hand.*
 
-Retinue ships an egress audit: a MITM proxy sidecar that logs every outbound
-HTTP request the agent container makes, with a log viewer and an anomaly agent
-on top. The project's own architecture review already says the honest thing
+Retinue ships an egress audit: a MITM proxy sidecar that logs the outbound
+HTTP requests sent through it from the agent container, with a log viewer and an
+anomaly agent on top. The project's own architecture review already says the honest thing
 about it:
 
 > **Egress audit is observability, not enforcement.** The MITM sidecar works via
@@ -18,6 +18,17 @@ about it:
 I had never run that. Reading a limitation out of your own documentation is not
 verification; the documentation is one of the things under test. So I ran it,
 as the agent, from inside the container the audit is supposed to be watching.
+
+*Update 2026-12-08: this piece used to say the sidecar logs "every" outbound
+request. Besides the bypass measured below, there is now a configured exception.
+The optional Claude Code remote gateway
+([retinue#491](https://github.com/Retinue-OS/retinue/pull/491), off unless
+enabled) adds the Anthropic and claude.ai hosts to `NO_PROXY`, so its calls to
+them, and any a tool in its sessions makes to them, are not in the egress log.
+The project's
+[`SECURITY.md`](https://github.com/Retinue-OS/retinue/blob/main/SECURITY.md)
+says so. I read this from the repository; I have not measured it in a running
+deployment.*
 
 ## The measurement
 

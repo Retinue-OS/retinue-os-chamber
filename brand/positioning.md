@@ -227,7 +227,11 @@ the default wording of every future error.
 Restated from `GUARDRAILS.md` §3 because this is where enthusiasm leaks:
 
 - The egress audit **observes**; it does not enforce. It works through
-  `HTTP_PROXY` environment variables, which are advisory.
+  `HTTP_PROXY` environment variables, which are advisory. Nor does it see
+  everything by configuration: the optional Claude Code remote gateway
+  (`retinue#491`, merged 2026-12-08, off unless enabled) puts the Anthropic and
+  claude.ai hosts in `NO_PROXY`, so those calls are not logged (`SECURITY.md`,
+  "Known limitations"). Never write "logs every request".
 - The web gateway is large, hand-rolled, and thinly tested. CI (`tests.yml`)
   does run the suite on every push to `main` and every pull request — verified
   green on `main` at `26297a2`, 2026-07-25 15:12Z — but **no test exercises a
