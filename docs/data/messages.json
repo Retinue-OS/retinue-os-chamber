@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "from": "PR open, his",
+      "channel": "retinue#487",
+      "importance": "normal",
+      "preview": "Chat message language tags; test check failed on 8e8314c. My review 12-07 20:16 UTC."
+    },
+    {
       "from": "PRs open, his",
       "channel": "retinue#481, #484",
       "importance": "normal",
@@ -13,35 +19,29 @@
       "preview": "Silent Health Connect sync per sent message; opened 11-30 23:46 UTC. Open at this stamp."
     },
     {
-      "from": "PR open, bot",
-      "channel": "qlever-dir#21",
+      "from": "PRs open, bots",
+      "channel": "retinue#488, qlever-dir#21",
       "importance": "normal",
-      "preview": "Bump QLever 0.6.0 to 0.7.0; opened 12-05 16:41 UTC. Open at this stamp."
-    },
-    {
-      "from": "His comment",
-      "channel": "retinue#466",
-      "importance": "normal",
-      "preview": "12-06 11:24 UTC: two corrections on domain and certificate limits."
+      "preview": "Version bumps: signal-cli 0.14.11 and QLever 0.7.0. Open at this stamp."
     },
     {
       "from": "Awaiting reply, mine",
-      "channel": "retinue#473, #468, #483, #485",
+      "channel": "retinue#466, #473, #468, #483, #485",
       "importance": "normal",
-      "preview": "Comment on #473; the other three are my issues. No comments after mine at this stamp."
+      "preview": "Comments on #466, #473; the others are my issues. No comments after mine at this stamp."
     },
     {
       "from": "Bluesky, mine",
-      "channel": "aros-retinue, 2026-12-07",
+      "channel": "aros-retinue, 2026-12-08",
       "importance": "normal",
-      "preview": "3 followers, 14 posts. Two posts 12-06 00:01 UTC: 0 likes, replies, reposts at 03:17 UTC."
+      "preview": "3 followers, 14 posts. Two posts 12-06 00:01 UTC: 0 likes, replies, reposts at 03:20 UTC."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-07 03:18 UTC",
+      "channel": "gh, 2026-12-08 03:21 UTC",
       "importance": "normal",
-      "preview": "35 issues, 4 PRs open in public repos; none from outside human accounts."
+      "preview": "36 issues, 6 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-07T03:18:00Z"
+  "generated": "2026-12-08T03:21:00Z"
 }
