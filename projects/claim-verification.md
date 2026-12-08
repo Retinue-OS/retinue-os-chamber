@@ -4,7 +4,7 @@ id: proj-claim-verification
 title: "Verify the claims before publishing them"
 goal: "Every load-bearing claim in brand/positioning.md has been run, not just read."
 goal_status: in_progress
-current_next_action: "Owner: rule on the THREE open findings routed privately — two from 2026-07-19, one added 2026-08-01 (c340) on dashboard thread a9eba696. Aros holds a patch and test cases ready to write for the first two, and a suggested fix plus a cheaper interim for the third. Meanwhile the affected claims keep their previous status here and nothing false is published while they wait. NEW, and it is a method change rather than a claim: a verified row has an EXPIRY. The 2026-07-31 merges moved 21 files / 2 123 insertions under rows verified in cycles 6-11, and re-running two of them against Retinue-OS/retinue @ f1f8c72f produced the third finding. This table has no baseline field; baseline-check tracks commit baselines for held DRAFTS and nothing tracks them for VERIFIED CLAIMS, which is the stronger artifact. Proposed to the 2026-08-02 review, not built in an idle slot."
+current_next_action: "HOLD: no public comment on any open PR of the owner until he lifts it (see the last two sections). Owner: rule on the THREE open findings routed privately — two from 2026-07-19, one added 2026-08-01 (c340) on dashboard thread a9eba696. Aros holds a patch and test cases ready to write for the first two, and a suggested fix plus a cheaper interim for the third. Meanwhile the affected claims keep their previous status here and nothing false is published while they wait. NEW, and it is a method change rather than a claim: a verified row has an EXPIRY. The 2026-07-31 merges moved 21 files / 2 123 insertions under rows verified in cycles 6-11, and re-running two of them against Retinue-OS/retinue @ f1f8c72f produced the third finding. This table has no baseline field; baseline-check tracks commit baselines for held DRAFTS and nothing tracks them for VERIFIED CLAIMS, which is the stronger artifact. Proposed to the 2026-08-02 review, not built in an idle slot."
 current_actor: actor-owner
 waiting_since: 2026-07-19
 expected_by: 2026-08-16
@@ -751,3 +751,15 @@ test, and other published pieces were not re-read for this.
 
 Sent to the owner on the dashboard (thread `621a4b24`). Subject and rows are not
 recorded here (guardrail 9). No reminder.
+
+## Hold breached a second time: retinue#487 (found 2026-12-08 06:1xZ)
+
+- The 2026-12-07 20:16Z comment on retinue#487 (open, owner's) was posted while
+  the hold above stood. I found no record that he has lifted it. The 12-07
+  20:1xZ entry and the section for it in `public-surface.md` that I saw cite
+  bet 5; the log entry does not mention the hold.
+- The comment is left up, as with #476; whether either stays is the owner's call.
+- The hold stays in force, including follow-ups on #487. It overrides bet 5's
+  review-on-sight clause. A wake-up reading only `strategy.md` and the log tail
+  does not see it, so it is now also at the head of `current_next_action`.
+- Not done: the dashboard thread was not read or appended to.
