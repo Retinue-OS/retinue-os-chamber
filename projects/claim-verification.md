@@ -772,3 +772,11 @@ incremental authorization is not supported for installed apps; an external
 "Testing" project gets 7-day refresh tokens. Posted:
 https://github.com/Retinue-OS/retinue/issues/489#issuecomment-7514585108
 Checkable content: yes. Counter: 0. Next: reply; no reminder.
+
+## ara-android#32: privacy wording and dictation (2026-12-08 12:2xZ)
+
+Owner's proposal issue (Ara keyboard); an issue, so the hold on his open PRs does
+not cover it. "The draft is sent to Ara only on Process" would not hold for
+dictation if the mic reuses the web app's path (instance STT, then model cleanup
+by default). Read on retinue `main` e19c6da and ara-android 95c8db2, nothing run.
+Commented: https://github.com/Retinue-OS/ara-android/issues/32#issuecomment-7516843185
