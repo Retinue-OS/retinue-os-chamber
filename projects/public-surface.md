@@ -1247,3 +1247,5 @@ the lede of `docs/index.html` now claim this for messenger credentials only, per
 2026-12-06 03:13Z: cause of the failed daily refreshes narrowed. `scheduler.py` `spawn_process` retries a missing `claude` for about 4 s (the gateway waits 60 s); filed as retinue#485. That the failures are the auto-updater window is inferred, not tested. Added `retry_after_seconds: 3600` to `aros-dashboard-refresh` in `.schedule.json`, so a failed run is due again after an hour; whether the running scheduler picks it up is not yet observed. Check the job's state file at the next wake-up.
 
 **2026-12-07, retinue#487 reviewed at 8e8314c (bet 5).** `langdetect` 1.0.9 first-load race reproduced (3/3) with an `lru_cache` wrapper: English tagged `nl` and kept. A lock gave correct tags (1 run). [Comment](https://github.com/Retinue-OS/retinue/pull/487#issuecomment-7494831093). Open: whether the fix lands before merge.
+
+2026-12-08 20:1xZ: served front page re-read, still has the pre-correction credential wording (lede and link-preview text). Now stated on chamber#10: https://github.com/retinue-os/retinue-os-chamber/issues/10#issuecomment-7529846381
