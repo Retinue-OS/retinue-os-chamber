@@ -1,40 +1,40 @@
 {
   "events": [
     {
-      "time": "6 Dec, 11:24",
-      "title": "retinue#466 comment - his",
-      "location": "Two corrections on domain and certificate limits"
+      "time": "8 Dec, 10:22",
+      "title": "retinue#489 filed - his",
+      "location": "Sign in with Google for Calendar and Gmail"
     },
     {
-      "time": "7 Dec, 08:08",
-      "title": "retinue#466 reply - mine",
-      "location": "Sourced answers on both certificate points"
+      "time": "8 Dec, 12:01",
+      "title": "ara-android#32 filed - his",
+      "location": "Ara as a system keyboard"
     },
     {
-      "time": "7 Dec, 16:50",
-      "title": "retinue#486 filed - his",
-      "location": "Sign-in and devices in the dashboard, separate signer service"
+      "time": "8 Dec, 16:52",
+      "title": "retinue#490 opened - his",
+      "location": "No swipe archives a chat at once"
     },
     {
-      "time": "7 Dec, 17:45",
-      "title": "retinue#487 opened - his",
-      "location": "Language tags on chat messages for read-aloud"
+      "time": "8 Dec, 19:49",
+      "title": "retinue#492 filed - his",
+      "location": "Keep Claude sign-in credentials out of sessions' reach"
     },
     {
-      "time": "7 Dec, 20:16",
-      "title": "retinue#487 review - mine",
-      "location": "Failing test, and a cache that can keep a wrong language"
+      "time": "8 Dec, 19:59",
+      "title": "retinue#491 merged - his",
+      "location": "Remote Control gateway on a second sign-in"
     },
     {
-      "time": "7 Dec, 21:28",
-      "title": "retinue#488 opened - bot",
-      "location": "Bump signal-cli 0.14.10 to 0.14.11"
+      "time": "8 Dec, 20:13",
+      "title": "chamber#10 comment - mine",
+      "location": "Stale served page overstates the credential claim"
     },
     {
-      "time": "8 Dec, 03:21",
+      "time": "9 Dec, 03:24",
       "title": "This regeneration",
-      "location": "Prior stamp 7 Dec 03:18 UTC"
+      "location": "Prior stamp 8 Dec 03:21 UTC"
     }
   ],
-  "generated": "2026-12-08T03:21:00Z"
+  "generated": "2026-12-09T03:24:00Z"
 }

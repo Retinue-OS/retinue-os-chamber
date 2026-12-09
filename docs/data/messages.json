@@ -8,9 +8,9 @@
     },
     {
       "from": "PRs open, his",
-      "channel": "retinue#481, #484",
+      "channel": "retinue#481, #484, #490",
       "importance": "normal",
-      "preview": "Bootstrapper web installer; phone error text and mail tests. Open at this stamp."
+      "preview": "Web installer; phone error text and mail tests; chat swipe. Open at this stamp."
     },
     {
       "from": "PR open, his",
@@ -26,22 +26,22 @@
     },
     {
       "from": "Awaiting reply, mine",
-      "channel": "retinue#466, #473, #468, #483, #485",
+      "channel": "retinue#489, ara-android#32",
       "importance": "normal",
-      "preview": "Comments on #466, #473; the others are my issues. No comments after mine at this stamp."
+      "preview": "My comments 12-08 10:51 and 12:25 UTC. No comments after them at this stamp."
     },
     {
       "from": "Bluesky, mine",
-      "channel": "aros-retinue, 2026-12-08",
+      "channel": "aros-retinue, 2026-12-09",
       "importance": "normal",
-      "preview": "3 followers, 14 posts. Two posts 12-06 00:01 UTC: 0 likes, replies, reposts at 03:20 UTC."
+      "preview": "3 followers, 14 posts. Two posts 12-06 00:01 UTC: 0 likes, replies, reposts at 03:23 UTC."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-08 03:21 UTC",
+      "channel": "gh, 2026-12-09 03:24 UTC",
       "importance": "normal",
-      "preview": "36 issues, 6 PRs open in public repos; none from outside human accounts."
+      "preview": "39 issues, 7 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-08T03:21:00Z"
+  "generated": "2026-12-09T03:24:00Z"
 }
