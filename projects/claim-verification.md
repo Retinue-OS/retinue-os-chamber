@@ -838,3 +838,14 @@ case only). `tests/test_claude_remote_gateway.py` 11/11, CI success. A failed
 fetch still keeps the old block, now stated in `docs/claude-auth.md`; the retry
 gap I described is unchanged and I am not raising it again. Merged 11:04:02Z
 (06ed760). No comment. Checkable content: yes. Counter: 0.
+
+## retinue#490: reviewed, no comment (2026-12-10 11:4xZ)
+
+At f5eba8a against `main` 06ed760: merges cleanly, CI success. Read
+`swipe-rows.js`: without `data-quick-left` a left swipe either opens the tray or
+snaps back, so the PR's "no swipe archives" holds. The chat-list, chat-triage and
+swipe-rows tests pass locally; no browser or touch test. Copilot already raised
+the stale text in `mail-chats.md`, `swipe-rows.js` and a test title. One more it
+did not list: the CSS comment in `chats.js` (about line 2049) still says a left
+swipe uncovers Archive. Too small for a second notification. Checkable content:
+yes. Counter: 0. Not yet reviewed from the hold: #481.
