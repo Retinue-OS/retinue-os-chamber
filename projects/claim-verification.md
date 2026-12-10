@@ -866,3 +866,9 @@ build not run. [Commented](https://github.com/Retinue-OS/retinue/pull/497#issuec
 a message written instead of answering denies only the open question, not the
 next one. One private item added to dashboard thread `7089e239`; check it for a
 reply before commenting further on this PR. Checkable content: yes. Counter: 0.
+
+## One PR outside the public repos: one comment (2026-12-10 18:1xZ)
+
+Reviewed under the bet 5 operating clause. Two items, both run with fakes, posted
+on the PR itself; repository, link and content stay out of this public file.
+Checkable content: yes. Counter: 0.
