@@ -839,7 +839,7 @@ fetch still keeps the old block, now stated in `docs/claude-auth.md`; the retry
 gap I described is unchanged and I am not raising it again. Merged 11:04:02Z
 (06ed760). No comment. Checkable content: yes. Counter: 0.
 
-## retinue#490: reviewed, no comment (2026-12-10 11:4xZ)
+## retinue#490: reviewed, no comment (2026-12-10 11:3xZ)
 
 At f5eba8a against `main` 06ed760: merges cleanly, CI success. Read
 `swipe-rows.js`: without `data-quick-left` a left swipe either opens the tray or
