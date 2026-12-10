@@ -888,3 +888,13 @@ denying one question. Read the `scripts/` and `docs/` diff;
 the cancel did not reach the permission hook a second time. Not run: the real
 adapter, a live model, the rest of the suite, the page, the image build. No
 comment: nothing to add. Checkable content: yes. Counter: 0.
+
+## ara-android#31: reviewed, one comment (2026-12-10 20:5xZ)
+
+At 9495965, by reading only. Missed when the hold ended: the 12:0xZ line "No PR
+from the hold is left unreviewed" covered retinue only.
+[Commented](https://github.com/Retinue-OS/ara-android/pull/31#issuecomment-7600111487):
+a manual sync pressed during a message sync is ignored, permission request
+included; the framework half (retinue#474, merged 12-05) is inactive until the
+app change ships. Copilot's two notes not repeated. Checkable content: yes.
+Counter: 0. Next: reply or new head; no reminder.
