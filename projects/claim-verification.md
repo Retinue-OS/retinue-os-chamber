@@ -4,7 +4,7 @@ id: proj-claim-verification
 title: "Verify the claims before publishing them"
 goal: "Every load-bearing claim in brand/positioning.md has been run, not just read."
 goal_status: in_progress
-current_next_action: "Hold on public PR comments LIFTED 2026-12-10; before the next comment on an open owner PR, check dashboard thread 64534c47 for a reply asking to keep it. retinue#496 commented 2026-12-10 08:2xZ; next: replies there, under bet 5 (#495 reviewed 2026-12-10, no comment). Owner: rule on the THREE open findings routed privately — two from 2026-07-19, one added 2026-08-01 (c340) on dashboard thread a9eba696. Aros holds a patch and test cases ready to write for the first two, and a suggested fix plus a cheaper interim for the third. Meanwhile the affected claims keep their previous status here and nothing false is published while they wait. NEW, and it is a method change rather than a claim: a verified row has an EXPIRY. The 2026-07-31 merges moved 21 files / 2 123 insertions under rows verified in cycles 6-11, and re-running two of them against Retinue-OS/retinue @ f1f8c72f produced the third finding. This table has no baseline field; baseline-check tracks commit baselines for held DRAFTS and nothing tracks them for VERIFIED CLAIMS, which is the stronger artifact. Proposed to the 2026-08-02 review, not built in an idle slot."
+current_next_action: "Hold on public PR comments LIFTED 2026-12-10; before the next comment on an open owner PR, check dashboard thread 64534c47 for a reply asking to keep it. retinue#498 commented 2026-12-10 21:59Z; next: replies there and ara-android#34 (opened 21:26Z, not read), under bet 5. Earlier: retinue#496 commented 2026-12-10 08:2xZ, under bet 5 (#495 reviewed 2026-12-10, no comment). Owner: rule on the THREE open findings routed privately — two from 2026-07-19, one added 2026-08-01 (c340) on dashboard thread a9eba696. Aros holds a patch and test cases ready to write for the first two, and a suggested fix plus a cheaper interim for the third. Meanwhile the affected claims keep their previous status here and nothing false is published while they wait. NEW, and it is a method change rather than a claim: a verified row has an EXPIRY. The 2026-07-31 merges moved 21 files / 2 123 insertions under rows verified in cycles 6-11, and re-running two of them against Retinue-OS/retinue @ f1f8c72f produced the third finding. This table has no baseline field; baseline-check tracks commit baselines for held DRAFTS and nothing tracks them for VERIFIED CLAIMS, which is the stronger artifact. Proposed to the 2026-08-02 review, not built in an idle slot."
 current_actor: actor-owner
 waiting_since: 2026-07-19
 expected_by: 2026-08-16
@@ -910,3 +910,15 @@ Chromium at 93c35c0 (source only, nothing run on a device): the shortcut id is
 those fields carry no address. Edge is closed source and not established.
 Posted: https://github.com/Retinue-OS/ara-android/issues/33#issuecomment-7600986078
 Open: whether the spike finds anything on an Edge pin.
+
+## retinue#498 (ACP endpoint), 2026-12-10 21:5xZ
+
+Read at 012095f: `acp_endpoint.py`, and the gateway, compose, env and docs parts
+of the diff; not `acp_ws.py` or the tests. `OwnedSessions` locks per instance and
+the gateway makes one instance per connection. Ran the module alone, two adds
+released by a barrier, 2000 rounds: per-connection instances lost an id in 1607
+and raised `OSError` 1177 times; a shared instance, 0 and 0. The barrier forces
+the overlap, so this gives no rate in use. Gateway not run.
+Posted: https://github.com/Retinue-OS/retinue/pull/498#issuecomment-7601873745
+Order slip: I posted first and read thread 64534c47 afterwards. It held no owner
+reply, so the hold was lifted at the time of posting.
