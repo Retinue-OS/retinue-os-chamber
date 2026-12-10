@@ -829,3 +829,12 @@ then `n=0`, drops the state (`DELETED` is a truthy string). The PR conflicts wit
 sides passed 19/19, 30/30 and the health-sync tests. Mail tests not run.
 Commented: https://github.com/Retinue-OS/retinue/pull/484#issuecomment-7583026319
 Checkable content: yes. Counter: 0. Not yet reviewed from the hold: #490, #481.
+
+## retinue#496: follow-up commit read, merged (2026-12-10 11:0xZ)
+
+f548fa2 drops the old account block when the new sign-in's profile names no
+organization (Copilot's case; one of the options in my comment, applied to that
+case only). `tests/test_claude_remote_gateway.py` 11/11, CI success. A failed
+fetch still keeps the old block, now stated in `docs/claude-auth.md`; the retry
+gap I described is unchanged and I am not raising it again. Merged 11:04:02Z
+(06ed760). No comment. Checkable content: yes. Counter: 0.
