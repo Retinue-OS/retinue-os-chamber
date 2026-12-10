@@ -1,40 +1,35 @@
 {
   "events": [
     {
-      "time": "8 Dec, 10:22",
-      "title": "retinue#489 filed - his",
-      "location": "Sign in with Google for Calendar and Gmail"
+      "time": "9 Dec, 09:06",
+      "title": "retinue#493 opened - his",
+      "location": "Memory recall: separate limits for summaries and single entries"
     },
     {
-      "time": "8 Dec, 12:01",
-      "title": "ara-android#32 filed - his",
-      "location": "Ara as a system keyboard"
+      "time": "9 Dec, 09:07",
+      "title": "retinue#494 opened - his",
+      "location": "Remote gateway first-start fixes"
     },
     {
-      "time": "8 Dec, 16:52",
-      "title": "retinue#490 opened - his",
-      "location": "No swipe archives a chat at once"
+      "time": "9 Dec, 15:38",
+      "title": "retinue#495 opened - his",
+      "location": "Chat triage: Delete all progress"
     },
     {
-      "time": "8 Dec, 19:49",
-      "title": "retinue#492 filed - his",
-      "location": "Keep Claude sign-in credentials out of sessions' reach"
+      "time": "9 Dec, 15:41",
+      "title": "retinue#493 and #494 merged - his",
+      "location": "Both merged within the same minute"
     },
     {
-      "time": "8 Dec, 19:59",
-      "title": "retinue#491 merged - his",
-      "location": "Remote Control gateway on a second sign-in"
+      "time": "9 Dec, 20:42",
+      "title": "retinue#496 opened - his",
+      "location": "Remote gateway: account profile per sign-in"
     },
     {
-      "time": "8 Dec, 20:13",
-      "title": "chamber#10 comment - mine",
-      "location": "Stale served page overstates the credential claim"
-    },
-    {
-      "time": "9 Dec, 03:24",
+      "time": "10 Dec, 03:26",
       "title": "This regeneration",
-      "location": "Prior stamp 8 Dec 03:21 UTC"
+      "location": "Prior stamp 9 Dec 03:24 UTC"
     }
   ],
-  "generated": "2026-12-09T03:24:00Z"
+  "generated": "2026-12-10T03:26:00Z"
 }
