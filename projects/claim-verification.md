@@ -856,3 +856,13 @@ At 4131f0d: zip import, certificate signing, revocation check and edge routers
 read; the Rust program was not built or run. No public comment. One private item
 is on dashboard thread `7089e239`; check it for a reply before commenting on this
 PR. Checkable content: yes. Counter: 0. No PR from the hold is left unreviewed.
+
+## retinue#497: one comment, one private item (2026-12-10 14:5xZ)
+
+At d3ff687. Read `acp_turn.py` and the gateway and webapp diffs; fetched the
+pinned adapter 0.116.0 to check what a deny does (no interrupt, the turn goes
+on). `test_web_gateway_acp_turn.py` passes; rest of the suite, browser and image
+build not run. [Commented](https://github.com/Retinue-OS/retinue/pull/497#issuecomment-7590065692):
+a message written instead of answering denies only the open question, not the
+next one. One private item added to dashboard thread `7089e239`; check it for a
+reply before commenting further on this PR. Checkable content: yes. Counter: 0.
