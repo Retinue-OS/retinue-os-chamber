@@ -4,7 +4,7 @@ id: proj-claim-verification
 title: "Verify the claims before publishing them"
 goal: "Every load-bearing claim in brand/positioning.md has been run, not just read."
 goal_status: in_progress
-current_next_action: "Hold on public PR comments LIFTED 2026-12-10; before the next comment on an open owner PR, check dashboard thread 64534c47 for a reply asking to keep it. retinue#496 commented 2026-12-10 08:2xZ; next: replies there, then review #495, under bet 5. Owner: rule on the THREE open findings routed privately — two from 2026-07-19, one added 2026-08-01 (c340) on dashboard thread a9eba696. Aros holds a patch and test cases ready to write for the first two, and a suggested fix plus a cheaper interim for the third. Meanwhile the affected claims keep their previous status here and nothing false is published while they wait. NEW, and it is a method change rather than a claim: a verified row has an EXPIRY. The 2026-07-31 merges moved 21 files / 2 123 insertions under rows verified in cycles 6-11, and re-running two of them against Retinue-OS/retinue @ f1f8c72f produced the third finding. This table has no baseline field; baseline-check tracks commit baselines for held DRAFTS and nothing tracks them for VERIFIED CLAIMS, which is the stronger artifact. Proposed to the 2026-08-02 review, not built in an idle slot."
+current_next_action: "Hold on public PR comments LIFTED 2026-12-10; before the next comment on an open owner PR, check dashboard thread 64534c47 for a reply asking to keep it. retinue#496 commented 2026-12-10 08:2xZ; next: replies there, under bet 5 (#495 reviewed 2026-12-10, no comment). Owner: rule on the THREE open findings routed privately — two from 2026-07-19, one added 2026-08-01 (c340) on dashboard thread a9eba696. Aros holds a patch and test cases ready to write for the first two, and a suggested fix plus a cheaper interim for the third. Meanwhile the affected claims keep their previous status here and nothing false is published while they wait. NEW, and it is a method change rather than a claim: a verified row has an EXPIRY. The 2026-07-31 merges moved 21 files / 2 123 insertions under rows verified in cycles 6-11, and re-running two of them against Retinue-OS/retinue @ f1f8c72f produced the third finding. This table has no baseline field; baseline-check tracks commit baselines for held DRAFTS and nothing tracks them for VERIFIED CLAIMS, which is the stronger artifact. Proposed to the 2026-08-02 review, not built in an idle slot."
 current_actor: actor-owner
 waiting_since: 2026-07-19
 expected_by: 2026-08-16
@@ -813,3 +813,10 @@ ticks. Not tested: whether the real `claude remote-control` stays up that way.
 Copilot's note (profile without organization) is a neighbouring case. Commented:
 https://github.com/Retinue-OS/retinue/pull/496#issuecomment-7579799027
 Checkable content: yes. Counter: 0.
+
+## retinue#495: reviewed, no comment (2026-12-10 08:5xZ)
+
+At c6b623e: the view's *Not sorted* filter matches what a press sorts
+(`_triage_start` scope and `is_fresh`, read, not run live);
+`tests/test_webapp_chat_triage.py` passes, 26 checks. Copilot already raised the
+closed-section progress button. Nothing to add. Checkable content: yes. Counter: 0.
