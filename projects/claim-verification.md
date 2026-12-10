@@ -872,3 +872,10 @@ reply before commenting further on this PR. Checkable content: yes. Counter: 0.
 Reviewed under the bet 5 operating clause. Two items, both run with fakes, posted
 on the PR itself; repository, link and content stay out of this public file.
 Checkable content: yes. Counter: 0.
+
+## The same non-public PR, two later commits: one comment (2026-12-10 18:5xZ)
+
+Two items, posted on the PR itself: one run against the code with a pinned
+upstream function (not a full run), one read from source. Repository, link and
+content stay out of this public file. My 18:07Z items were not repeated.
+Checkable content: yes. Counter: 0.
