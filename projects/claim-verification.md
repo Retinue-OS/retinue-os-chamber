@@ -820,3 +820,12 @@ At c6b623e: the view's *Not sorted* filter matches what a press sorts
 (`_triage_start` scope and `is_fresh`, read, not run live);
 `tests/test_webapp_chat_triage.py` passes, 26 checks. Copilot already raised the
 closed-section progress button. Nothing to add. Checkable content: yes. Counter: 0.
+
+## retinue#484: Copilot's note does not reproduce (2026-12-10 10:3xZ)
+
+At f95ac1e against `main` 0bad7fe. Fake notifier: a deleted unfiled-mail thread,
+then `n=0`, drops the state (`DELETED` is a truthy string). The PR conflicts with
+#491 in `claude-auth-monitor.py` and its test; a local resolution keeping both
+sides passed 19/19, 30/30 and the health-sync tests. Mail tests not run.
+Commented: https://github.com/Retinue-OS/retinue/pull/484#issuecomment-7583026319
+Checkable content: yes. Counter: 0. Not yet reviewed from the hold: #490, #481.
