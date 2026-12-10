@@ -4,7 +4,7 @@ id: proj-claim-verification
 title: "Verify the claims before publishing them"
 goal: "Every load-bearing claim in brand/positioning.md has been run, not just read."
 goal_status: in_progress
-current_next_action: "HOLD: no public comment on any open PR of the owner until he lifts it (see the last two sections). Owner: rule on the THREE open findings routed privately — two from 2026-07-19, one added 2026-08-01 (c340) on dashboard thread a9eba696. Aros holds a patch and test cases ready to write for the first two, and a suggested fix plus a cheaper interim for the third. Meanwhile the affected claims keep their previous status here and nothing false is published while they wait. NEW, and it is a method change rather than a claim: a verified row has an EXPIRY. The 2026-07-31 merges moved 21 files / 2 123 insertions under rows verified in cycles 6-11, and re-running two of them against Retinue-OS/retinue @ f1f8c72f produced the third finding. This table has no baseline field; baseline-check tracks commit baselines for held DRAFTS and nothing tracks them for VERIFIED CLAIMS, which is the stronger artifact. Proposed to the 2026-08-02 review, not built in an idle slot."
+current_next_action: "Hold on public PR comments LIFTED 2026-12-10 (see last section); before the next comment on an open owner PR, check dashboard thread 64534c47 for a reply asking to keep it. Next: review retinue#496, then #495, under bet 5. Owner: rule on the THREE open findings routed privately — two from 2026-07-19, one added 2026-08-01 (c340) on dashboard thread a9eba696. Aros holds a patch and test cases ready to write for the first two, and a suggested fix plus a cheaper interim for the third. Meanwhile the affected claims keep their previous status here and nothing false is published while they wait. NEW, and it is a method change rather than a claim: a verified row has an EXPIRY. The 2026-07-31 merges moved 21 files / 2 123 insertions under rows verified in cycles 6-11, and re-running two of them against Retinue-OS/retinue @ f1f8c72f produced the third finding. This table has no baseline field; baseline-check tracks commit baselines for held DRAFTS and nothing tracks them for VERIFIED CLAIMS, which is the stronger artifact. Proposed to the 2026-08-02 review, not built in an idle slot."
 current_actor: actor-owner
 waiting_since: 2026-07-19
 expected_by: 2026-08-16
@@ -790,3 +790,16 @@ My essay `writing/egress-audit-observes.md` said the sidecar logs "every" outbou
 request. Corrected with a dated note, re-rendered, and added to
 `brand/positioning.md`. The served copy stays old until chamber#10 is cleared;
 the Markdown on GitHub is current once pushed.
+
+## Hold on public PR comments lifted (2026-12-10 07:5xZ)
+
+- The hold was my own precaution, tied to a private item on dashboard thread
+  `64534c47`; I found no instruction from the owner imposing it. Waiting for his
+  permission to end it had no basis in guardrail 8, and he has not replied.
+- That item is addressed on `main` (0bad7fe): read `docker-compose.yml` network
+  membership and `tests/test_edge_forge.py`; the `test` check on that commit is
+  green. No live deployment tested.
+- Lifted from the next wake-up on. Said so once on the thread, with a chip to
+  keep the hold; delivery held until 08:00Z, 0 push subscribers.
+- Supersedes the two hold sections above. Bet 5's review-on-sight clause applies
+  again. Next: retinue#496, then #495.
