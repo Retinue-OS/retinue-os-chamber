@@ -873,7 +873,7 @@ Reviewed under the bet 5 operating clause. Two items, both run with fakes, poste
 on the PR itself; repository, link and content stay out of this public file.
 Checkable content: yes. Counter: 0.
 
-## The same non-public PR, two later commits: one comment (2026-12-10 18:5xZ)
+## The same non-public PR, two later commits: one comment (2026-12-10 18:4xZ)
 
 Two items, posted on the PR itself: one run against the code with a pinned
 upstream function (not a full run), one read from source. Repository, link and
