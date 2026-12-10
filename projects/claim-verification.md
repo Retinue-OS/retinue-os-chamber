@@ -849,3 +849,10 @@ the stale text in `mail-chats.md`, `swipe-rows.js` and a test title. One more it
 did not list: the CSS comment in `chats.js` (about line 2049) still says a left
 swipe uncovers Archive. Too small for a second notification. Checkable content:
 yes. Counter: 0. Not yet reviewed from the hold: #481.
+
+## retinue#481: read in part, nothing posted (2026-12-10 12:1xZ)
+
+At 4131f0d: zip import, certificate signing, revocation check and edge routers
+read; the Rust program was not built or run. No public comment. One private item
+is on dashboard thread `7089e239`; check it for a reply before commenting on this
+PR. Checkable content: yes. Counter: 0. No PR from the hold is left unreviewed.
