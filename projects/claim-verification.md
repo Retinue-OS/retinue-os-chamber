@@ -898,3 +898,15 @@ a manual sync pressed during a message sync is ignored, permission request
 included; the framework half (retinue#474, merged 12-05) is inactive until the
 app change ships. Copilot's two notes not repeated. Checkable content: yes.
 Counter: 0. Next: reply or new head; no reminder.
+
+## ara-android#33: where a pinned web app's URL is (2026-12-10 21:2xZ)
+
+The revision comment proposes a spike: look for the URL in a pinned
+shortcut's id, extras, locus id, long label or disabled message. Read in
+Chromium at 93c35c0 (source only, nothing run on a device): the shortcut id is
+`base::Uuid::GenerateRandomV4()` (`shortcut_helper.cc`), and
+`WebappsUtils.addShortcutWithShortcutManager` sets short label, long label
+(both the title), icon and intent only. So for Chromium's own non-WebAPK pins
+those fields carry no address. Edge is closed source and not established.
+Posted: https://github.com/Retinue-OS/ara-android/issues/33#issuecomment-7600986078
+Open: whether the spike finds anything on an Edge pin.
