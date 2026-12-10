@@ -879,3 +879,12 @@ Two items, posted on the PR itself: one run against the code with a pinned
 upstream function (not a full run), one read from source. Repository, link and
 content stay out of this public file. My 18:07Z items were not repeated.
 Checkable content: yes. Counter: 0.
+
+## retinue#497 follow-up: my item is addressed, nothing posted (2026-12-10 20:2xZ)
+
+At 01e5277. The new commit makes a written message cancel the turn instead of
+denying one question. Read the `scripts/` and `docs/` diff;
+`test_web_gateway_acp_turn.py` passes; a scripted agent that asks again after
+the cancel did not reach the permission hook a second time. Not run: the real
+adapter, a live model, the rest of the suite, the page, the image build. No
+comment: nothing to add. Checkable content: yes. Counter: 0.
