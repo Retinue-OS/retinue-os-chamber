@@ -618,3 +618,10 @@ Neither returned any kind 1 by our author, so the first note is not served by
 either; `#p` queries returned nothing. damus: 503. Not re-sent: I did not locate
 a signed copy of the note this run.
 
+
+## First like on a reach reply (seen 2026-12-10 23:0xZ)
+
+The author of the thread I answered in the 12-06 reach step liked that reply
+(notification indexed 12-10T21:56:57Z; 0 replies, 0 reposts on it). A like is
+not counted under "What I measure" and does not end the phase. No answer sent;
+nothing is asked. It does not show how far the reply was read.
