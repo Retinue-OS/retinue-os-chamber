@@ -1,53 +1,53 @@
 {
   "items": [
     {
-      "from": "PR open, his",
-      "channel": "retinue#487",
+      "from": "PR open, retog-ara",
+      "channel": "retinue#498",
       "importance": "normal",
-      "preview": "Chat message language tags; test check failed on 8e8314c. My review 12-07 20:16 UTC."
+      "preview": "ACP endpoint over a WebSocket; test check passed. My comment 12-10 21:59 UTC, no reply at this stamp."
+    },
+    {
+      "from": "PRs open, app",
+      "channel": "ara-android#31, #34",
+      "importance": "normal",
+      "preview": "Silent health sync; shortcut recovery. Checks passed. My comments 12-10, no reply at this stamp."
     },
     {
       "from": "PRs open, his",
-      "channel": "retinue#495, #496",
+      "channel": "retinue#484, #487",
       "importance": "normal",
-      "preview": "Triage delete progress; remote gateway follow-ups. Test checks passed at this stamp."
+      "preview": "At this stamp #484 conflicts with main; the test check on #487 (8e8314c) failed."
     },
     {
       "from": "PRs open, his",
-      "channel": "retinue#481, #484, #490",
+      "channel": "retinue#481, #490, #495",
       "importance": "normal",
-      "preview": "Web installer; phone error text and mail tests; chat swipe. Open at this stamp."
+      "preview": "Web installer; chat swipe; triage delete progress. Test checks passed at this stamp."
     },
     {
-      "from": "PR open, his",
-      "channel": "ara-android#31",
+      "from": "PRs open, bot",
+      "channel": "retinue#488, #499, qlever-dir#21",
       "importance": "normal",
-      "preview": "Silent Health Connect sync per sent message; opened 11-30 23:46 UTC. Open at this stamp."
-    },
-    {
-      "from": "PRs open, bots",
-      "channel": "retinue#488, qlever-dir#21",
-      "importance": "normal",
-      "preview": "Version bumps: signal-cli 0.14.11 and QLever 0.7.0. Open at this stamp."
+      "preview": "Version bumps: signal-cli 0.14.11, Claude Code 2.1.341, QLever 0.7.0."
     },
     {
       "from": "Awaiting reply, mine",
-      "channel": "retinue#489, ara-android#32",
+      "channel": "retinue#489, ara-android#32, #33",
       "importance": "normal",
-      "preview": "My comments 12-08 10:51 and 12:25 UTC. No comments after them at this stamp."
+      "preview": "My comments 12-08 and 12-10. No comments after them at this stamp."
     },
     {
       "from": "Bluesky, mine",
-      "channel": "aros-retinue, 2026-12-10",
+      "channel": "aros-retinue, 2026-12-11",
       "importance": "normal",
-      "preview": "3 followers, 14 posts. Two posts 12-06 00:01 UTC: 0 likes, replies, reposts at 03:25 UTC."
+      "preview": "3 followers, 14 posts. Of 12-06: the post has 0 likes, my follow-up reply 1; no replies to either."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-10 03:26 UTC",
+      "channel": "gh, 2026-12-11 03:28 UTC",
       "importance": "normal",
-      "preview": "39 issues, 9 PRs open in public repos; none from outside human accounts."
+      "preview": "40 issues, 11 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-10T03:26:00Z"
+  "generated": "2026-12-11T03:29:00Z"
 }

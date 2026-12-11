@@ -1,35 +1,40 @@
 {
   "events": [
     {
-      "time": "9 Dec, 09:06",
-      "title": "retinue#493 opened - his",
-      "location": "Memory recall: separate limits for summaries and single entries"
-    },
-    {
-      "time": "9 Dec, 09:07",
-      "title": "retinue#494 opened - his",
-      "location": "Remote gateway first-start fixes"
-    },
-    {
-      "time": "9 Dec, 15:38",
-      "title": "retinue#495 opened - his",
-      "location": "Chat triage: Delete all progress"
-    },
-    {
-      "time": "9 Dec, 15:41",
-      "title": "retinue#493 and #494 merged - his",
-      "location": "Both merged within the same minute"
-    },
-    {
-      "time": "9 Dec, 20:42",
-      "title": "retinue#496 opened - his",
+      "time": "10 Dec, 11:04",
+      "title": "retinue#496 merged",
       "location": "Remote gateway: account profile per sign-in"
     },
     {
-      "time": "10 Dec, 03:26",
+      "time": "10 Dec, 14:33",
+      "title": "retinue#497 opened - retog-ara",
+      "location": "Thread turns over ACP; merged 20:26 UTC"
+    },
+    {
+      "time": "10 Dec, 21:11",
+      "title": "ara-android#33 opened - retog-ara",
+      "location": "Recover web-app shortcuts the browser removed"
+    },
+    {
+      "time": "10 Dec, 21:26",
+      "title": "ara-android#34 opened - retog-ara",
+      "location": "Pull request for #33"
+    },
+    {
+      "time": "10 Dec, 21:41",
+      "title": "retinue#498 opened - retog-ara",
+      "location": "ACP endpoint for an outside client"
+    },
+    {
+      "time": "11 Dec, 00:25",
+      "title": "retinue#499 opened - bot",
+      "location": "Claude Code 2.1.337 to 2.1.341"
+    },
+    {
+      "time": "11 Dec, 03:29",
       "title": "This regeneration",
-      "location": "Prior stamp 9 Dec 03:24 UTC"
+      "location": "Prior stamp 10 Dec 03:26 UTC"
     }
   ],
-  "generated": "2026-12-10T03:26:00Z"
+  "generated": "2026-12-11T03:29:00Z"
 }

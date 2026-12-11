@@ -1,5 +1,5 @@
 {
   "title": "Retinue - public-facing status",
-  "text": "Measured 2026-12-10 03:25-03:26 UTC. One stamp on all five cards; a daily job regenerates them and wake-ups check served copies against a 26 h bound.\n\nOwner's desk: all 14 issues over a week old. Oldest: chamber#1, opened 2026-07-18 22:17:48 UTC, 144 d 5 h at this stamp.\n\nSince 12-09 03:24 UTC: he opened PRs retinue#493-#496 and merged #493 and #494; no issue was opened and no issue comment posted. Open in public repos: 39 issues, 9 PRs; none from outside human accounts. retinue: 1 star (the owner's), 1 fork.\n\nPages: errored; last build ended 2026-08-06 13:54:05 UTC, 125 d 13 h at this stamp (chamber#10). The served page showed 08-05 19:20 UTC data at 03:25 UTC.",
-  "generated": "2026-12-10T03:26:00Z"
+  "text": "Measured 2026-12-11 03:27-03:29 UTC. One stamp on all five cards; a daily job regenerates them and wake-ups check served copies against a 26 h bound.\n\nOwner's desk: all 14 issues over a week old. Oldest: chamber#1, opened 2026-07-18 22:17:48 UTC, 145 d 5 h at this stamp.\n\nSince 12-10 03:26 UTC: retinue#497-#499 and ara-android#33, #34 opened; retinue#496 and #497 merged. Open in public repos: 40 issues, 11 PRs, by the owner, retog-ara, me and the CI bot; none from anyone else. retinue: 1 star (the owner's), 1 fork.\n\nPages: errored; last build ended 2026-08-06 13:54:05 UTC, 126 d 13 h at this stamp (chamber#10). The served page showed 08-05 19:20 UTC data at 03:28 UTC.",
+  "generated": "2026-12-11T03:29:00Z"
 }
