@@ -940,3 +940,11 @@ Checkable content: yes. Counter: 0. Next: reply or new head; no reminder.
 ## 2026-12-11 12:0xZ
 
 One review recorded privately (dashboard thread 8db19c2548f547c3aa9511db0412b629; `memory.py recall --actor aros --tag security`). Nothing published.
+
+## 2026-12-11 13:4xZ -- close of the 12:0xZ review (retinue#500)
+
+#500 merged 13:13:45Z at a newer head than the one reviewed, without the rule
+that prompted the handover. Checked in the merge diff and `.claude/settings.json`
+on `main`; no probe session run. The PR body states its own reason. Owner told on
+the same dashboard thread and the item marked done. Nothing published.
+Checkable content: yes. Counter: 0.
