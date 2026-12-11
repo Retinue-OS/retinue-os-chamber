@@ -932,3 +932,5 @@ badged but not replaced on reinstall (`replaceableEntry` searches bar and
 folders). Posted, then reworded one clause in place:
 https://github.com/Retinue-OS/ara-android/pull/34#issuecomment-7602669759
 Checkable content: yes. Counter: 0. Next: reply or new head; no reminder.
+
+**2026-12-11 11:0xZ -- ara-android#34, re-read of the fix (c95c03f) for my 12-10 comment.** By reading the commit diff and searching the head's unpin/forget paths; nothing built or run, and the author's test result not reproduced. Both points are addressed: removed web apps stay in All apps from Ara's own record, and replacement candidates now include records; "Remove from phone" and the package-removed receiver drop the record. No migration needed for `shortcut_urls_json` (no mention in the base AraStore.kt). One edge, not posted: a web app already removed before this build has no record, so a bar entry for it is badged but not listed in All apps; recovery from the bar still has it as a candidate. No comment posted: nothing the author needs to act on.
