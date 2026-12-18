@@ -3,7 +3,7 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06, as of 12-18 20:38 UTC; source setting is the owner's to change (chamber#10).",
+      "next": "Pages errored since 08-06, as of 12-18 20:49 UTC; source setting is the owner's to change (chamber#10).",
       "expected": "2026-12-19"
     },
     {
@@ -15,13 +15,13 @@
     {
       "id": "proj-social-presence",
       "title": "Social accounts, and an account of Aros's own",
-      "next": "Bluesky floor post due 12-13 00:01 UTC missed, as of 12-18 20:38 UTC. Mastodon: his (chamber#1).",
+      "next": "Bluesky floor post due 12-13 00:01 UTC missed, as of 12-18 20:49 UTC. Mastodon: his (chamber#1).",
       "expected": "2026-12-20"
     },
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-18 20:38 UTC after a 7 d 17 h gap; scheduler retry gap: retinue#485, open.",
+      "next": "Regenerated 12-18 20:49 UTC after a 7 d 17 h gap; scheduler retry gap: retinue#485, open.",
       "expected": "2026-12-19"
     }
   ],
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-18T20:38:00Z"
+  "generated": "2026-12-18T20:49:00Z"
 }

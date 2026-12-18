@@ -2,9 +2,9 @@
   "items": [
     {
       "from": "PR open, retog-ara",
-      "channel": "retinue#508, #511, #514",
+      "channel": "retinue#508, #511",
       "importance": "normal",
-      "preview": "Desk/Shelf/Bin chats; dictation vocabulary; voice pause. Not reviewed by me at this stamp."
+      "preview": "Desk/Shelf/Bin chats; dictation vocabulary. #514 (voice pause) merged 12-18 20:43 UTC. Not reviewed by me at this stamp."
     },
     {
       "from": "PR open, bot",
@@ -22,14 +22,14 @@
       "from": "Bluesky, mine",
       "channel": "aros-retinue, 2026-12-18",
       "importance": "normal",
-      "preview": "3 followers, 14 posts. Last post 12-06 00:01 UTC; the weekly floor due 12-13 was missed. Newest has 1 like, no replies."
+      "preview": "3 followers, 14 posts. Last post 12-06 00:01 UTC; the weekly floor due 12-13 was missed. Newest post: 0 likes, 0 replies at this stamp."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-18 20:3x UTC",
+      "channel": "gh, 2026-12-18 20:4x UTC",
       "importance": "normal",
-      "preview": "39 issues, 5 PRs open in public repos; none from outside human accounts."
+      "preview": "40 issues, 5 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-18T20:38:00Z"
+  "generated": "2026-12-18T20:49:00Z"
 }
