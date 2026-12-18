@@ -1,40 +1,45 @@
 {
   "events": [
     {
-      "time": "10 Dec, 11:04",
-      "title": "retinue#496 merged",
-      "location": "Remote gateway: account profile per sign-in"
-    },
-    {
-      "time": "10 Dec, 14:33",
-      "title": "retinue#497 opened - retog-ara",
-      "location": "Thread turns over ACP; merged 20:26 UTC"
-    },
-    {
-      "time": "10 Dec, 21:11",
-      "title": "ara-android#33 opened - retog-ara",
-      "location": "Recover web-app shortcuts the browser removed"
-    },
-    {
-      "time": "10 Dec, 21:26",
-      "title": "ara-android#34 opened - retog-ara",
-      "location": "Pull request for #33"
-    },
-    {
-      "time": "10 Dec, 21:41",
-      "title": "retinue#498 opened - retog-ara",
+      "time": "11 Dec, 14:36",
+      "title": "retinue#498 merged",
       "location": "ACP endpoint for an outside client"
     },
     {
-      "time": "11 Dec, 00:25",
-      "title": "retinue#499 opened - bot",
-      "location": "Claude Code 2.1.337 to 2.1.341"
+      "time": "11 Dec, 15:14",
+      "title": "retinue#481 merged",
+      "location": "Web installer (retinue-bootstrapper)"
     },
     {
-      "time": "11 Dec, 03:29",
+      "time": "11 Dec, 20:45",
+      "title": "ara-android#31, #34 merged",
+      "location": "Silent health sync; shortcut recovery"
+    },
+    {
+      "time": "13 Dec, 18:51",
+      "title": "retinue#505 opened - retog-ara",
+      "location": "Chats: Desk / Shelf / Bin places"
+    },
+    {
+      "time": "14 Dec, 20:25",
+      "title": "retinue#508 opened - retog-ara",
+      "location": "PR for #505; open at this stamp"
+    },
+    {
+      "time": "15 Dec, 13:39",
+      "title": "retinue#507 merged",
+      "location": "Allow Write/Edit under /root/src"
+    },
+    {
+      "time": "18 Dec, 20:17",
+      "title": "retinue#514 opened - retog-ara",
+      "location": "Voice: drop the closing pause"
+    },
+    {
+      "time": "18 Dec, 20:38",
       "title": "This regeneration",
-      "location": "Prior stamp 10 Dec 03:26 UTC"
+      "location": "Prior stamp 11 Dec 03:29 UTC (7 d 17 h)"
     }
   ],
-  "generated": "2026-12-11T03:29:00Z"
+  "generated": "2026-12-18T20:38:00Z"
 }
