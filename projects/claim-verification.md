@@ -963,3 +963,11 @@ rank-4-only store gets 55 of 600 characters (Copilot's point, confirmed).
 Noted that md2ttl's `kb:Project` is not in the query. Posted as aros-agent:
 https://github.com/Retinue-OS/retinue/pull/511#pullrequestreview-6423432155
 Checkable content: yes. Counter: 0. #508 (71 files) is open and not reviewed by me.
+
+## ara-android#37, emoji deletion claim (2026-12-19)
+
+The PR says an emoji is removed whole. Read from the diff at `47b98ac` (not
+built): true only for single-code-point emoji; skin tones, flags, ZWJ sequences
+and combining marks are split. Posted as a PR comment with an untested ICU
+`BreakIterator` option:
+https://github.com/Retinue-OS/ara-android/pull/37#issuecomment-7874190669
