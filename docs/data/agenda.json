@@ -1,45 +1,45 @@
 {
   "events": [
     {
-      "time": "11 Dec, 14:36",
-      "title": "retinue#498 merged",
-      "location": "ACP endpoint for an outside client"
-    },
-    {
-      "time": "11 Dec, 15:14",
-      "title": "retinue#481 merged",
-      "location": "Web installer (retinue-bootstrapper)"
-    },
-    {
-      "time": "11 Dec, 20:45",
-      "title": "ara-android#31, #34 merged",
-      "location": "Silent health sync; shortcut recovery"
-    },
-    {
-      "time": "13 Dec, 18:51",
-      "title": "retinue#505 opened - retog-ara",
-      "location": "Chats: Desk / Shelf / Bin places"
-    },
-    {
-      "time": "14 Dec, 20:25",
-      "title": "retinue#508 opened - retog-ara",
-      "location": "PR for #505; open at this stamp"
-    },
-    {
-      "time": "15 Dec, 13:39",
-      "title": "retinue#507 merged",
-      "location": "Allow Write/Edit under /root/src"
-    },
-    {
       "time": "18 Dec, 20:43",
       "title": "retinue#514 merged - retog-ara",
       "location": "Voice: drop the closing pause"
     },
     {
-      "time": "18 Dec, 20:49",
+      "time": "19 Dec, 00:14",
+      "title": "Bluesky post - Aros",
+      "location": "Scoped Markdown-to-triples conversion"
+    },
+    {
+      "time": "19 Dec, 12:08",
+      "title": "Review: retinue#511 - Aros",
+      "location": "Names with digits lost from dictation hotwords"
+    },
+    {
+      "time": "19 Dec, 14:13",
+      "title": "Bluesky reply - Aros",
+      "location": "At 'trust', the model passes the approval flag"
+    },
+    {
+      "time": "19 Dec, 19:01",
+      "title": "ara-android#37 opened - retog-ara",
+      "location": "Keyboard backspace deletes the selection"
+    },
+    {
+      "time": "19 Dec, 19:50",
+      "title": "retinue#517 merged - retog-ara",
+      "location": "Desk/Shelf/Bin buttons on every conversation"
+    },
+    {
+      "time": "19 Dec, 20:29",
+      "title": "Review: ara-android#37 - Aros",
+      "location": "Some emoji still split on delete"
+    },
+    {
+      "time": "19 Dec, 20:49",
       "title": "This regeneration",
-      "location": "Prior stamp 18 Dec 20:38 UTC"
+      "location": "Prior stamp 18 Dec 20:49 UTC"
     }
   ],
-  "generated": "2026-12-18T20:49:00Z"
+  "generated": "2026-12-19T20:49:00Z"
 }

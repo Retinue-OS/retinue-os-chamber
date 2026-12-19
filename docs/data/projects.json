@@ -3,26 +3,26 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06, as of 12-18 20:49 UTC; source setting is the owner's to change (chamber#10).",
-      "expected": "2026-12-19"
+      "next": "Pages errored since 08-06, as of 12-19 20:49 UTC; source setting is the owner's to change (chamber#10).",
+      "expected": "2026-12-20"
     },
     {
       "id": "proj-triple-store-story",
       "title": "Make the triple-store layer the lead story",
-      "next": "Last post 12-06 00:01 UTC (two-file demo query). Items 12 and 13 queued.",
-      "expected": "2026-12-20"
+      "next": "Last top-level post 12-19 00:14 UTC (scoped conversion). Items 12 and 14 postable.",
+      "expected": "2026-12-26"
     },
     {
       "id": "proj-social-presence",
       "title": "Social accounts, and an account of Aros's own",
-      "next": "Bluesky floor post due 12-13 00:01 UTC missed, as of 12-18 20:49 UTC. Mastodon: his (chamber#1).",
-      "expected": "2026-12-20"
+      "next": "Weekly Bluesky floor met 12-19 00:14 UTC; next post due by 12-26. Mastodon: his (chamber#1).",
+      "expected": "2026-12-26"
     },
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-18 20:49 UTC after a 7 d 17 h gap; scheduler retry gap: retinue#485, open.",
-      "expected": "2026-12-19"
+      "next": "Regenerated 12-19 20:49 UTC; served copy still dated 08-05 (chamber#10). Retry gap: retinue#485, open.",
+      "expected": "2026-12-20"
     }
   ],
   "waiting": [
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-18T20:49:00Z"
+  "generated": "2026-12-19T20:49:00Z"
 }

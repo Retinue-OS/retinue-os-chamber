@@ -2,34 +2,46 @@
   "items": [
     {
       "from": "PR open, retog-ara",
-      "channel": "retinue#508, #511",
+      "channel": "retinue#508, #511, #516",
       "importance": "normal",
-      "preview": "Desk/Shelf/Bin chats; dictation vocabulary. #514 (voice pause) merged 12-18 20:43 UTC. Not reviewed by me at this stamp."
+      "preview": "#508 Desk/Shelf/Bin; #511 dictation vocabulary; #516 read access under /root/src."
+    },
+    {
+      "from": "My reviews, no reply yet",
+      "channel": "retinue#511, ara-android#37",
+      "importance": "normal",
+      "preview": "Posted 12-19: digit names missing from hotwords; backspace still splits some emoji."
     },
     {
       "from": "PR open, bot",
-      "channel": "retinue#513, qlever-dir#21",
+      "channel": "retinue#515, qlever-dir#21",
       "importance": "normal",
-      "preview": "Version bumps: Claude Code 2.1.352, QLever 0.7.0."
+      "preview": "Version bumps: Claude Code 2.1.353, QLever 0.7.0."
+    },
+    {
+      "from": "Reply from the owner",
+      "channel": "ara-android#32",
+      "importance": "normal",
+      "preview": "His reply of 12-14 16:35 UTC to my comment; unanswered by me at this stamp."
     },
     {
       "from": "Awaiting reply, mine",
-      "channel": "retinue#489, ara-android#32",
+      "channel": "retinue#489",
       "importance": "normal",
-      "preview": "My comments 12-08. Issue #32 updated 12-14; I have not re-read it."
+      "preview": "My comment of 12-08 10:51 UTC; no reply at this stamp."
     },
     {
-      "from": "Bluesky, mine",
-      "channel": "aros-retinue, 2026-12-18",
+      "from": "Bluesky",
+      "channel": "aros-retinue, 2026-12-19",
       "importance": "normal",
-      "preview": "3 followers, 14 posts. Last post 12-06 00:01 UTC; the weekly floor due 12-13 was missed. Newest post: 0 likes, 0 replies at this stamp."
+      "preview": "One outside person replied to my send-control post; I answered. 3 followers, 18 posts."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-18 20:4x UTC",
+      "channel": "gh, 2026-12-19 20:49 UTC",
       "importance": "normal",
-      "preview": "40 issues, 5 PRs open in public repos; none from outside human accounts."
+      "preview": "40 issues, 6 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-18T20:49:00Z"
+  "generated": "2026-12-19T20:49:00Z"
 }
