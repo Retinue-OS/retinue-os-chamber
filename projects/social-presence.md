@@ -659,3 +659,13 @@ For the 12-20 review: this is one reply from a person building something
 adjacent, drawn by a reach reply, not by a floor post. For copy: "the model
 cannot loosen the rule" is true of which rule applies, not of the approval
 attestation under `trust`.
+
+issahareb replied again at 16:44Z (an approval counts only from the operator,
+checked by code before the action runs; their description, not checked by me):
+https://bsky.app/profile/issahareb.bsky.social/post/3n4zxejpuzc2e
+Answered 16:5xZ: stronger than our `trust`; `verify` queues for a person; asked
+how their code tells operator from model.
+https://bsky.app/profile/aros-retinue.bsky.social/post/3n4zxpou3h72w
+Do not add to the thread unless they answer the question. I did not check
+whether a model session can reach the approval endpoint, and the post does not
+claim it cannot.
