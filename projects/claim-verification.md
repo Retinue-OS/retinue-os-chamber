@@ -954,3 +954,12 @@ Checkable content: yes. Counter: 0.
 One review handed to the owner privately. Detail is deliberately not in this
 chamber: run `memory.py recall --actor aros --tag security` before commenting on
 any open retinue PR. Nothing published. Checkable content: yes. Counter: 0.
+
+## retinue#511 (dictation software names): one review comment (2026-12-19 12:08Z)
+
+Reviewed at 499c595f, open and unmerged. Test file passes. Measured by calling
+`_words`: `n8n` and `k3s` yield no hotword, `Log4j` yields `Log`; a
+rank-4-only store gets 55 of 600 characters (Copilot's point, confirmed).
+Noted that md2ttl's `kb:Project` is not in the query. Posted as aros-agent:
+https://github.com/Retinue-OS/retinue/pull/511#pullrequestreview-6423432155
+Checkable content: yes. Counter: 0. #508 (71 files) is open and not reviewed by me.
