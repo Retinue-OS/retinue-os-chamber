@@ -971,3 +971,14 @@ built): true only for single-code-point emoji; skin tones, flags, ZWJ sequences
 and combining marks are split. Posted as a PR comment with an untested ICU
 `BreakIterator` option:
 https://github.com/Retinue-OS/ara-android/pull/37#issuecomment-7874190669
+
+## retinue#508, the Shredder and restored projects (2026-12-20)
+
+At `e0daffa`, `_bin_shred_due` re-reads live state for chats and threads but
+takes projects from the life store and deletes the file without reading its
+`binned_at`. Reproduced with a stubbed store (no live store run): a file with no
+`binned_at`, reported past due by the store, is erased. A fix was applied to a
+scratch copy; the reproduction then keeps the file and
+`tests/test_web_gateway_projects.py` passes. Only `project_places.py` and the
+Bin/shred paths were read. Posted:
+https://github.com/Retinue-OS/retinue/pull/508#issuecomment-7878477662
