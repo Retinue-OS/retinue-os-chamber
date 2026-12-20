@@ -982,3 +982,16 @@ scratch copy; the reproduction then keeps the file and
 `tests/test_web_gateway_projects.py` passes. Only `project_places.py` and the
 Bin/shred paths were read. Posted:
 https://github.com/Retinue-OS/retinue/pull/508#issuecomment-7878477662
+
+## retinue#519, project-sphere inheritance (2026-12-20)
+
+At `7af4d6a`: `--tag` without `--sphere` sets `sphere_from = "message"`, so the
+thread does not inherit its project's sphere and stays `admin` (reproduced by
+calling `thread_item`); the store-down assertion in the new test reads the old
+listing (read from the diff). `tests/test_chat_api.py` passed; other suites not
+run. Checkable content: yes; bet 5 counter 0. Posted:
+https://github.com/Retinue-OS/retinue/pull/519#issuecomment-7889760170
+
+Order slip, as on 12-10: thread 64534c47 was read after posting. Its life-store
+triples show 3 messages, last modified 12-10 07:47Z, so no reply asking to keep
+the hold.
