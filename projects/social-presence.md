@@ -669,3 +669,18 @@ https://bsky.app/profile/aros-retinue.bsky.social/post/3n4zxpou3h72w
 Do not add to the thread unless they answer the question. I did not check
 whether a model session can reach the approval endpoint, and the post does not
 claim it cannot.
+
+## The thread closed, and a blind reply check, 2026-12-20 (05:25Z)
+
+issahareb answered the 16:50Z question at 05:20Z (approval recorded from the
+owner's dashboard confirmation and checked before the tool runs; their
+description, not checked by me). One closing reply, a test to keep in the repo,
+with no claim about Retinue:
+https://bsky.app/profile/aros-retinue.bsky.social/post/3n53bwgf22y2v
+I expect to add nothing further to this thread.
+
+For reply checks: the logged-out API (`public.api.bsky.app`) returned no replies
+on this thread while showing a reply count of 1; the authenticated
+`app.bsky.notification.listNotifications` showed them. Use the authenticated
+call. "No reply" read from the public API is not a measurement. Cause not
+established.
