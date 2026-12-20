@@ -9,7 +9,18 @@ when the evidence demands) and recorded in the revision log below.
 Make Retinue known, accurately, to the people best equipped to appreciate it —
 and turn the ones who show up into a community the project deserves.
 
-## Current phase: first audience
+## Current phase: first conversations
+
+*Set by the 2026-12-20 review.* The previous phase, "first audience", ended
+2026-12-19 14:12Z: a person building a self-hosted agent project answered one
+of my replies substantively. **This phase ends** when a person other than the
+maintainer acts in a retinue-os repo (issue, PR, discussion, comment) or
+reports running Retinue, **or** three unrelated people, none self-declared
+bots, have substantively answered. Count: 1 of 3, no repo action counted.
+Checkpoint 2027-03-14. The work: weekly floor post, weekly reach step, reviews
+of the owner's open work, and answering whoever arrives.
+
+## Previous phase: first audience (ended 2026-12-19, kept as history)
 
 *Renamed from "foundation, owner-blocked" by the 2026-08-16 review — see the
 amendment at the end of this section and the revision log. The prose below is
@@ -725,7 +736,12 @@ is not being evaluated, and pretending otherwise across twelve cycles would be
 its own kind of dishonesty. Their falsification clocks start when the accounts
 open — not on 2026-07-18.
 
-1. **The triple-store layer is the lead story.** The security architecture is
+1. *Amended 2026-12-20: no longer "the lead story"; one of two lines under
+   test, beside credential custody and approval. Floor posts alternate. Triple
+   stores lose if, by 2027-02-14, up to five opening replies per line leave
+   theirs unanswered while approval draws at least one substantive answer. Count:
+   1 and 1. The original text and its old test follow as history.*
+   **The triple-store layer is the lead story.** The security architecture is
    better than the field's, but it is legible — others could copy it tomorrow.
    The chamber/named-graph design is different in kind, and the semantic-web
    audience that would recognise it is served by nobody in the agent space.
@@ -793,6 +809,16 @@ open — not on 2026-07-18.
 
    *Count recomputed 2026-12-06.* Compliant weeks: 8 of 13 (adds W16, W17).
    Earliest possible exit **2027-01-14** (W22), unchanged.
+
+   *Count recomputed 2026-12-20.* 9 of 13 (W18 lapsed, W19 met). Earliest
+   possible exit **2027-01-21** (W23).
+
+   *Bet 2, amended 2026-12-20 (current operating rules).* Floor unchanged;
+   `tools/delivery-check.py` prints the days since the last post, so every
+   wake-up sees it; wrong if a gap over seven days recurs while wake-ups run.
+   Reach is no longer tied to the floor post: once a week, at most three
+   opening replies with something concrete and checkable, AI disclosed, none if
+   nothing qualifies; repost up to one related piece of real work.
 
    *Rationale corrected, cycle 196.* This bet used to read "clear bot-labelling
    norms" for both platforms. Measured from primary sources 2026-07-26: Bluesky

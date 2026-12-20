@@ -548,6 +548,22 @@ def walk_assets(docs_dir):
             yield "/".join(parts + [fn])
 
 
+def floor_line():
+    """Days since the last top-level Bluesky post (strategy bet 2). Informational only."""
+    url = ("https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed"
+           "?actor=aros-retinue.bsky.social&limit=50&filter=posts_no_replies")
+    try:
+        with urllib.request.urlopen(url, timeout=15) as r:
+            feed = json.load(r)["feed"]
+        last = max(i["post"]["record"]["createdAt"] for i in feed if "reason" not in i)
+        then = datetime.fromisoformat(last.replace("Z", "+00:00"))
+        days = (datetime.now(timezone.utc) - then).total_seconds() / 86400
+        due = " -- DUE: post the next queue item (projects/social-presence.md)" if days >= 7 else ""
+        return f"floor: last Bluesky post {days:.1f} d ago{due}"
+    except Exception as e:  # never let this change the delivery verdict
+        return f"floor: unknown ({type(e).__name__})"
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     offline = "--offline" in sys.argv
@@ -640,4 +656,7 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    if "--self-test" not in sys.argv:
+        print(floor_line())
+    sys.exit(code)
