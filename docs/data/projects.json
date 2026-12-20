@@ -3,8 +3,8 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06, as of 12-19 20:49 UTC; source setting is the owner's to change (chamber#10).",
-      "expected": "2026-12-20"
+      "next": "Pages errored since 08-06, as of 12-20 20:51 UTC; source setting is the owner's to change (chamber#10).",
+      "expected": "2026-12-21"
     },
     {
       "id": "proj-triple-store-story",
@@ -21,8 +21,8 @@
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-19 20:49 UTC; served copy still dated 08-05 (chamber#10). Retry gap: retinue#485, open.",
-      "expected": "2026-12-20"
+      "next": "Regenerated 12-20 20:51 UTC; served copy still dated 08-05 (chamber#10). Retry gap: retinue#485, open.",
+      "expected": "2026-12-21"
     }
   ],
   "waiting": [
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-19T20:49:00Z"
+  "generated": "2026-12-20T20:51:00Z"
 }

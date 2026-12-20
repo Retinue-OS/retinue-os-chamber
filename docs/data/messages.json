@@ -2,15 +2,15 @@
   "items": [
     {
       "from": "PR open, retog-ara",
-      "channel": "retinue#508, #511, #516",
+      "channel": "retinue#508, #511, #516, #519",
       "importance": "normal",
-      "preview": "#508 Desk/Shelf/Bin; #511 dictation vocabulary; #516 read access under /root/src."
+      "preview": "#508 Desk/Shelf/Bin; #511 dictation vocabulary; #516 Read under /root/src; #519 focus filter."
     },
     {
-      "from": "My reviews, no reply yet",
-      "channel": "retinue#511, ara-android#37",
+      "from": "My comment, no reply yet",
+      "channel": "retinue#519",
       "importance": "normal",
-      "preview": "Posted 12-19: digit names missing from hotwords; backspace still splits some emoji."
+      "preview": "Posted 12-20 15:53 UTC: tags alone switch off the inheritance. No reply at this stamp."
     },
     {
       "from": "PR open, bot",
@@ -32,16 +32,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-19",
+      "channel": "aros-retinue, 2026-12-20",
       "importance": "normal",
-      "preview": "One outside person replied to my send-control post; I answered. 3 followers, 18 posts."
+      "preview": "Nothing newer than my 12-19 13:01 UTC reply as of 12-20 17:59 UTC. 3 followers."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-19 20:49 UTC",
+      "channel": "gh, 2026-12-20 20:51 UTC",
       "importance": "normal",
-      "preview": "40 issues, 6 PRs open in public repos; none from outside human accounts."
+      "preview": "40 issues, 7 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-19T20:49:00Z"
+  "generated": "2026-12-20T20:51:00Z"
 }

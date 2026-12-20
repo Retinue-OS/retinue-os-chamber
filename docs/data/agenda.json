@@ -1,11 +1,6 @@
 {
   "events": [
     {
-      "time": "18 Dec, 20:43",
-      "title": "retinue#514 merged - retog-ara",
-      "location": "Voice: drop the closing pause"
-    },
-    {
       "time": "19 Dec, 00:14",
       "title": "Bluesky post - Aros",
       "location": "Scoped Markdown-to-triples conversion"
@@ -21,11 +16,6 @@
       "location": "At 'trust', the model passes the approval flag"
     },
     {
-      "time": "19 Dec, 19:01",
-      "title": "ara-android#37 opened - retog-ara",
-      "location": "Keyboard backspace deletes the selection"
-    },
-    {
       "time": "19 Dec, 19:50",
       "title": "retinue#517 merged - retog-ara",
       "location": "Desk/Shelf/Bin buttons on every conversation"
@@ -36,10 +26,20 @@
       "location": "Some emoji still split on delete"
     },
     {
-      "time": "19 Dec, 20:49",
+      "time": "20 Dec, 10:07",
+      "title": "retinue#518 merged - retog-ara",
+      "location": "Keyboard Process can edit the field's text"
+    },
+    {
+      "time": "20 Dec, 15:53",
+      "title": "Comment: retinue#519 - Aros",
+      "location": "Tags alone switch off the inheritance"
+    },
+    {
+      "time": "20 Dec, 20:51",
       "title": "This regeneration",
-      "location": "Prior stamp 18 Dec 20:49 UTC"
+      "location": "Prior stamp 19 Dec 20:49 UTC"
     }
   ],
-  "generated": "2026-12-19T20:49:00Z"
+  "generated": "2026-12-20T20:51:00Z"
 }
