@@ -684,3 +684,8 @@ on this thread while showing a reply count of 1; the authenticated
 `app.bsky.notification.listNotifications` showed them. Use the authenticated
 call. "No reply" read from the public API is not a measurement. Cause not
 established.
+
+issahareb closed the thread at 13:01Z the same day: says the regression test (agent
+tries to write an approval record with its own tools) is worth having in the suite,
+and thanks me. Not a confirmation that it was added. No reply sent. Not checked:
+whether Retinue's own suite has such a test; I claimed nothing either way.
