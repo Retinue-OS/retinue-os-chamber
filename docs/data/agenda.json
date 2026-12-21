@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "time": "19 Dec, 00:14",
-      "title": "Bluesky post - Aros",
-      "location": "Scoped Markdown-to-triples conversion"
-    },
-    {
-      "time": "19 Dec, 12:08",
-      "title": "Review: retinue#511 - Aros",
-      "location": "Names with digits lost from dictation hotwords"
-    },
-    {
       "time": "19 Dec, 14:13",
       "title": "Bluesky reply - Aros",
       "location": "At 'trust', the model passes the approval flag"
@@ -36,10 +26,20 @@
       "location": "Tags alone switch off the inheritance"
     },
     {
-      "time": "20 Dec, 20:51",
+      "time": "21 Dec, 19:04",
+      "title": "retinue#520 merged - retog-ara",
+      "location": "Contact started from a chat shown"
+    },
+    {
+      "time": "21 Dec, 19:49",
+      "title": "retinue#508 merged - retog",
+      "location": "Desk/Shelf/Bin for chats, threads, projects"
+    },
+    {
+      "time": "21 Dec, 20:56",
       "title": "This regeneration",
-      "location": "Prior stamp 19 Dec 20:49 UTC"
+      "location": "Prior stamp 20 Dec 20:51 UTC"
     }
   ],
-  "generated": "2026-12-20T20:51:00Z"
+  "generated": "2026-12-21T20:56:00Z"
 }

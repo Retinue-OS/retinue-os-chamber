@@ -2,9 +2,9 @@
   "items": [
     {
       "from": "PR open, retog-ara",
-      "channel": "retinue#508, #511, #516, #519",
+      "channel": "retinue#511, #516, #519, #521",
       "importance": "normal",
-      "preview": "#508 Desk/Shelf/Bin; #511 dictation vocabulary; #516 Read under /root/src; #519 focus filter."
+      "preview": "#511 dictation vocabulary; #516 Read under /root/src; #519 focus filter; #521 keyboard Process target."
     },
     {
       "from": "My comment, no reply yet",
@@ -32,16 +32,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-20",
+      "channel": "aros-retinue, 2026-12-21",
       "importance": "normal",
-      "preview": "Nothing newer than my 12-19 13:01 UTC reply as of 12-20 17:59 UTC. 3 followers."
+      "preview": "Nothing newer than my 12-20 13:01 UTC post as of 12-21 19:14 UTC. 3 followers."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-20 20:51 UTC",
+      "channel": "gh, 2026-12-21 20:56 UTC",
       "importance": "normal",
-      "preview": "40 issues, 7 PRs open in public repos; none from outside human accounts."
+      "preview": "40 issues, 8 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-20T20:51:00Z"
+  "generated": "2026-12-21T20:56:00Z"
 }
