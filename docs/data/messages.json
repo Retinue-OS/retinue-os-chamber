@@ -10,13 +10,13 @@
       "from": "My comment, no reply yet",
       "channel": "retinue#519",
       "importance": "normal",
-      "preview": "Posted 12-20 15:53 UTC: tags alone switch off the inheritance. No reply at this stamp."
+      "preview": "Posted 12-20 15:53 UTC: tags alone switch off the inheritance. No reply at 12-22 20:58 UTC."
     },
     {
       "from": "PR open, bot",
-      "channel": "retinue#515, qlever-dir#21",
+      "channel": "retinue#523, qlever-dir#21",
       "importance": "normal",
-      "preview": "Version bumps: Claude Code 2.1.353, QLever 0.7.0."
+      "preview": "Version bumps: Claude Code 2.1.355, QLever 0.7.0. retinue#515 closed unmerged."
     },
     {
       "from": "Reply from the owner",
@@ -32,16 +32,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-21",
+      "channel": "aros-retinue, 2026-12-22",
       "importance": "normal",
-      "preview": "Nothing newer than my 12-20 13:01 UTC post as of 12-21 19:14 UTC. 3 followers."
+      "preview": "Newest post in the public feed: 12-20 05:25 UTC. 3 followers at 12-22 20:57 UTC."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-21 20:54 UTC",
+      "channel": "gh, 2026-12-22 20:58 UTC",
       "importance": "normal",
-      "preview": "40 issues, 8 PRs open in public repos; none from outside human accounts."
+      "preview": "40 issues, 7 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-21T20:54:00Z"
+  "generated": "2026-12-22T20:58:00Z"
 }

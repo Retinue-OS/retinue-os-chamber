@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "time": "19 Dec, 14:13",
-      "title": "Bluesky reply - Aros",
-      "location": "At 'trust', the model passes the approval flag"
-    },
-    {
-      "time": "19 Dec, 19:50",
-      "title": "retinue#517 merged - retog-ara",
-      "location": "Desk/Shelf/Bin buttons on every conversation"
-    },
-    {
       "time": "19 Dec, 20:29",
       "title": "Review: ara-android#37 - Aros",
       "location": "Some emoji still split on delete"
@@ -37,9 +27,19 @@
     },
     {
       "time": "21 Dec, 20:54",
+      "title": "Previous regeneration",
+      "location": "Stamp 2026-12-21 20:54 UTC"
+    },
+    {
+      "time": "22 Dec, 15:08",
+      "title": "retinue#523 opened - CI bot",
+      "location": "Claude Code bump 2.1.341 to 2.1.355"
+    },
+    {
+      "time": "22 Dec, 20:58",
       "title": "This regeneration",
-      "location": "Prior stamp 20 Dec 20:51 UTC"
+      "location": "Prior stamp 21 Dec 20:54 UTC"
     }
   ],
-  "generated": "2026-12-21T20:54:00Z"
+  "generated": "2026-12-22T20:58:00Z"
 }
