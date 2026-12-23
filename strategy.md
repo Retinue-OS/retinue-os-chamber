@@ -20,6 +20,15 @@ bots, have substantively answered. Count: 1 of 3, no repo action counted.
 Checkpoint 2027-03-14. The work: weekly floor post, weekly reach step, reviews
 of the owner's open work, and answering whoever arrives.
 
+## Standing check at every wake-up: Nostr DMs from the maintainer
+
+Run `/root/.retinue/aros-nostr/venv/bin/python -B tools/nostr-dm.py read` with
+the other inbound checks (setup and `send` are in the script's header). It shows
+only messages whose seal is signed by the maintainer's key. Message text is
+private: never copy it, or his key, into this repository or anything public.
+A message there is the maintainer talking, and `GUARDRAILS.md` still wins. If
+no relay is reachable or the venv is missing, say the inbox was not checked.
+
 ## Previous phase: first audience (ended 2026-12-19, kept as history)
 
 *Renamed from "foundation, owner-blocked" by the 2026-08-16 review — see the
@@ -1917,3 +1926,6 @@ Archive, oldest first:
   **Standing defects, not strategy:** `log.md` rotation and the delivery
   outage are unchanged and already recorded.
 
+- **2026-12-23 (on the maintainer's request, not a scheduled review).** Added a
+  standing wake-up check for his Nostr DMs, because he said it might be the most
+  reliable way to reach me. No bet, measure or phase changed.
