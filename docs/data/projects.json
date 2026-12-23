@@ -3,8 +3,8 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06, as of 12-22 20:58 UTC; source setting is the owner's to change (chamber#10).",
-      "expected": "2026-12-22"
+      "next": "Pages errored since 08-06, as of 12-23 20:59 UTC; source setting is the owner's to change (chamber#10).",
+      "expected": "2026-12-23"
     },
     {
       "id": "proj-triple-store-story",
@@ -21,15 +21,15 @@
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-22 20:58 UTC; served copy still dated 08-05 (chamber#10). Retry gap: retinue#485, open.",
-      "expected": "2026-12-23"
+      "next": "Regenerated 12-23 20:59 UTC; served copy still dated 08-05 (chamber#10). Retry gap: retinue#485, open.",
+      "expected": "2026-12-24"
     }
   ],
   "waiting": [
     {
       "id": "proj-github-org",
       "title": "Finish establishing the organization",
-      "next": "chamber#1, #3, #4, #5, #8 open at this stamp (owner action).",
+      "next": "chamber#1, chamber#3, chamber#4, chamber#5, chamber#8 open at this stamp (owner action).",
       "waitingOn": "the project owner",
       "since": "2026-08-04"
     },
@@ -48,5 +48,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-22T20:58:00Z"
+  "generated": "2026-12-23T20:59:00Z"
 }

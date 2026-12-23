@@ -1,24 +1,9 @@
 {
   "events": [
     {
-      "time": "19 Dec, 20:29",
-      "title": "Review: ara-android#37 - Aros",
-      "location": "Some emoji still split on delete"
-    },
-    {
-      "time": "20 Dec, 10:07",
-      "title": "retinue#518 merged - retog-ara",
-      "location": "Keyboard Process can edit the field's text"
-    },
-    {
       "time": "20 Dec, 15:53",
       "title": "Comment: retinue#519 - Aros",
       "location": "Tags alone switch off the inheritance"
-    },
-    {
-      "time": "21 Dec, 19:04",
-      "title": "retinue#520 merged - retog-ara",
-      "location": "Contact started from a chat shown"
     },
     {
       "time": "21 Dec, 19:49",
@@ -26,20 +11,35 @@
       "location": "Desk/Shelf/Bin for chats, threads, projects"
     },
     {
-      "time": "21 Dec, 20:54",
-      "title": "Previous regeneration",
-      "location": "Stamp 2026-12-21 20:54 UTC"
-    },
-    {
-      "time": "22 Dec, 15:08",
-      "title": "retinue#523 opened - CI bot",
-      "location": "Claude Code bump 2.1.341 to 2.1.355"
-    },
-    {
       "time": "22 Dec, 20:58",
+      "title": "Previous regeneration",
+      "location": "Stamp 2026-12-22 20:58 UTC"
+    },
+    {
+      "time": "23 Dec, 14:59",
+      "title": "retinue#524 opened - CI bot",
+      "location": "Claude Code bump 2.1.341 to 2.1.357"
+    },
+    {
+      "time": "23 Dec, 14:59",
+      "title": "retinue#523 closed - CI bot",
+      "location": "Superseded by the newer bump"
+    },
+    {
+      "time": "23 Dec, 17:57",
+      "title": "Reply: retinue#519 - retog-ara",
+      "location": "Both points taken"
+    },
+    {
+      "time": "23 Dec, 20:44",
+      "title": "retinue#519 merged - retog-ara",
+      "location": "Chats obey focus filter; threads inherit sphere"
+    },
+    {
+      "time": "23 Dec, 20:59",
       "title": "This regeneration",
-      "location": "Prior stamp 21 Dec 20:54 UTC"
+      "location": "Prior stamp 22 Dec 20:58 UTC"
     }
   ],
-  "generated": "2026-12-22T20:58:00Z"
+  "generated": "2026-12-23T20:59:00Z"
 }
