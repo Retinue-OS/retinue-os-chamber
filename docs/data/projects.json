@@ -3,7 +3,7 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages errored since 08-06, as of 12-23 20:59 UTC; source setting is the owner's to change (chamber#10).",
+      "next": "Pages publishing again since 12-23 22:33 UTC; chamber#10 closed.",
       "expected": "2026-12-23"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-23 20:59 UTC; served copy still dated 08-05 (chamber#10). Retry gap: retinue#485, open.",
+      "next": "Regenerated 12-23 20:59 UTC; served since 22:33 UTC (chamber#10 closed). Retry gap: retinue#485, open.",
       "expected": "2026-12-24"
     }
   ],

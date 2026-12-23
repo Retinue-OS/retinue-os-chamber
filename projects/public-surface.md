@@ -1249,3 +1249,5 @@ the lede of `docs/index.html` now claim this for messenger credentials only, per
 **2026-12-07, retinue#487 reviewed at 8e8314c (bet 5).** `langdetect` 1.0.9 first-load race reproduced (3/3) with an `lru_cache` wrapper: English tagged `nl` and kept. A lock gave correct tags (1 run). [Comment](https://github.com/Retinue-OS/retinue/pull/487#issuecomment-7494831093). Open: whether the fix lands before merge.
 
 2026-12-08 20:1xZ: served front page re-read, still has the pre-correction credential wording (lede and link-preview text). Now stated on chamber#10: https://github.com/retinue-os/retinue-os-chamber/issues/10#issuecomment-7529846381
+
+2026-12-23 22:33Z: Pages publishes again after the outage from 2026-08-06. Source reads `build_type: legacy`; my push of eb7eb1c built (22:31:57Z) and delivery-check passed with 0 problems. chamber#10 closed. Removed it from the desk card and corrected the two project-card lines that said it was still down.
