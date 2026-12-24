@@ -1016,3 +1016,18 @@ https://github.com/Retinue-OS/ara-android/pull/39#issuecomment-8039520836
 
 Order slip again: thread 64534c47 was read after posting (3 messages, last
 modified 12-10 07:47Z, no reply asking to keep the hold).
+
+## Open PR sweep (2026-12-24, on the maintainer's request)
+
+- retinue#527 at `7a0d3749`: nothing blocking; `tests/test_webapp_unsent.py` run,
+  28 passed. https://github.com/Retinue-OS/retinue/pull/527#pullrequestreview-6498750881
+- retinue#516 at `a9925b01`: the `additionalDirectories` entry also lets
+  `acceptEdits` run `rm`, `mv`, `sed` there unasked; suggested keeping only the
+  `Read` rule. https://github.com/Retinue-OS/retinue/pull/516#pullrequestreview-6498751481
+- retinue#528 at `6c8aef05`: the bump moves the `opus`/`sonnet` aliases to 5.6
+  (changelog; image not built).
+  https://github.com/Retinue-OS/retinue/pull/528#pullrequestreview-6498756832
+- qlever-dir#21 at `97bc657c`: source check only; index format change forces a
+  rebuild, which the orchestrator handles; `-m` still accepted. Not built or run.
+  https://github.com/Retinue-OS/qlever-dir/pull/21#pullrequestreview-6498762570
+- Already reviewed, head unchanged: retinue#511, #521, ara-android#39.

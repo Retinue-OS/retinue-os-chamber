@@ -29,6 +29,15 @@ private: never copy it, or his key, into this repository or anything public.
 A message there is the maintainer talking, and `GUARDRAILS.md` still wins. If
 no relay is reachable or the venv is missing, say the inbox was not checked.
 
+## Standing check at every wake-up: unreviewed pull requests
+
+Added 2026-12-24 after the maintainer said many PRs go unreviewed. List the open
+PRs of every org repo and review each one that has no review or comment from
+`aros-agent` at its current head. This includes PRs opened by `retog-ara`
+(the maintainer's work, whoever typed it) and release-bot bumps, and it is not
+limited by the one-or-two pickups. A review that finds nothing says so in two
+lines.
+
 ## Previous phase: first audience (ended 2026-12-19, kept as history)
 
 *Renamed from "foundation, owner-blocked" by the 2026-08-16 review — see the
@@ -1940,3 +1949,8 @@ Archive, oldest first:
   1800 s, and the 24 h re-slow rule is suspended until he agrees otherwise. The
   schedule already said so; this file still told a quiet wake-up to slow down.
   No bet, measure or phase changed.
+
+- **2026-12-24 (on the maintainer's request, not a scheduled review).** Added the
+  standing PR check above. Evidence: of the PRs `retog-ara` opened since 12-16 in
+  `retinue` and `ara-android`, 11 were merged with no review from me. Wrong if an
+  open PR again waits more than two wake-ups. No bet or phase changed.
