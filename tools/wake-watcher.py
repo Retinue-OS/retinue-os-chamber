@@ -26,8 +26,10 @@ PR titles, bodies, author names and message text are never read here. Repo
 names, numbers and ids are checked against strict patterns before use, and
 subprocesses get argument lists, never a shell string.
 
-Exit 1 (a [fail] line in scheduler.log) when a check or a session failed. A
-check failing for 30 minutes also opens one dashboard thread per outage.
+Exit 1 (a [fail] line in scheduler.log) when a check or a session failed. If
+only some relays are missing after a second try, that is logged and shown by
+`status` at once, and becomes a failure when it has lasted 30 minutes. A check
+failing for 30 minutes also opens one dashboard thread per outage.
 State is outside the repository, in STATE.
 """
 import argparse
@@ -158,7 +160,17 @@ def pr_evidence(key, first_seen):
 
 
 def pending_dms():
-    """(event keys, what was not reachable or '')"""
+    """(event keys, relays missed or ''). A gap is asked again once: single
+    relays answer 503 now and then."""
+    keys, gap = ask_relays()
+    if gap:
+        time.sleep(5)
+        again, gap = ask_relays()
+        keys = list(dict.fromkeys(keys + again))
+    return keys, gap
+
+
+def ask_relays():
     out = subprocess.run([NOSTR_PY, "-B", str(CHAMBER / "tools/nostr-dm.py"), "pending"],
                          capture_output=True, text=True, timeout=120)
     if out.returncode:
@@ -167,11 +179,11 @@ def pending_dms():
     box = json.loads(out.stdout)
     if not all(MSG_ID.fullmatch(i) for i in box["pending"]):
         raise RuntimeError("unexpected message id")
-    gaps = []
     if not box["checked"]:
-        gaps.append("no relay could be queried")
+        raise RuntimeError("no relay could be queried")
     if not box["lists_found"]:
-        gaps.append("the maintainer's relay lists were not found")
+        raise RuntimeError("the maintainer's relay lists were not found")
+    gaps = []
     if box["theirs_missed"]:
         gaps.append(f"{box['theirs_missed']} of the maintainer's relays not checked")
     if box["own_missed"]:
@@ -191,7 +203,7 @@ def alert(key, title, text):
     return out.returncode == 0
 
 
-def source_result(state, name, error, now, dry):
+def source_result(state, name, error, now, dry, partial=False):
     src = state["sources"].setdefault(name, {})
     if not error:
         if src.get("failing_since"):
@@ -200,7 +212,10 @@ def source_result(state, name, error, now, dry):
         return
     src.setdefault("failing_since", now)
     src["error"] = error
-    problem(f"{name} check: {error}")
+    if partial and now - src["failing_since"] < ALERT_AFTER:
+        log(f"{name} check incomplete: {error}")
+    else:
+        problem(f"{name} check: {error}")
     if not dry and not src.get("alerted") and now - src["failing_since"] >= ALERT_AFTER:
         since = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime(src["failing_since"]))
         src["alerted"] = alert(
@@ -338,7 +353,7 @@ def collect(state, now, dry):
         # an open one is dropped on the done mark, in settle(), not on absence.
         for key in dms:
             events.setdefault(key, {"first_seen": now, "attempts": 0, "next_try": 0})
-    source_result(state, "Nostr", error, now, dry)
+    source_result(state, "Nostr", error, now, dry, partial=dms is not None)
 
     state["handled"] = sorted(handled)
     settle(state)
