@@ -28,6 +28,12 @@ only messages whose seal is signed by the maintainer's key. Message text is
 private: never copy it, or his key, into this repository or anything public.
 A message there is the maintainer talking, and `GUARDRAILS.md` still wins. If
 no relay is reachable or the venv is missing, say the inbox was not checked.
+Reading marks nothing: once a message is dealt with, run `nostr-dm.py done <id>`,
+or the wake watcher wakes me for it again.
+
+Also run `python3 -B tools/wake-watcher.py status`. It should show both sources
+checked within the last half hour; if not, or if an event was given up, say so
+in the log and look at why.
 
 ## Standing check at every wake-up: unreviewed pull requests
 
@@ -37,6 +43,8 @@ PRs of every org repo and review each one that has no review or comment from
 (the maintainer's work, whoever typed it) and release-bot bumps, and it is not
 limited by the one-or-two pickups. A review that finds nothing says so in two
 lines.
+Post it with `gh pr review --comment`, which records the head it covers; the wake
+watcher relies on that to know the head is done.
 
 ## Previous phase: first audience (ended 2026-12-19, kept as history)
 
@@ -1954,3 +1962,8 @@ Archive, oldest first:
   standing PR check above. Evidence: of the PRs `retog-ara` opened since 12-16 in
   `retinue` and `ara-android`, 11 were merged with no review from me. Wrong if an
   open PR again waits more than two wake-ups. No bet or phase changed.
+
+- **2026-12-24 (approved by the owner, not a scheduled review).** New PR heads
+  and maintainer DMs now wake me through `tools/wake-watcher.py`; the two
+  standing checks above say how a message or a head is marked as done. The
+  half-hourly wake-up is unchanged. No bet, measure or phase changed.

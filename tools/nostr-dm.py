@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Encrypted Nostr DMs between Aros and the maintainer (NIP-17 / NIP-59).
 
-    nostr-dm.py read [--all]     new messages from the maintainer, looked for on
-                                 Aros's relays and on the maintainer's
+    nostr-dm.py read [--all]     messages from the maintainer not yet marked
+                                 done, looked for on Aros's relays and on the
+                                 maintainer's; --all shows the whole
+                                 conversation, Aros's own messages included
+    nostr-dm.py done ID...       mark messages as dealt with (reading does not)
+    nostr-dm.py pending          the same check as JSON: ids, never text
     nostr-dm.py send < text      send one message, then read it back
     nostr-dm.py relay-list       (re)publish Aros's own DM relay list (kind 10050)
 
@@ -61,8 +65,9 @@ async def connect(keys, urls):
     return client, sorted({norm(str(u)) for u in out.success})
 
 
-async def fetch(client, urls, flt):
-    """Ask each relay separately: {event id: (event, [relays holding it])}."""
+async def fetch(client, urls, flt, failed=None):
+    """Ask each relay separately: {event id: (event, [relays holding it])}.
+    Relays whose query failed are added to the set `failed`."""
     found = {}
     for url in urls:
         try:
@@ -70,6 +75,8 @@ async def fetch(client, urls, flt):
             events = await client.fetch_events(target, timeout=WAIT)
         except n.NostrSdkError as err:
             print(f"  query failed: {url}: {err}", file=sys.stderr)
+            if failed is not None:
+                failed.add(url)
             continue
         for ev in events if isinstance(events, list) else events.to_vec():
             if ev.verify():
@@ -169,31 +176,41 @@ async def send(text):
         await client.shutdown()
 
 
-async def read(show_all):
+def done_ids():
+    return set(SEEN.read_text().split()) if SEEN.exists() else set()
+
+
+def mark_done(ids):
+    bad = [i for i in ids if not re.fullmatch(r"[0-9a-f]{64}", i)]
+    if bad:
+        sys.exit("not a message id (64 hex digits); nothing marked")
+    tmp = SEEN.with_suffix(".tmp")
+    tmp.write_text("\n".join(sorted(done_ids() | set(ids))) + "\n")
+    tmp.chmod(0o600)
+    tmp.replace(SEEN)
+    print(f"marked done: {len(ids)}")
+
+
+async def inbox():
+    """Everything addressed to Aros by the maintainer, plus Aros's own copies.
+
+    Returns (messages, health); a message is (time, id, kind, text, own)."""
     keys, owner = load()
     me = keys.public_key()
     # A sending client may leave the wrap only on the sender's own relays, so
     # read those too (from the published lists; none is stored here).
     lists = await recipient_relays(keys, owner)
-    theirs = lists[10050] + lists[10002]
-    if not theirs:
-        print("warning: maintainer's relay lists not found; only Aros's own "
-              "relays checked", file=sys.stderr)
+    theirs = sorted(set(lists[10050] + lists[10002]))
     client, up = await connect(keys, list(dict.fromkeys(OWN_RELAYS + theirs)))
-    if not up:
-        sys.exit("no relay reachable; inbox NOT checked")
+    failed = set()
     # No `since`: gift wraps carry deliberately backdated timestamps (NIP-59).
-    wraps = await fetch(client, up, n.Filter().pubkey(me).kind(n.Kind(1059)))
-    missed = sorted(set(map(norm, theirs)) - set(up))
-    if missed:
-        print(f"  NOT checked (unreachable): {len(missed)} of the maintainer's "
-              "relays", file=sys.stderr)
+    wraps = await fetch(client, up, n.Filter().pubkey(me).kind(n.Kind(1059)),
+                        failed)
     # Legacy NIP-04, in case the sending client does not speak NIP-17.
-    legacy = await fetch(client, up,
-                         n.Filter().pubkey(me).author(owner).kind(n.Kind(4)))
+    legacy = await fetch(
+        client, up, n.Filter().pubkey(me).author(owner).kind(n.Kind(4)), failed)
     await client.shutdown()
 
-    seen = set(SEEN.read_text().split()) if SEEN.exists() else set()
     messages, others, broken = [], 0, 0
     for eid, (ev, _) in wraps.items():
         try:
@@ -205,10 +222,11 @@ async def read(show_all):
         # The seal's signature is what authenticates the sender.
         if rumor.author() != gift.sender():
             broken += 1
-        elif gift.sender() == owner:
+        elif gift.sender() in (owner, me):
             messages.append((rumor.created_at().as_secs(), eid,
-                             rumor.kind().as_u16(), rumor.content()))
-        elif gift.sender() != me:
+                             rumor.kind().as_u16(), rumor.content(),
+                             gift.sender() == me))
+        else:
             others += 1
     for eid, (ev, _) in legacy.items():
         try:
@@ -216,17 +234,45 @@ async def read(show_all):
         except n.NostrSdkError:
             broken += 1
             continue
-        messages.append((ev.created_at().as_secs(), eid, 4, text))
+        messages.append((ev.created_at().as_secs(), eid, 4, text, False))
+    good = set(up) - failed
+    return sorted(messages), {
+        "checked": sorted(good),
+        "lists_found": bool(theirs),
+        "theirs_missed": len(set(theirs) - good),
+        "own_missed": len(set(map(norm, OWN_RELAYS)) - good),
+        "others": others, "broken": broken}
 
-    new = [m for m in sorted(messages) if show_all or m[1] not in seen]
-    print(f"checked {up}: {len(new)} to show, {len(messages)} from the "
-          f"maintainer in total, {others} from others (not shown), "
-          f"{broken} undecryptable or invalid")
-    for when, _, kind, text in new:
+
+async def read(show_all):
+    messages, health = await inbox()
+    if not health["checked"]:
+        sys.exit("no relay could be queried; inbox NOT checked")
+    if not health["lists_found"]:
+        print("warning: maintainer's relay lists not found; only Aros's own "
+              "relays checked", file=sys.stderr)
+    if health["theirs_missed"]:
+        print(f"  NOT checked: {health['theirs_missed']} of the maintainer's "
+              "relays", file=sys.stderr)
+    done = done_ids()
+    new = [m for m in messages if show_all or not (m[4] or m[1] in done)]
+    print(f"checked {health['checked']}: {len(new)} to show, "
+          f"{sum(not m[4] for m in messages)} from the maintainer in total, "
+          f"{health['others']} from others (not shown), "
+          f"{health['broken']} undecryptable or invalid")
+    for when, eid, kind, text, own in new:
         stamp = time.strftime("%Y-%m-%d %H:%MZ", time.gmtime(when))
-        print(f"\n--- {stamp} (kind {kind})\n{text}")
-    SEEN.write_text("\n".join(sorted(seen | {m[1] for m in messages})) + "\n")
-    SEEN.chmod(0o600)
+        who = "from Aros" if own else "from the maintainer"
+        print(f"\n--- {stamp} {who} (kind {kind}) id {eid}\n{text}")
+    if any(not (m[4] or m[1] in done) for m in new):
+        print("\nOnce dealt with, mark each one: nostr-dm.py done <id>")
+
+
+async def pending():
+    messages, health = await inbox()
+    done = done_ids()
+    health["pending"] = [m[1] for m in messages if not (m[4] or m[1] in done)]
+    print(json.dumps(health))
 
 
 async def relay_list():
@@ -248,6 +294,8 @@ def main():
     sub.add_parser("send")
     sub.add_parser("relay-list")
     sub.add_parser("read").add_argument("--all", action="store_true")
+    sub.add_parser("done").add_argument("ids", nargs="+", metavar="ID")
+    sub.add_parser("pending")
     args = ap.parse_args()
     if args.cmd == "send":
         text = sys.stdin.read().strip()
@@ -256,6 +304,10 @@ def main():
         asyncio.run(send(text))
     elif args.cmd == "read":
         asyncio.run(read(args.all))
+    elif args.cmd == "done":
+        mark_done(args.ids)
+    elif args.cmd == "pending":
+        asyncio.run(pending())
     else:
         asyncio.run(relay_list())
 
