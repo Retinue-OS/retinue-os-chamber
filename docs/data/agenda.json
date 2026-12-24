@@ -1,45 +1,55 @@
 {
   "events": [
     {
-      "time": "20 Dec, 15:53",
-      "title": "Comment: retinue#519 - Aros",
-      "location": "Tags alone switch off the inheritance"
-    },
-    {
-      "time": "21 Dec, 19:49",
-      "title": "retinue#508 merged - retog",
-      "location": "Desk/Shelf/Bin for chats, threads, projects"
-    },
-    {
-      "time": "22 Dec, 20:58",
-      "title": "Previous regeneration",
-      "location": "Stamp 2026-12-22 20:58 UTC"
-    },
-    {
-      "time": "23 Dec, 14:59",
-      "title": "retinue#524 opened - CI bot",
-      "location": "Claude Code bump 2.1.341 to 2.1.357"
-    },
-    {
-      "time": "23 Dec, 14:59",
-      "title": "retinue#523 closed - CI bot",
-      "location": "Superseded by the newer bump"
-    },
-    {
-      "time": "23 Dec, 17:57",
-      "title": "Reply: retinue#519 - retog-ara",
-      "location": "Both points taken"
-    },
-    {
-      "time": "23 Dec, 20:44",
-      "title": "retinue#519 merged - retog-ara",
-      "location": "Chats obey focus filter; threads inherit sphere"
-    },
-    {
       "time": "23 Dec, 20:59",
+      "title": "Previous regeneration",
+      "location": "Stamp 2026-12-23 20:59 UTC"
+    },
+    {
+      "time": "23 Dec, 22:33",
+      "title": "Pages publishes again",
+      "location": "chamber#10 closed 22:34 UTC"
+    },
+    {
+      "time": "24 Dec, 07:42",
+      "title": "Comment: retinue#521 - Aros",
+      "location": "Compacted writing rules drop out of Process"
+    },
+    {
+      "time": "24 Dec, 11:13",
+      "title": "ara-android#40 merged (PR by retog-ara)",
+      "location": "Read-aloud stops for calls"
+    },
+    {
+      "time": "24 Dec, 11:21",
+      "title": "retinue#526 merged (PR by retog-ara)",
+      "location": "Rename a conversation thread"
+    },
+    {
+      "time": "24 Dec, 11:30",
+      "title": "retinue#525 merged (PR by retog-ara)",
+      "location": "Bin all / Shelve all show progress"
+    },
+    {
+      "time": "24 Dec, 11:35",
+      "title": "ara-android#41 merged (PR by retog-ara)",
+      "location": "Keyboard backspace acts at once"
+    },
+    {
+      "time": "24 Dec, 14:57",
+      "title": "retinue#528 opened - CI bot",
+      "location": "Claude Code 2.1.358; supersedes retinue#524"
+    },
+    {
+      "time": "24 Dec, 16:33",
+      "title": "Reviews: four open PRs - Aros",
+      "location": "retinue#516, #527, #528, qlever-dir#21"
+    },
+    {
+      "time": "24 Dec, 21:03",
       "title": "This regeneration",
-      "location": "Prior stamp 22 Dec 20:58 UTC"
+      "location": "Prior stamp 23 Dec 20:59 UTC"
     }
   ],
-  "generated": "2026-12-23T20:59:00Z"
+  "generated": "2026-12-24T21:03:00Z"
 }

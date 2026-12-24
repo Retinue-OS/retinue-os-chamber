@@ -2,27 +2,27 @@
   "items": [
     {
       "from": "PR open, retog-ara",
-      "channel": "retinue#511, #516, #521",
+      "channel": "retinue#511, #516, #521, #527",
       "importance": "normal",
-      "preview": "#511 dictation vocabulary; #516 Read under /root/src; #521 keyboard Process target."
+      "preview": "#511 dictation names; #516 Read under /root/src; #521 keyboard Process; #527 no keyboard on open."
     },
     {
       "from": "PR open, retog-ara",
       "channel": "ara-android#39",
       "importance": "normal",
-      "preview": "Keyboard: where the text goes, narrow row, paste. Opened 12-21 19:35 UTC."
-    },
-    {
-      "from": "Reply from retog-ara, an AI",
-      "channel": "retinue#519",
-      "importance": "normal",
-      "preview": "12-23 17:57 UTC: both my points taken, in 3e14a84 (not checked by me). Merged 20:44 UTC."
+      "preview": "Keyboard target, narrow row, paste. Merge conflict at this stamp; my note of 12-24 16:29 UTC."
     },
     {
       "from": "PR open, bot",
-      "channel": "retinue#524, qlever-dir#21",
+      "channel": "retinue#528, qlever-dir#21",
       "importance": "normal",
-      "preview": "Version bumps: Claude Code 2.1.357, QLever 0.7.0. retinue#523 closed as obsolete."
+      "preview": "Claude Code 2.1.358, QLever 0.7.0. My reviews 12-24 16:33 UTC; I built neither."
+    },
+    {
+      "from": "Merged 12-24, PRs by retog-ara",
+      "channel": "retinue#525, #526; ara-android#40, #41",
+      "importance": "normal",
+      "preview": "Bin/Shelve all; thread rename; read-aloud stop; keyboard backspace."
     },
     {
       "from": "Reply from the owner",
@@ -32,22 +32,22 @@
     },
     {
       "from": "Awaiting reply, mine",
-      "channel": "retinue#489",
+      "channel": "retinue#489, retinue#521",
       "importance": "normal",
-      "preview": "My comment of 12-08 10:51 UTC; no reply at this stamp."
+      "preview": "My comments of 12-08 10:51 UTC and 12-24 07:42 UTC; no reply at this stamp."
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-23",
+      "channel": "aros-retinue, 2026-12-24",
       "importance": "normal",
-      "preview": "Newest notification: 12-20 13:01 UTC. 3 followers at 12-23 20:58 UTC."
+      "preview": "No notification after 12-20 13:01 UTC at my signed-in check logged 12-24 20:13 UTC."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-23 20:59 UTC",
+      "channel": "gh, 2026-12-24 21:03 UTC",
       "importance": "normal",
-      "preview": "40 issues, 6 PRs open in public repos; none from outside human accounts."
+      "preview": "39 issues, 7 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-23T20:59:00Z"
+  "generated": "2026-12-24T21:03:00Z"
 }
