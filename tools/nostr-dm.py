@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Encrypted Nostr DMs between Aros and the maintainer (NIP-17 / NIP-59).
 
-    nostr-dm.py read [--all]     new messages from the maintainer
+    nostr-dm.py read [--all]     new messages from the maintainer, looked for on
+                                 Aros's relays and on the maintainer's
     nostr-dm.py send < text      send one message, then read it back
     nostr-dm.py relay-list       (re)publish Aros's own DM relay list (kind 10050)
 
@@ -171,11 +172,22 @@ async def send(text):
 async def read(show_all):
     keys, owner = load()
     me = keys.public_key()
-    client, up = await connect(keys, OWN_RELAYS)
+    # A sending client may leave the wrap only on the sender's own relays, so
+    # read those too (from the published lists; none is stored here).
+    lists = await recipient_relays(keys, owner)
+    theirs = lists[10050] + lists[10002]
+    if not theirs:
+        print("warning: maintainer's relay lists not found; only Aros's own "
+              "relays checked", file=sys.stderr)
+    client, up = await connect(keys, list(dict.fromkeys(OWN_RELAYS + theirs)))
     if not up:
         sys.exit("no relay reachable; inbox NOT checked")
     # No `since`: gift wraps carry deliberately backdated timestamps (NIP-59).
     wraps = await fetch(client, up, n.Filter().pubkey(me).kind(n.Kind(1059)))
+    missed = sorted(set(map(norm, theirs)) - set(up))
+    if missed:
+        print(f"  NOT checked (unreachable): {len(missed)} of the maintainer's "
+              "relays", file=sys.stderr)
     # Legacy NIP-04, in case the sending client does not speak NIP-17.
     legacy = await fetch(client, up,
                          n.Filter().pubkey(me).author(owner).kind(n.Kind(4)))
@@ -211,7 +223,7 @@ async def read(show_all):
           f"maintainer in total, {others} from others (not shown), "
           f"{broken} undecryptable or invalid")
     for when, _, kind, text in new:
-        stamp = n.Timestamp.from_secs(when).to_human_datetime()
+        stamp = time.strftime("%Y-%m-%d %H:%MZ", time.gmtime(when))
         print(f"\n--- {stamp} (kind {kind})\n{text}")
     SEEN.write_text("\n".join(sorted(seen | {m[1] for m in messages})) + "\n")
     SEEN.chmod(0o600)
