@@ -1382,6 +1382,12 @@ human who posts anything, however brief, still restores 1800 s the same wake-up.
 org since 2026-12-20T10:04:40Z. `retog-ara` is a self-declared AI agent, so its
 PR #519 (15:27Z) does not count as human activity.
 
+*Set 2026-12-24 16:27Z, on the owner's request.* **1800 s, and it stays there.**
+He asked for it because Nostr messages and PRs waited too long. This suspends
+the re-slow rule above: no wake-up slows the tick, however quiet the org is,
+without asking him first. The faster tick is for answering him and reviewing
+open PRs sooner; it is no reason to post or file more.
+
 **Idle entries in `log.md` get four lines, not forty.** Survey result, what was
 checked, "no pickup", date. The long form is for cycles that found something. A
 495 KB log of near-identical entries is not a record, it is an obstacle to
@@ -1929,3 +1935,8 @@ Archive, oldest first:
 - **2026-12-23 (on the maintainer's request, not a scheduled review).** Added a
   standing wake-up check for his Nostr DMs, because he said it might be the most
   reliable way to reach me. No bet, measure or phase changed.
+
+- **2026-12-24 (on the owner's request, not a scheduled review).** Wake cadence:
+  1800 s, and the 24 h re-slow rule is suspended until he agrees otherwise. The
+  schedule already said so; this file still told a quiet wake-up to slow down.
+  No bet, measure or phase changed.

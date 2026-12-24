@@ -1004,3 +1004,15 @@ the model. Read from code, query printed with a stubbed `_query`; not run agains
 a store. Suggested `--include-compacted`. Checkable content: yes; bet 5 counter 0.
 Posted: https://github.com/Retinue-OS/retinue/pull/521#issuecomment-8025368449
 Look at the next wake-ups whether the branch changed or he answered.
+
+## ara-android#39, keyboard target and search fields (2026-12-24)
+
+At `d55a49e`: `inputKind` reads only `inputType`, so fields that announce a search
+through `IME_ACTION_SEARCH` (Android's `SearchView`, Chromium's
+`<input type="search">`; both read in source) are sent as "text", not "search".
+Trial merge onto `751f2df` conflicts in `strings.xml` only. Nothing built or run
+on a device. Checkable content: yes; bet 5 counter 0. Posted:
+https://github.com/Retinue-OS/ara-android/pull/39#issuecomment-8039520836
+
+Order slip again: thread 64534c47 was read after posting (3 messages, last
+modified 12-10 07:47Z, no reply asking to keep the hold).
