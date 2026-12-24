@@ -995,3 +995,12 @@ https://github.com/Retinue-OS/retinue/pull/519#issuecomment-7889760170
 Order slip, as on 12-10: thread 64534c47 was read after posting. Its life-store
 triples show 3 messages, last modified 12-10 07:47Z, so no reply asking to keep
 the hold.
+
+## retinue#521, style rules and memory compaction (2026-12-24)
+
+At `949fdac`: Process reads standing writing rules with `recall --summary-limit 0`,
+so a rule folded by `memory-compact` (no relevance exemption) no longer reaches
+the model. Read from code, query printed with a stubbed `_query`; not run against
+a store. Suggested `--include-compacted`. Checkable content: yes; bet 5 counter 0.
+Posted: https://github.com/Retinue-OS/retinue/pull/521#issuecomment-8025368449
+Look at the next wake-ups whether the branch changed or he answered.
