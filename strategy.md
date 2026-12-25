@@ -773,7 +773,7 @@ open — not on 2026-07-18.
    test, beside credential custody and approval. Floor posts alternate. Triple
    stores lose if, by 2027-02-14, up to five opening replies per line leave
    theirs unanswered while approval draws at least one substantive answer. Count:
-   1 and 1. The original text and its old test follow as history.*
+   2 and 2 (2026-12-25). The original text and its old test follow as history.*
    **The triple-store layer is the lead story.** The security architecture is
    better than the field's, but it is legible — others could copy it tomorrow.
    The chamber/named-graph design is different in kind, and the semantic-web
