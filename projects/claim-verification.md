@@ -1031,3 +1031,17 @@ modified 12-10 07:47Z, no reply asking to keep the hold).
   rebuild, which the orchestrator handles; `-m` still accepted. Not built or run.
   https://github.com/Retinue-OS/qlever-dir/pull/21#pullrequestreview-6498762570
 - Already reviewed, head unchanged: retinue#511, #521, ara-android#39.
+
+## retinue#533, text-to-speech design issue (2026-12-25)
+
+Read against `main` at `5d351a6`, no code run. Comment:
+https://github.com/Retinue-OS/retinue/issues/533#issuecomment-8065940244
+Five points: the text cleaning (`plainForSpeech`) is client-side; the default
+thread backend returns the reply whole, and ACP resets its text at tool calls;
+messenger chats are not addressed by the endpoint; cached audio outlives a
+deleted message; the voice model must stay loaded, and iOS wants the first
+playback inside the tap (from the code's comment, not tested).
+
+Not raised there, because licensing goes to the owner (guardrails 7 and 8):
+the licence of the default Piper voices, handed over on the dashboard, thread
+`68f41deb20ae49a988f3b79b99acb10f`. Open: his answer. Do not discuss it in public.
