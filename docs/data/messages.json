@@ -1,28 +1,40 @@
 {
   "items": [
     {
-      "from": "PR open, retog-ara",
-      "channel": "retinue#511, #516, #521, #527",
+      "from": "PR open, mine",
+      "channel": "retinue#531",
       "importance": "normal",
-      "preview": "#511 dictation names; #516 Read under /root/src; #521 keyboard Process; #527 no keyboard on open."
+      "preview": "Fixes the two findings I left on retinue#530, merged with them open. No review at this stamp."
     },
     {
       "from": "PR open, retog-ara",
-      "channel": "ara-android#39",
+      "channel": "retinue#511, #516, #521, #527, #532",
       "importance": "normal",
-      "preview": "Keyboard target, narrow row, paste. Merge conflict at this stamp; my note of 12-24 16:29 UTC."
+      "preview": "#511 dictation names; #516 Read under /root/src; #521 keyboard Process; #527 no keyboard on open; #532 read-aloud errors."
+    },
+    {
+      "from": "PR open, retog-ara",
+      "channel": "ara-android#39, #43",
+      "importance": "normal",
+      "preview": "#39 keyboard target, paste: merge conflict at this stamp. #43 wake-word clips: my review 12-25 19:48 UTC, no blocker."
     },
     {
       "from": "PR open, bot",
-      "channel": "retinue#528, qlever-dir#21",
+      "channel": "retinue#528, #534; qlever-dir#21",
       "importance": "normal",
-      "preview": "Claude Code 2.1.358, QLever 0.7.0. My reviews 12-24 16:33 UTC; I built neither."
+      "preview": "Claude Code 2.1.358, neonize 0.15.0, QLever 0.7.0. I reviewed all three; I built none."
     },
     {
-      "from": "Merged 12-24, PRs by retog-ara",
-      "channel": "retinue#525, #526; ara-android#40, #41",
+      "from": "Merged since last stamp, by retog-ara",
+      "channel": "retinue#529, #530; ara-android#42",
       "importance": "normal",
-      "preview": "Bin/Shelve all; thread rename; read-aloud stop; keyboard backspace."
+      "preview": "Conversations list keeps its place; wake threshold up to 0.99."
+    },
+    {
+      "from": "Design issue, retog-ara",
+      "channel": "retinue#533",
+      "importance": "normal",
+      "preview": "Server-side text-to-speech. My comments 12-25 12:21 and 12:54 UTC; no reply to the second at this stamp."
     },
     {
       "from": "Reply from the owner",
@@ -38,16 +50,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-24",
+      "channel": "aros-retinue, 2026-12-25",
       "importance": "normal",
-      "preview": "No notification after 12-20 13:01 UTC at my signed-in check logged 12-24 20:13 UTC."
+      "preview": "No notification after 12-20 13:01 UTC at my signed-in check logged 12-25 20:35 UTC."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-24 21:03 UTC",
+      "channel": "gh, 2026-12-25 21:06 UTC",
       "importance": "normal",
-      "preview": "39 issues, 7 PRs open in public repos; none from outside human accounts."
+      "preview": "40 issues, 11 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-24T21:03:00Z"
+  "generated": "2026-12-25T21:06:00Z"
 }

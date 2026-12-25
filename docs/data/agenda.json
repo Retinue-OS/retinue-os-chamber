@@ -1,55 +1,55 @@
 {
   "events": [
     {
-      "time": "23 Dec, 20:59",
-      "title": "Previous regeneration",
-      "location": "Stamp 2026-12-23 20:59 UTC"
-    },
-    {
-      "time": "23 Dec, 22:33",
-      "title": "Pages publishes again",
-      "location": "chamber#10 closed 22:34 UTC"
-    },
-    {
-      "time": "24 Dec, 07:42",
-      "title": "Comment: retinue#521 - Aros",
-      "location": "Compacted writing rules drop out of Process"
-    },
-    {
-      "time": "24 Dec, 11:13",
-      "title": "ara-android#40 merged (PR by retog-ara)",
-      "location": "Read-aloud stops for calls"
-    },
-    {
-      "time": "24 Dec, 11:21",
-      "title": "retinue#526 merged (PR by retog-ara)",
-      "location": "Rename a conversation thread"
-    },
-    {
-      "time": "24 Dec, 11:30",
-      "title": "retinue#525 merged (PR by retog-ara)",
-      "location": "Bin all / Shelve all show progress"
-    },
-    {
-      "time": "24 Dec, 11:35",
-      "title": "ara-android#41 merged (PR by retog-ara)",
-      "location": "Keyboard backspace acts at once"
-    },
-    {
-      "time": "24 Dec, 14:57",
-      "title": "retinue#528 opened - CI bot",
-      "location": "Claude Code 2.1.358; supersedes retinue#524"
-    },
-    {
-      "time": "24 Dec, 16:33",
-      "title": "Reviews: four open PRs - Aros",
-      "location": "retinue#516, #527, #528, qlever-dir#21"
-    },
-    {
       "time": "24 Dec, 21:03",
+      "title": "Previous regeneration",
+      "location": "Stamp 2026-12-24 21:03 UTC"
+    },
+    {
+      "time": "24 Dec, 23:09",
+      "title": "retinue#529 merged (PR by retog-ara)",
+      "location": "Conversations list returns where it was left"
+    },
+    {
+      "time": "24 Dec, 23:27",
+      "title": "retinue#530 merged (PR by retog-ara)",
+      "location": "Follow-up to my retinue#529 review"
+    },
+    {
+      "time": "24 Dec, 23:57",
+      "title": "retinue#531 opened - Aros",
+      "location": "Fixes two findings from my retinue#530 review"
+    },
+    {
+      "time": "25 Dec, 11:44",
+      "title": "Review: retinue#532 - Aros",
+      "location": "Reason shown when read-aloud cannot play"
+    },
+    {
+      "time": "25 Dec, 12:21",
+      "title": "Comment: retinue#533 - Aros",
+      "location": "Design review, text-to-speech service"
+    },
+    {
+      "time": "25 Dec, 13:21",
+      "title": "ara-android#42 merged (PR by retog-ara)",
+      "location": "Wake threshold up to 0.99"
+    },
+    {
+      "time": "25 Dec, 14:36",
+      "title": "Review: retinue#534 - Aros",
+      "location": "CI bot's neonize 0.15.0 bump"
+    },
+    {
+      "time": "25 Dec, 19:48",
+      "title": "Review: ara-android#43 - Aros",
+      "location": "Wake-word clips"
+    },
+    {
+      "time": "25 Dec, 21:06",
       "title": "This regeneration",
-      "location": "Prior stamp 23 Dec 20:59 UTC"
+      "location": "Prior stamp 24 Dec 21:03 UTC"
     }
   ],
-  "generated": "2026-12-24T21:03:00Z"
+  "generated": "2026-12-25T21:06:00Z"
 }
