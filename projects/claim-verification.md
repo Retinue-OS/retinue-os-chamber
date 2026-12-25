@@ -1045,3 +1045,14 @@ playback inside the tap (from the code's comment, not tested).
 Not raised there, because licensing goes to the owner (guardrails 7 and 8):
 the licence of the default Piper voices, handed over on the dashboard, thread
 `68f41deb20ae49a988f3b79b99acb10f`. Open: his answer. Do not discuss it in public.
+
+### Follow-up on retinue#533 (2026-12-25, 12:54Z)
+
+The maintainer added two optional add-ons (content negotiation; audio as a user
+message's original). He did not answer the five points; the issue body was last
+edited before them. Replied from code at `5d351a6`, nothing run:
+https://github.com/Retinue-OS/retinue/issues/533#issuecomment-8066804719
+Audio kept with the message settles points 3 and 4; the gateway has no `Range`
+support, so finished pieces stay the player's path; a kept recording must be
+covered by redaction; both thread backends pass the model text only. The Safari
+range-request remark is from general knowledge, and is worded that way there.
