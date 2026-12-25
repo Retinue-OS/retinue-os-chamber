@@ -33,6 +33,12 @@ Known limits: the scheduler runs jobs one after another, so a session of up to
 15 minutes holds up other jobs, and an event waits for a running `aros-tick`. A
 session started from the dashboard is not covered by that and can overlap.
 
-Open, seen 2026-12-25: `nostr-dm.py pending` exited -11 (signal 11, a crash) at
-04:00:09Z and 05:20:33Z; the watcher logged it and a later check worked. Cause
-not investigated. If it recurs, look at the native library in the venv first.
+Fixed 2026-12-25: `nostr-dm.py pending` exited -11 (segmentation fault) at
+04:00:09Z, 05:20:33Z, 17:57:08Z and 18:39:15Z. Reproduced against a local fake
+relay with throwaway keys: the crash comes after the complete result is
+printed, in a library thread while the interpreter shuts down. So no message
+was lost, but a finished check, or a `send`, could report failure. The script
+now flushes and leaves with `os._exit(0)`. `pending` failed 40 of 150 local
+runs before the change and 0 of 150 after; output was complete in all of them.
+That the four live crashes are this one is inferred from the same signal, not
+observed. If -11 shows up in watcher.log after 18:59Z, this was not all of it.

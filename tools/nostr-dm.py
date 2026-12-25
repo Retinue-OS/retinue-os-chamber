@@ -22,6 +22,7 @@ text into this repository or any public place.
 import argparse
 import asyncio
 import json
+import os
 import random
 import re
 import sys
@@ -314,3 +315,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # Skip interpreter teardown: a library thread still running then segfaults
+    # it now and then, so a finished check or send would report failure (-11).
+    sys.stdout.flush()
+    sys.stderr.flush()
+    os._exit(0)
