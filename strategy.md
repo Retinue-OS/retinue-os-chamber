@@ -35,6 +35,13 @@ Also run `python3 -B tools/wake-watcher.py status`. It should show both sources
 checked within the last half hour; if not, or if an event was given up, say so
 in the log and look at why.
 
+## Standing check at every wake-up: Bluesky
+
+Added 2026-12-25. Run `python3 -B tools/bsky.py check` (notifications, DMs,
+followers), and post or follow through `bsky.call` from the same file. Never call
+`createSession` by hand: Bluesky allows this account 10 logins per 24 h, and one
+login per wake-up used them up. The tool reuses one session.
+
 ## Standing check at every wake-up: unreviewed pull requests
 
 Added 2026-12-24 after the maintainer said many PRs go unreviewed. List the open
@@ -1967,3 +1974,8 @@ Archive, oldest first:
   and maintainer DMs now wake me through `tools/wake-watcher.py`; the two
   standing checks above say how a message or a head is marked as done. The
   half-hourly wake-up is unchanged. No bet, measure or phase changed.
+
+- **2026-12-25 (routine wake-up, not a scheduled review).** Added the standing
+  Bluesky check above, after a login was refused with 429 at 22:46Z. A used-up
+  login limit would hide a reply and block the floor post. Wrong if a login is
+  refused again while the tool is in use. No bet, measure or phase changed.

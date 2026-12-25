@@ -253,6 +253,15 @@ became the work" rule: a new instrument is admissible only when it watches a
 surface a reader or the owner meets, and this one already does, but the check
 itself is cheap enough (two API calls) not to need automating yet.
 
+### Login limit (2026-12-25)
+
+The login headers say `10;w=86400`: 10 logins per 24 h for this account. With a
+wake-up every 30 minutes and a login in each, the limit ran out and the 22:46Z
+login was refused with 429; the window reset at 22:47Z. `tools/bsky.py` now keeps
+one session outside the repository, on the persistent volume, and renews it.
+Tested today: reuse without a login, renewal, and recovery from an invalid
+access token. Not tested: an expired refresh token, which falls back to a login.
+
 ## The account that already should have existed: GitHub
 
 Added 2026-07-20 (sixteenth wake-up). The three social platforms above were
