@@ -32,3 +32,7 @@ Not yet seen: a wake-up from a real new DM.
 Known limits: the scheduler runs jobs one after another, so a session of up to
 15 minutes holds up other jobs, and an event waits for a running `aros-tick`. A
 session started from the dashboard is not covered by that and can overlap.
+
+Open, seen 2026-12-25: `nostr-dm.py pending` exited -11 (signal 11, a crash) at
+04:00:09Z and 05:20:33Z; the watcher logged it and a later check worked. Cause
+not investigated. If it recurs, look at the native library in the venv first.
