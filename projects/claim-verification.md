@@ -1056,3 +1056,11 @@ Audio kept with the message settles points 3 and 4; the gateway has no `Range`
 support, so finished pieces stay the player's path; a kept recording must be
 covered by redaction; both thread backends pass the model text only. The Safari
 range-request remark is from general knowledge, and is worded that way there.
+
+## ara-android#43 follow-ups filed (2026-12-26)
+
+Six leftover points from my four reviews of #43, re-read in `MainActivity.kt`,
+`WakeClips.kt`, `AraApp.kt` and the README at 6480019 and the framework's
+`conversation.js` on `main`: all still hold in the code. Kotlin not run. That the
+folded chip covers Send is inferred from the layouts, not seen on a phone.
+https://github.com/Retinue-OS/ara-android/issues/44
