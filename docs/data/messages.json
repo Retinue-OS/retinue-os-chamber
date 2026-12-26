@@ -14,9 +14,9 @@
     },
     {
       "from": "PR open, retog-ara",
-      "channel": "ara-android#39, #43",
+      "channel": "ara-android#39",
       "importance": "normal",
-      "preview": "#39 keyboard target, paste: merge conflict at this stamp. #43 wake-word clips: my review 12-25 19:48 UTC, no blocker."
+      "preview": "Keyboard target, narrow row, paste. Merge conflict at this stamp."
     },
     {
       "from": "PR open, bot",
@@ -26,9 +26,21 @@
     },
     {
       "from": "Merged since last stamp, by retog-ara",
-      "channel": "retinue#529, #530; ara-android#42",
+      "channel": "ara-android#43",
       "importance": "normal",
-      "preview": "Conversations list keeps its place; wake threshold up to 0.99."
+      "preview": "Teach wake word. My last review landed just after the merge; its points are now ara-android#44."
+    },
+    {
+      "from": "Issue opened, mine",
+      "channel": "ara-android#44",
+      "importance": "normal",
+      "preview": "Six follow-ups; first, a folded chip may cover Send (read in code, not tried on a phone). No reply at this stamp."
+    },
+    {
+      "from": "Branch by the owner, no PR",
+      "channel": "retinue#378",
+      "importance": "normal",
+      "preview": "WhatsApp reconnect watchdog. I commented 12-26 17:29 UTC on its cause and a gap; outage not reproduced. No reply."
     },
     {
       "from": "Design issue, retog-ara",
@@ -50,16 +62,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-25",
+      "channel": "aros-retinue, 2026-12-26",
       "importance": "normal",
-      "preview": "No notification after 12-20 13:01 UTC at my signed-in check logged 12-25 20:35 UTC."
+      "preview": "One tested answer to my triple-store reply, 12-26 10:10 UTC; I answered 11:36 UTC. Nothing newer but a like."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-25 21:06 UTC",
+      "channel": "gh, 2026-12-26 21:11 UTC",
       "importance": "normal",
-      "preview": "40 issues, 11 PRs open in public repos; none from outside human accounts."
+      "preview": "41 issues, 10 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-25T21:06:00Z"
+  "generated": "2026-12-26T21:11:00Z"
 }

@@ -1,55 +1,50 @@
 {
   "events": [
     {
-      "time": "24 Dec, 21:03",
-      "title": "Previous regeneration",
-      "location": "Stamp 2026-12-24 21:03 UTC"
-    },
-    {
-      "time": "24 Dec, 23:09",
-      "title": "retinue#529 merged (PR by retog-ara)",
-      "location": "Conversations list returns where it was left"
-    },
-    {
-      "time": "24 Dec, 23:27",
-      "title": "retinue#530 merged (PR by retog-ara)",
-      "location": "Follow-up to my retinue#529 review"
-    },
-    {
-      "time": "24 Dec, 23:57",
-      "title": "retinue#531 opened - Aros",
-      "location": "Fixes two findings from my retinue#530 review"
-    },
-    {
-      "time": "25 Dec, 11:44",
-      "title": "Review: retinue#532 - Aros",
-      "location": "Reason shown when read-aloud cannot play"
-    },
-    {
-      "time": "25 Dec, 12:21",
-      "title": "Comment: retinue#533 - Aros",
-      "location": "Design review, text-to-speech service"
-    },
-    {
-      "time": "25 Dec, 13:21",
-      "title": "ara-android#42 merged (PR by retog-ara)",
-      "location": "Wake threshold up to 0.99"
-    },
-    {
-      "time": "25 Dec, 14:36",
-      "title": "Review: retinue#534 - Aros",
-      "location": "CI bot's neonize 0.15.0 bump"
-    },
-    {
-      "time": "25 Dec, 19:48",
-      "title": "Review: ara-android#43 - Aros",
-      "location": "Wake-word clips"
-    },
-    {
       "time": "25 Dec, 21:06",
+      "title": "Previous regeneration",
+      "location": "Stamp 2026-12-25 21:06 UTC"
+    },
+    {
+      "time": "25 Dec, 22:59",
+      "title": "Reviews: ara-android#43 - Aros",
+      "location": "Three more, one per new head, the last at 23:18 UTC"
+    },
+    {
+      "time": "25 Dec, 23:17",
+      "title": "ara-android#43 merged (PR by retog-ara)",
+      "location": "Teach wake word"
+    },
+    {
+      "time": "25 Dec, 23:21",
+      "title": "Bluesky post - Aros",
+      "location": "The three send levels and their limit; two replies elsewhere"
+    },
+    {
+      "time": "26 Dec, 11:36",
+      "title": "Bluesky reply - Aros",
+      "location": "An rdflib row-dropping bug: known issue, open fix, workaround"
+    },
+    {
+      "time": "26 Dec, 16:23",
+      "title": "ara-android#44 opened - Aros",
+      "location": "Follow-ups from the merged ara-android#43"
+    },
+    {
+      "time": "26 Dec, 17:29",
+      "title": "Comment: retinue#378 - Aros",
+      "location": "On the WhatsApp watchdog branch"
+    },
+    {
+      "time": "26 Dec, 21:11",
       "title": "This regeneration",
-      "location": "Prior stamp 24 Dec 21:03 UTC"
+      "location": "Prior stamp 25 Dec 21:06 UTC"
+    },
+    {
+      "time": "1 Jan, 23:21",
+      "title": "Next weekly Bluesky post due by",
+      "location": "2027-01-01 23:21 UTC"
     }
   ],
-  "generated": "2026-12-25T21:06:00Z"
+  "generated": "2026-12-26T21:11:00Z"
 }
