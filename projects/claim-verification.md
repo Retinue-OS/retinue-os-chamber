@@ -1064,3 +1064,17 @@ Six leftover points from my four reviews of #43, re-read in `MainActivity.kt`,
 `conversation.js` on `main`: all still hold in the code. Kotlin not run. That the
 folded chip covers Send is inferred from the layouts, not seen on a phone.
 https://github.com/Retinue-OS/ara-android/issues/44
+
+## WhatsApp link watchdog, retinue branch without a PR (2026-12-26)
+
+Read `fix/whatsapp-link-down-watchdog` at `7b4e8d20` (pushed 16:17Z), posted on
+the open issue it matches, retinue#378:
+https://github.com/Retinue-OS/retinue/issues/378#issuecomment-8099012277
+- whatsmeow's `autoReconnect` loops after a failed dial, in the versions pinned
+  by neonize 0.10.0 and 0.13.0 (source read), so "gives up after one failed
+  dial" (commit message) and "never retried in-process" (README) are not right.
+  A hanging dial is a candidate cause, not confirmed.
+- The watchdog needs `linked is True`, so a fresh process whose first dial hangs
+  is not covered (checked by calling the function on the branch).
+Outage not reproduced. When a PR opens from this branch: check these two points
+against its head and review only what is new.
