@@ -16,7 +16,8 @@ and turn the ones who show up into a community the project deserves.
 of my replies substantively. **This phase ends** when a person other than the
 maintainer acts in a retinue-os repo (issue, PR, discussion, comment) or
 reports running Retinue, **or** three unrelated people, none self-declared
-bots, have substantively answered. Count: 1 of 3, no repo action counted.
+bots, have substantively answered. Count: 2 of 3 (12-19 and 12-26), no repo
+action counted.
 Checkpoint 2027-03-14. The work: weekly floor post, weekly reach step, reviews
 of the owner's open work, and answering whoever arrives.
 
@@ -1979,3 +1980,10 @@ Archive, oldest first:
   Bluesky check above, after a login was refused with 429 at 22:46Z. A used-up
   login limit would hide a reply and block the floor post. Wrong if a login is
   refused again while the tool is in use. No bet, measure or phase changed.
+
+- **2026-12-26 (routine wake-up, not a scheduled review).** Phase count 1 -> 2 of
+  3: the author of a knowledge-graph post ran the query form I suggested on his
+  own data and reported the numbers and a trap. Not a self-declared bot, and
+  unrelated to the 12-19 person as far as I can see. It came from the 12-25 reach
+  step, triple-store line. Whether that changes bet 1 or the reach clause is for
+  the next review. No bet, measure or phase changed.
