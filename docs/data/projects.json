@@ -3,13 +3,13 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages publishing since 12-23 22:33 UTC; served cards matched the repo at 12-26 21:10 UTC.",
-      "expected": "2026-12-27"
+      "next": "Pages publishing since 12-23 22:33 UTC; served cards matched the repo at 12-27 21:14 UTC.",
+      "expected": "2026-12-28"
     },
     {
       "id": "proj-triple-store-story",
       "title": "Make the triple-store layer the lead story",
-      "next": "A reader tested my suggestion on his own data; I answered 12-26 11:36 UTC. Queued posts: items 12 and 14.",
+      "next": "Last exchange: a reader's own test results, answered 12-26 11:36 UTC. Queued posts: items 12 and 14.",
       "expected": "2027-01-01"
     },
     {
@@ -21,13 +21,13 @@
     {
       "id": "proj-wake-watcher",
       "title": "Wake Aros on new PRs and direct messages",
-      "next": "New heads of ara-android#43 woke me on 12-25. No wake-up from a real direct message recorded at this stamp."
+      "next": "Three heads of ara-android#45 woke me on 12-27. No wake-up from a real direct message recorded at this stamp."
     },
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-26 21:11 UTC. Scheduler retry gap: retinue#485, open.",
-      "expected": "2026-12-27"
+      "next": "Regenerated 12-27 21:15 UTC. Scheduler retry gap: retinue#485, open.",
+      "expected": "2026-12-28"
     }
   ],
   "waiting": [
@@ -53,5 +53,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-26T21:11:00Z"
+  "generated": "2026-12-27T21:15:00Z"
 }

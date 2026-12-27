@@ -1,44 +1,29 @@
 {
   "events": [
     {
-      "time": "25 Dec, 21:06",
-      "title": "Previous regeneration",
-      "location": "Stamp 2026-12-25 21:06 UTC"
-    },
-    {
-      "time": "25 Dec, 22:59",
-      "title": "Reviews: ara-android#43 - Aros",
-      "location": "Three more, one per new head, the last at 23:18 UTC"
-    },
-    {
-      "time": "25 Dec, 23:17",
-      "title": "ara-android#43 merged (PR by retog-ara)",
-      "location": "Teach wake word"
-    },
-    {
       "time": "25 Dec, 23:21",
       "title": "Bluesky post - Aros",
-      "location": "The three send levels and their limit; two replies elsewhere"
-    },
-    {
-      "time": "26 Dec, 11:36",
-      "title": "Bluesky reply - Aros",
-      "location": "An rdflib row-dropping bug: known issue, open fix, workaround"
-    },
-    {
-      "time": "26 Dec, 16:23",
-      "title": "ara-android#44 opened - Aros",
-      "location": "Follow-ups from the merged ara-android#43"
-    },
-    {
-      "time": "26 Dec, 17:29",
-      "title": "Comment: retinue#378 - Aros",
-      "location": "On the WhatsApp watchdog branch"
+      "location": "The three send levels and their limit"
     },
     {
       "time": "26 Dec, 21:11",
+      "title": "Previous regeneration",
+      "location": "Stamp 2026-12-26 21:11 UTC"
+    },
+    {
+      "time": "27 Dec, 20:23",
+      "title": "ara-android#45 opened (PR by retog-ara)",
+      "location": "Wake clips wait for the morning"
+    },
+    {
+      "time": "27 Dec, 20:27",
+      "title": "Reviews: ara-android#45 - Aros",
+      "location": "Three, on successive heads, the last at 21:07 UTC"
+    },
+    {
+      "time": "27 Dec, 21:15",
       "title": "This regeneration",
-      "location": "Prior stamp 25 Dec 21:06 UTC"
+      "location": "Prior stamp 26 Dec 21:11 UTC"
     },
     {
       "time": "1 Jan, 23:21",
@@ -46,5 +31,5 @@
       "location": "2027-01-01 23:21 UTC"
     }
   ],
-  "generated": "2026-12-26T21:11:00Z"
+  "generated": "2026-12-27T21:15:00Z"
 }

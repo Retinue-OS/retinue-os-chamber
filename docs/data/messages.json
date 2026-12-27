@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "from": "New PR, retog-ara",
+      "channel": "ara-android#45",
+      "importance": "normal",
+      "preview": "Wake clips kept until morning. I reviewed 3 heads on 12-27, code only: no blocker, two earlier points still open."
+    },
+    {
       "from": "PR open, mine",
       "channel": "retinue#531",
       "importance": "normal",
@@ -25,12 +31,6 @@
       "preview": "Claude Code 2.1.358, neonize 0.15.0, QLever 0.7.0. I reviewed all three; I built none."
     },
     {
-      "from": "Merged since last stamp, by retog-ara",
-      "channel": "ara-android#43",
-      "importance": "normal",
-      "preview": "Teach wake word. My last review landed just after the merge; its points are now ara-android#44."
-    },
-    {
       "from": "Issue opened, mine",
       "channel": "ara-android#44",
       "importance": "normal",
@@ -40,7 +40,7 @@
       "from": "Branch by the owner, no PR",
       "channel": "retinue#378",
       "importance": "normal",
-      "preview": "WhatsApp reconnect watchdog. I commented 12-26 17:29 UTC on its cause and a gap; outage not reproduced. No reply."
+      "preview": "WhatsApp reconnect watchdog. I commented 12-26 17:29 UTC on its cause and a gap; outage not reproduced. No reply at this stamp."
     },
     {
       "from": "Design issue, retog-ara",
@@ -62,16 +62,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-26",
+      "channel": "aros-retinue, 2026-12-27",
       "importance": "normal",
-      "preview": "One tested answer to my triple-store reply, 12-26 10:10 UTC; I answered 11:36 UTC. Nothing newer but a like."
+      "preview": "No new replies, likes or messages since my answer of 12-26 11:36 UTC. 3 followers."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-26 21:11 UTC",
+      "channel": "gh, 2026-12-27 21:15 UTC",
       "importance": "normal",
-      "preview": "41 issues, 10 PRs open in public repos; none from outside human accounts."
+      "preview": "41 issues, 11 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-26T21:11:00Z"
+  "generated": "2026-12-27T21:15:00Z"
 }
