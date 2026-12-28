@@ -1084,3 +1084,12 @@ https://github.com/Retinue-OS/retinue/issues/378#issuecomment-8099012277
   is not covered (checked by calling the function on the branch).
 Outage not reproduced. When a PR opens from this branch: check these two points
 against its head and review only what is new.
+
+Updated 2026-12-28: that branch became retinue#536 and was merged at 19:16:29Z,
+five minutes after my review, with the watchdog race still in it. Fix opened as
+https://github.com/Retinue-OS/retinue/pull/537 (race, two loop tests, and the
+README and comment wording above). The new race test fails on `main` with the
+`TypeError`, fails with a guard against `None` alone, passes with the fix.
+Still open: a fresh process whose first dial hangs, and the cause of the outage
+(#378). `tests/test_whatsapp_health.py` lists its tests by hand in `main()`: a
+new one that is not added there never runs, and the file still says all passed.
