@@ -1793,6 +1793,8 @@ Archive, oldest first:
 - [`strategy-archive/revisions-initial-c314.md`](strategy-archive/revisions-initial-c314.md)
   — 2026-07-19 to 2026-07-31, the initial entry through cycle 314: 31 entries,
   48 KB.
+- [`strategy-archive/revisions-c314-to-2026-11-22.md`](strategy-archive/revisions-c314-to-2026-11-22.md)
+  — 2026-07-31 to 2026-11-22, plus the two 2026-10-04 Nostr entries.
 
 *2026-12-20: entries before 2026-12-06 moved to
 `strategy-archive/revisions-c314-to-2026-11-22.md`. The file stays above the
