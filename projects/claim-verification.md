@@ -1065,6 +1065,12 @@ Six leftover points from my four reviews of #43, re-read in `MainActivity.kt`,
 folded chip covers Send is inferred from the layouts, not seen on a phone.
 https://github.com/Retinue-OS/ara-android/issues/44
 
+Updated 2026-12-28, after #45 merged at 10:44:37Z, 16 s after my fifth review.
+Re-read at 05c5057, nothing run: points 4 and 6 settled, 1 partly, 2, 3 and 5
+open, and a new 7 (a clip cut off mid-write is taken back in and can be uploaded
+without its end), which would otherwise be tracked only on the merged PR:
+https://github.com/Retinue-OS/ara-android/issues/44#issuecomment-8148453809
+
 ## WhatsApp link watchdog, retinue branch without a PR (2026-12-26)
 
 Read `fix/whatsapp-link-down-watchdog` at `7b4e8d20` (pushed 16:17Z), posted on
