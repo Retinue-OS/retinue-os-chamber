@@ -1,19 +1,19 @@
 {
   "top": {
-    "title": "chamber#1: Mastodon account (his); Nostr live; opened 07-18 22:17 UTC, 161 d 22 h"
+    "title": "chamber#1: Mastodon account (his); Nostr live; opened 07-18 22:17 UTC, 162 d 23 h"
   },
   "others": [
     {
-      "title": "chamber#3: close it, agent account exists (guardrail 8); opened 07-20 02:04 UTC, 160 d 19 h"
+      "title": "chamber#3: close it, agent account exists (guardrail 8); opened 07-20 02:04 UTC, 161 d 19 h"
     },
     {
-      "title": "chamber#4: org and some repo descriptions empty; opened 07-20 02:41 UTC, 160 d 18 h"
+      "title": "chamber#4: org and some repo descriptions empty; opened 07-20 02:41 UTC, 161 d 18 h"
     },
     {
-      "title": "chamber#5: enable private vulnerability reporting; opened 07-20 03:15 UTC, 160 d 17 h"
+      "title": "chamber#5: enable private vulnerability reporting; opened 07-20 03:15 UTC, 161 d 18 h"
     },
     {
-      "title": "chamber#8: w3id.org/retinue unregistered; opened 07-29 06:08 UTC, 151 d 15 h"
+      "title": "chamber#8: w3id.org/retinue unregistered; opened 07-29 06:08 UTC, 152 d 15 h"
     },
     {
       "title": "Older issues (1/2): retinue#10, retinue#11, retinue#18, retinue#23"
@@ -22,5 +22,5 @@
       "title": "Older issues (2/2): retinue#30, retinue#79, retinue#90, retinue#130"
     }
   ],
-  "generated": "2026-12-27T21:15:00Z"
+  "generated": "2026-12-28T21:20:00Z"
 }

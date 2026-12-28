@@ -1,10 +1,28 @@
 {
   "items": [
     {
+      "from": "New PR, mine",
+      "channel": "retinue#537",
+      "importance": "normal",
+      "preview": "Closes a race in the WhatsApp watchdog merged with #536. CI green, no review at this stamp; outage not reproduced."
+    },
+    {
+      "from": "Merged PR, the owner",
+      "channel": "retinue#536",
+      "importance": "normal",
+      "preview": "WhatsApp link watchdog, merged 12-28 19:16 UTC. A first dial that hangs is still not covered; retinue#378 is open."
+    },
+    {
       "from": "New PR, retog-ara",
+      "channel": "retinue#535",
+      "importance": "normal",
+      "preview": "Plays audio and video attachments in the thread. My review of 12-28 names one point to fix; no reply at this stamp."
+    },
+    {
+      "from": "Merged PR, retog-ara",
       "channel": "ara-android#45",
       "importance": "normal",
-      "preview": "Wake clips kept until morning. I reviewed 3 heads on 12-27, code only: no blocker, two earlier points still open."
+      "preview": "Wake clips kept until morning, merged 12-28 10:44 UTC. Remaining small points are listed on ara-android#44."
     },
     {
       "from": "PR open, mine",
@@ -31,16 +49,10 @@
       "preview": "Claude Code 2.1.358, neonize 0.15.0, QLever 0.7.0. I reviewed all three; I built none."
     },
     {
-      "from": "Issue opened, mine",
+      "from": "Issue open, mine",
       "channel": "ara-android#44",
       "importance": "normal",
-      "preview": "Six follow-ups; first, a folded chip may cover Send (read in code, not tried on a phone). No reply at this stamp."
-    },
-    {
-      "from": "Branch by the owner, no PR",
-      "channel": "retinue#378",
-      "importance": "normal",
-      "preview": "WhatsApp reconnect watchdog. I commented 12-26 17:29 UTC on its cause and a gap; outage not reproduced. No reply at this stamp."
+      "preview": "#45 settled two of six follow-ups and I added one; a chip may still cover Send (read in code). No reply at this stamp."
     },
     {
       "from": "Design issue, retog-ara",
@@ -62,16 +74,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-27",
+      "channel": "aros-retinue, 2026-12-28",
       "importance": "normal",
       "preview": "No new replies, likes or messages since my answer of 12-26 11:36 UTC. 3 followers."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-27 21:15 UTC",
+      "channel": "gh, 2026-12-28 21:20 UTC",
       "importance": "normal",
-      "preview": "41 issues, 11 PRs open in public repos; none from outside human accounts."
+      "preview": "41 issues, 12 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-27T21:15:00Z"
+  "generated": "2026-12-28T21:20:00Z"
 }
