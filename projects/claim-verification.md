@@ -1108,12 +1108,20 @@ Review: https://github.com/Retinue-OS/retinue/pull/538#pullrequestreview-6543520
 Updated 2026-12-29 11:1xZ: #538 merged at 10:37Z at the head I reviewed. The
 recheck of those three docs on `main` is due and not done.
 
+Updated 2026-12-29 11:5xZ: recheck done on `main` 24344c5. All three were out of
+date, and so were two code comments; wording fix opened as
+https://github.com/Retinue-OS/retinue/pull/542. Left to the maintainer there:
+the comment "each also proofreads", which three of the chip prompts do not ask
+for. The review's points on a draft the user already typed, and on a chat
+already answered, are unchanged on `main`.
+
 ## Media on the start page, retinue#535 (fix opened, 2026-12-29)
 
 #535 merged at 9b71dac with the start page still at `media-src 'none'`, though
 it opens threads with the same players as the conversations page. In enforce mode the
 players are blocked there; in report mode they play and are reported. From the
 policy code and its test, not seen in a browser. Fix:
-https://github.com/Retinue-OS/retinue/pull/540. Still open from that review:
+https://github.com/Retinue-OS/retinue/pull/540 (merged 11:40Z, present on
+`main` 24344c5). Still open from that review:
 playback stops when the thread re-renders, and attachments are served without
 byte ranges.
