@@ -1135,3 +1135,13 @@ whole field. Fix: https://github.com/Retinue-OS/ara-android/pull/47.
 Still open from that review: a `null` or short read after the cursor passes as
 the field's end (a replace then leaves the rest behind it), and a field that was
 read and is empty is sent as no field.
+
+## Migrating a chamber without rdflib, retinue#543 (fix opened, 2026-12-29)
+
+#543 merged 14:21Z at b95064a with two points of my review open. On `main`
+cf7eec1, `migrate-projects.py` removes a chamber's own `md` converter without
+comparing predicates when `rdflib` is missing, and the image does not install
+it; reproduced on a scratch chamber. A log starting `# Log 2026-12-01` lost
+that date. Fix: https://github.com/Retinue-OS/retinue/pull/544 (image not
+built). Still open from that review: links to a project directory
+(`projects/a/`) are not re-pointed.
