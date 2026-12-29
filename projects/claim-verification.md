@@ -1145,3 +1145,12 @@ it; reproduced on a scratch chamber. A log starting `# Log 2026-12-01` lost
 that date. Fix: https://github.com/Retinue-OS/retinue/pull/544 (image not
 built). Still open from that review: links to a project directory
 (`projects/a/`) are not re-pointed.
+
+## Keyboard undo and the replace target, ara-android#39 (fix opened, 2026-12-29)
+
+#39 merged 15:42Z at 6d769dd, the head I reviewed, with both findings open. From
+the code, not tried on a device: undo after a paste dropped the replace target,
+so *Type it in* inserted Ara's edit instead of replacing the field's text. Fix:
+https://github.com/Retinue-OS/ara-android/pull/48. Left to the maintainer there:
+chamber apps' fields also get the narrow row, though nothing guarantees them a
+microphone.
