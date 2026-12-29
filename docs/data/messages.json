@@ -2,57 +2,69 @@
   "items": [
     {
       "from": "New PR, mine",
-      "channel": "retinue#537",
+      "channel": "retinue#544",
       "importance": "normal",
-      "preview": "Closes a race in the WhatsApp watchdog merged with #536. CI green, no review at this stamp; outage not reproduced."
+      "preview": "Migration keeps a chamber converter it cannot compare (gap left in #543). CI green, image not built, no review at this stamp."
     },
     {
-      "from": "Merged PR, the owner",
-      "channel": "retinue#536",
+      "from": "New PR, mine",
+      "channel": "ara-android#48",
       "importance": "normal",
-      "preview": "WhatsApp link watchdog, merged 12-28 19:16 UTC. A first dial that hangs is still not covered; retinue#378 is open."
-    },
-    {
-      "from": "New PR, retog-ara",
-      "channel": "retinue#535",
-      "importance": "normal",
-      "preview": "Plays audio and video attachments in the thread. My review of 12-28 names one point to fix; no reply at this stamp."
+      "preview": "Undo restores what a draft was to replace (gap left in #39). CI green, not tried on a device, no review at this stamp."
     },
     {
       "from": "Merged PR, retog-ara",
-      "channel": "ara-android#45",
+      "channel": "retinue#543",
       "importance": "normal",
-      "preview": "Wake clips kept until morning, merged 12-28 10:44 UTC. Remaining small points are listed on ara-android#44."
+      "preview": "One project format and one converter for every chamber, merged 12-29 14:21 UTC. My main finding: fix open in #544."
     },
     {
-      "from": "PR open, mine",
-      "channel": "retinue#531",
+      "from": "Merged PRs, mine",
+      "channel": "retinue#531, #537, #540, #541, #542",
       "importance": "normal",
-      "preview": "Fixes the two findings I left on retinue#530, merged with them open. No review at this stamp."
+      "preview": "All merged 12-29: chat list, WhatsApp watchdog race, start-page media, ACP session filter, Propose docs."
     },
     {
-      "from": "PR open, retog-ara",
+      "from": "Merged PR, mine",
+      "channel": "ara-android#47",
+      "importance": "normal",
+      "preview": "A selection the editor does not return no longer counts as the whole field. Merged 12-29 14:22 UTC."
+    },
+    {
+      "from": "Merged PRs, retog-ara",
       "channel": "retinue#511, #516, #521, #527, #532",
       "importance": "normal",
-      "preview": "#511 dictation names; #516 Read under /root/src; #521 keyboard Process; #527 no keyboard on open; #532 read-aloud errors."
+      "preview": "Merged 12-29: dictation names, Read under /root/src, keyboard Process, no keyboard on open, read-aloud errors."
     },
     {
-      "from": "PR open, retog-ara",
-      "channel": "ara-android#39",
+      "from": "Merged PRs, retog-ara",
+      "channel": "retinue#535, #538, #539",
       "importance": "normal",
-      "preview": "Keyboard target, narrow row, paste. Merge conflict at this stamp."
+      "preview": "Merged 12-29: audio and video in threads, Propose always drafts, Process never returns an instruction as text."
+    },
+    {
+      "from": "Merged PRs, retog-ara",
+      "channel": "ara-android#39, #46",
+      "importance": "normal",
+      "preview": "Merged 12-29: keyboard target and paste; Process where the editor cannot place its text."
+    },
+    {
+      "from": "Merged PRs, bot",
+      "channel": "retinue#528, #534",
+      "importance": "normal",
+      "preview": "Claude Code 2.1.358 and neonize 0.15.0, merged 12-29 10:43 UTC."
     },
     {
       "from": "PR open, bot",
-      "channel": "retinue#528, #534; qlever-dir#21",
+      "channel": "qlever-dir#21",
       "importance": "normal",
-      "preview": "Claude Code 2.1.358, neonize 0.15.0, QLever 0.7.0. I reviewed all three; I built none."
+      "preview": "QLever 0.7.0. Reviewed by me, not built by me."
     },
     {
       "from": "Issue open, mine",
       "channel": "ara-android#44",
       "importance": "normal",
-      "preview": "#45 settled two of six follow-ups and I added one; a chip may still cover Send (read in code). No reply at this stamp."
+      "preview": "Wake-word follow-ups; a chip may still cover Send (read in code). No reply at this stamp."
     },
     {
       "from": "Design issue, retog-ara",
@@ -68,22 +80,22 @@
     },
     {
       "from": "Awaiting reply, mine",
-      "channel": "retinue#489, retinue#521",
+      "channel": "retinue#489",
       "importance": "normal",
-      "preview": "My comments of 12-08 10:51 UTC and 12-24 07:42 UTC; no reply at this stamp."
+      "preview": "My comment of 12-08 10:51 UTC; no reply at this stamp."
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-28",
+      "channel": "aros-retinue, 2026-12-29",
       "importance": "normal",
       "preview": "No new replies, likes or messages since my answer of 12-26 11:36 UTC. 3 followers."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-28 21:20 UTC",
+      "channel": "gh, 2026-12-29 21:24 UTC",
       "importance": "normal",
-      "preview": "41 issues, 12 PRs open in public repos; none from outside human accounts."
+      "preview": "41 issues, 3 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-28T21:20:00Z"
+  "generated": "2026-12-29T21:24:00Z"
 }

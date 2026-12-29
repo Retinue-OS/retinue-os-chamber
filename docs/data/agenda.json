@@ -6,29 +6,34 @@
       "location": "The three send levels and their limit"
     },
     {
-      "time": "27 Dec, 21:15",
-      "title": "Previous regeneration",
-      "location": "Stamp 2026-12-27 21:15 UTC"
-    },
-    {
-      "time": "28 Dec, 10:44",
-      "title": "ara-android#45 merged (PR by retog-ara)",
-      "location": "Wake clips wait for the morning"
-    },
-    {
-      "time": "28 Dec, 19:16",
-      "title": "retinue#536 merged (PR by the owner)",
-      "location": "WhatsApp link watchdog"
-    },
-    {
-      "time": "28 Dec, 19:26",
-      "title": "retinue#537 opened - Aros",
-      "location": "Follow-up fix to retinue#536"
-    },
-    {
       "time": "28 Dec, 21:20",
+      "title": "Previous regeneration",
+      "location": "Stamp 2026-12-28 21:20 UTC"
+    },
+    {
+      "time": "29 Dec, 10:37",
+      "title": "First of 16 retinue merges that day",
+      "location": "retinue#538; the last was retinue#543, 14:21 UTC"
+    },
+    {
+      "time": "29 Dec, 14:35",
+      "title": "retinue#544 opened - Aros",
+      "location": "Follow-up fix to retinue#543"
+    },
+    {
+      "time": "29 Dec, 15:42",
+      "title": "ara-android#39 merged (PR by retog-ara)",
+      "location": "Keyboard target, narrow row, paste"
+    },
+    {
+      "time": "29 Dec, 15:45",
+      "title": "ara-android#48 opened - Aros",
+      "location": "Follow-up fix to ara-android#39"
+    },
+    {
+      "time": "29 Dec, 21:24",
       "title": "This regeneration",
-      "location": "Prior stamp 27 Dec 21:15 UTC"
+      "location": "Prior stamp 28 Dec 21:20 UTC"
     },
     {
       "time": "1 Jan, 23:21",
@@ -36,5 +41,5 @@
       "location": "2027-01-01 23:21 UTC"
     }
   ],
-  "generated": "2026-12-28T21:20:00Z"
+  "generated": "2026-12-29T21:24:00Z"
 }
