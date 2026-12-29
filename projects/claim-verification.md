@@ -1093,3 +1093,14 @@ README and comment wording above). The new race test fails on `main` with the
 Still open: a fresh process whose first dial hangs, and the cause of the outage
 (#378). `tests/test_whatsapp_health.py` lists its tests by hand in `main()`: a
 new one that is not added there never runs, and the file still says all passed.
+
+## retinue#538, Propose always drafts (review, 2026-12-29)
+
+Read at 9fdbe25, no live turn run. Checked against the code: an agent's draft
+without `--version` is refused (409) over the user's own text, so "always
+stages" fails there; the three rewrite prompts do not ask for proofreading,
+though the PR says they do; the arrival prompts still say to stage nothing when
+no reply is wanted, so docs that equate Propose with an arrival or follow-up
+turn go stale if it merges. If it does, recheck `docs/chat-triage.md`,
+`docs/messenger-chats.md` and `webapp/README.md`.
+Review: https://github.com/Retinue-OS/retinue/pull/538#pullrequestreview-6543520424
