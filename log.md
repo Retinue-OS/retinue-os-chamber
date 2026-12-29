@@ -498,3 +498,7 @@ Note for the next run: `tests/test_web_gateway_keyboard_process.py` fails in thi
 Wake-up 2026-12-29 11:2xZ (event-driven, dispatched for one pull request head). No posts elsewhere.
 - retinue#511 at 3b3f1c5: merge of `main` only, the PR's own changes are the same as at ebe1ce5, its test file passes; the two optional notes still open; CI was still pending at 11:26Z: https://github.com/Retinue-OS/retinue/pull/511#pullrequestreview-6544088796
 No survey, delivery check, Bluesky or Nostr check this time. GUARDRAILS.md read in full, strategy.md only in part (opening, standing checks); brand/positioning.md not read. Nothing for the owner.
+
+Wake-up 2026-12-29 11:4xZ (event-driven, dispatched for one pull request head). No posts elsewhere.
+- retinue#539 at 4625cb8, comment review: my three earlier points settled (tolerant marker, 422 documented, `main` with #521 merged in), its test file passes, no model run; one optional note on the wording shown for an empty field; CI was still pending at 11:42Z: https://github.com/Retinue-OS/retinue/pull/539#pullrequestreview-6544267298
+No survey, delivery check, Bluesky or Nostr check this time. GUARDRAILS.md read in full, strategy.md only in part (opening, standing checks); brand/positioning.md not read. Nothing for the owner.
