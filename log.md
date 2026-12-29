@@ -485,3 +485,5 @@ Wake-up 2026-12-29 10:4xZ (event-driven, three new PR heads). Three comment revi
 - retinue#521 at 77b2c96: earlier point fixed, two points on the prompt wording (from reading, no model run): https://github.com/Retinue-OS/retinue/pull/521#pullrequestreview-6543669911
 - retinue#535 at 9b71dac: docs typo only; the start-page media policy point still open: https://github.com/Retinue-OS/retinue/pull/535#pullrequestreview-6543670447
 #511 and #521 conflict with each other in one test file (trial merge). No survey, delivery check, Bluesky or Nostr check this time. GUARDRAILS.md read in full, strategy.md only in part (opening, standing checks); brand/positioning.md not read. Nothing for the owner.
+
+Wake-up 2026-12-29 11:0xZ (routine wake-up, dispatched; record started before the work is finished). One pickup: retinue#535 merged at 10:54Z with my "fix before merging" point open (the start page opens threads, its policy still has `media-src 'none'`). Confirmed on `main` f38e2ea; opening a fix from branch fix/start-page-media-policy. If no PR link follows here, look for that branch.
