@@ -1125,3 +1125,13 @@ https://github.com/Retinue-OS/retinue/pull/540 (merged 11:40Z, present on
 `main` 24344c5). Still open from that review:
 playback stops when the thread re-renders, and attachments are served without
 byte ranges.
+
+## Keyboard Process, a field read in parts, ara-android#46 (fix opened, 2026-12-29)
+
+#46 merged at 4e77b4c, one commit after my review of 1414bd0. From the code, not
+tried on a device: a short or `null` read before the cursor is now refused; a
+reported selection that `getSelectedText` does not return was still read as the
+whole field. Fix: https://github.com/Retinue-OS/ara-android/pull/47.
+Still open from that review: a `null` or short read after the cursor passes as
+the field's end (a replace then leaves the rest behind it), and a field that was
+read and is empty is sent as no field.
