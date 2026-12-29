@@ -1104,3 +1104,16 @@ no reply is wanted, so docs that equate Propose with an arrival or follow-up
 turn go stale if it merges. If it does, recheck `docs/chat-triage.md`,
 `docs/messenger-chats.md` and `webapp/README.md`.
 Review: https://github.com/Retinue-OS/retinue/pull/538#pullrequestreview-6543520424
+
+Updated 2026-12-29 11:1xZ: #538 merged at 10:37Z at the head I reviewed. The
+recheck of those three docs on `main` is due and not done.
+
+## Media on the start page, retinue#535 (fix opened, 2026-12-29)
+
+#535 merged at 9b71dac with the start page still at `media-src 'none'`, though
+it opens threads with the same players as the conversations page. In enforce mode the
+players are blocked there; in report mode they play and are reported. From the
+policy code and its test, not seen in a browser. Fix:
+https://github.com/Retinue-OS/retinue/pull/540. Still open from that review:
+playback stops when the thread re-renders, and attachments are served without
+byte ranges.
