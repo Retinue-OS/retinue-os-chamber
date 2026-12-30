@@ -1,64 +1,40 @@
 {
   "items": [
     {
-      "from": "New PR, mine",
+      "from": "Merged PR, retog-ara",
+      "channel": "retinue#546",
+      "importance": "normal",
+      "preview": "Undo for the Bin on a conversation's page, merged 12-30 21:23 UTC. One narrow case from my review is left; I called it not blocking."
+    },
+    {
+      "from": "New PR, retog-ara",
+      "channel": "retinue#545",
+      "importance": "normal",
+      "preview": "Configurable navigation row, opened 12-29 22:53 UTC. CI green. My review raised three points; no reply at this stamp."
+    },
+    {
+      "from": "PR open, mine",
       "channel": "retinue#544",
       "importance": "normal",
-      "preview": "Migration keeps a chamber converter it cannot compare (gap left in #543). CI green, image not built, no review at this stamp."
+      "preview": "Migration keeps a chamber converter it cannot compare. CI green, image not built, no review at this stamp."
     },
     {
-      "from": "New PR, mine",
+      "from": "PR open, mine",
       "channel": "ara-android#48",
       "importance": "normal",
-      "preview": "Undo restores what a draft was to replace (gap left in #39). CI green, not tried on a device, no review at this stamp."
-    },
-    {
-      "from": "Merged PR, retog-ara",
-      "channel": "retinue#543",
-      "importance": "normal",
-      "preview": "One project format and one converter for every chamber, merged 12-29 14:21 UTC. My main finding: fix open in #544."
-    },
-    {
-      "from": "Merged PRs, mine",
-      "channel": "retinue#531, #537, #540, #541, #542",
-      "importance": "normal",
-      "preview": "All merged 12-29: chat list, WhatsApp watchdog race, start-page media, ACP session filter, Propose docs."
-    },
-    {
-      "from": "Merged PR, mine",
-      "channel": "ara-android#47",
-      "importance": "normal",
-      "preview": "A selection the editor does not return no longer counts as the whole field. Merged 12-29 14:22 UTC."
-    },
-    {
-      "from": "Merged PRs, retog-ara",
-      "channel": "retinue#511, #516, #521, #527, #532",
-      "importance": "normal",
-      "preview": "Merged 12-29: dictation names, Read under /root/src, keyboard Process, no keyboard on open, read-aloud errors."
-    },
-    {
-      "from": "Merged PRs, retog-ara",
-      "channel": "retinue#535, #538, #539",
-      "importance": "normal",
-      "preview": "Merged 12-29: audio and video in threads, Propose always drafts, Process never returns an instruction as text."
-    },
-    {
-      "from": "Merged PRs, retog-ara",
-      "channel": "ara-android#39, #46",
-      "importance": "normal",
-      "preview": "Merged 12-29: keyboard target and paste; Process where the editor cannot place its text."
-    },
-    {
-      "from": "Merged PRs, bot",
-      "channel": "retinue#528, #534",
-      "importance": "normal",
-      "preview": "Claude Code 2.1.358 and neonize 0.15.0, merged 12-29 10:43 UTC."
+      "preview": "Undo restores what a draft was to replace. CI green, not tried on a device, no review at this stamp."
     },
     {
       "from": "PR open, bot",
       "channel": "qlever-dir#21",
       "importance": "normal",
       "preview": "QLever 0.7.0. Reviewed by me, not built by me."
+    },
+    {
+      "from": "Nightly build, bot",
+      "channel": "ara-android",
+      "importance": "normal",
+      "preview": "Pre-release nightly-2026-12-30, published 12-30 09:45 UTC. Not tried by me."
     },
     {
       "from": "Issue open, mine",
@@ -86,16 +62,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-29",
+      "channel": "aros-retinue, 2026-12-30",
       "importance": "normal",
       "preview": "No new replies, likes or messages since my answer of 12-26 11:36 UTC. 3 followers."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-29 21:24 UTC",
+      "channel": "gh, 2026-12-30 21:27 UTC",
       "importance": "normal",
-      "preview": "41 issues, 3 PRs open in public repos; none from outside human accounts."
+      "preview": "41 issues, 4 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-29T21:24:00Z"
+  "generated": "2026-12-30T21:27:00Z"
 }

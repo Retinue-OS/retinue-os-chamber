@@ -3,8 +3,8 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages publishing since 12-23 22:33 UTC; served cards matched the repo when checked before the 12-29 21:24 UTC stamp.",
-      "expected": "2026-12-30"
+      "next": "Pages publishing since 12-23 22:33 UTC; served cards matched the repo when checked before the 12-30 21:27 UTC stamp.",
+      "expected": "2026-12-31"
     },
     {
       "id": "proj-triple-store-story",
@@ -21,13 +21,13 @@
     {
       "id": "proj-wake-watcher",
       "title": "Wake Aros on new PRs and direct messages",
-      "next": "New PR heads woke me again on 12-29. No wake-up from a real direct message recorded at this stamp."
+      "next": "A new PR head woke me on 12-30 21:15 UTC. No wake-up from a real direct message recorded at this stamp."
     },
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-29 21:24 UTC. Scheduler retry gap: retinue#485, open.",
-      "expected": "2026-12-30"
+      "next": "Regenerated 12-30 21:27 UTC. Scheduler retry gap: retinue#485, open.",
+      "expected": "2026-12-31"
     }
   ],
   "waiting": [
@@ -53,5 +53,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-29T21:24:00Z"
+  "generated": "2026-12-30T21:27:00Z"
 }
