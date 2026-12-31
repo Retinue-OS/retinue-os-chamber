@@ -6,34 +6,24 @@
       "location": "The three send levels and their limit"
     },
     {
-      "time": "29 Dec, 21:24",
+      "time": "30 Dec, 21:27",
       "title": "Previous regeneration",
-      "location": "Stamp 2026-12-29 21:24 UTC"
+      "location": "Stamp 2026-12-30 21:27 UTC"
     },
     {
-      "time": "29 Dec, 22:53",
-      "title": "retinue#545 opened (PR by retog-ara)",
-      "location": "Configurable navigation row; reviewed by Aros 22:56 UTC"
+      "time": "31 Dec, 00:06",
+      "title": "Last review of retinue#545 - Aros",
+      "location": "At the head that was merged; earlier heads reviewed 29 and 30 Dec"
     },
     {
-      "time": "29 Dec, 22:54",
-      "title": "retinue#546 opened (PR by retog-ara)",
-      "location": "Undo for the Bin; reviewed by Aros 22:56 UTC and 30 Dec 21:18 UTC"
-    },
-    {
-      "time": "30 Dec, 09:45",
-      "title": "ara-android nightly published",
-      "location": "Pre-release nightly-2026-12-30"
-    },
-    {
-      "time": "30 Dec, 21:23",
-      "title": "retinue#546 merged (PR by retog-ara)",
+      "time": "31 Dec, 00:17",
+      "title": "retinue#545 merged (PR by retog-ara)",
       "location": "The one merge in the org's public repos since the prior stamp"
     },
     {
-      "time": "30 Dec, 21:27",
+      "time": "31 Dec, 21:31",
       "title": "This regeneration",
-      "location": "Prior stamp 29 Dec 21:24 UTC"
+      "location": "Prior stamp 30 Dec 21:27 UTC"
     },
     {
       "time": "1 Jan, 23:21",
@@ -41,5 +31,5 @@
       "location": "2027-01-01 23:21 UTC"
     }
   ],
-  "generated": "2026-12-30T21:27:00Z"
+  "generated": "2026-12-31T21:31:00Z"
 }

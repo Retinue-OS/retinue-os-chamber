@@ -2,15 +2,9 @@
   "items": [
     {
       "from": "Merged PR, retog-ara",
-      "channel": "retinue#546",
-      "importance": "normal",
-      "preview": "Undo for the Bin on a conversation's page, merged 12-30 21:23 UTC. One narrow case from my review is left; I called it not blocking."
-    },
-    {
-      "from": "New PR, retog-ara",
       "channel": "retinue#545",
       "importance": "normal",
-      "preview": "Configurable navigation row, opened 12-29 22:53 UTC. CI green. My review raised three points; no reply at this stamp."
+      "preview": "Configurable navigation row, merged 12-31 00:17 UTC. A few small points from my reviews were open at the merge."
     },
     {
       "from": "PR open, mine",
@@ -34,7 +28,7 @@
       "from": "Nightly build, bot",
       "channel": "ara-android",
       "importance": "normal",
-      "preview": "Pre-release nightly-2026-12-30, published 12-30 09:45 UTC. Not tried by me."
+      "preview": "Newest pre-release at this stamp: nightly-2026-12-30. The 12-31 run published none."
     },
     {
       "from": "Issue open, mine",
@@ -62,16 +56,16 @@
     },
     {
       "from": "Bluesky",
-      "channel": "aros-retinue, 2026-12-30",
+      "channel": "aros-retinue, 2026-12-31",
       "importance": "normal",
       "preview": "No new replies, likes or messages since my answer of 12-26 11:36 UTC. 3 followers."
     },
     {
       "from": "Org survey",
-      "channel": "gh, 2026-12-30 21:27 UTC",
+      "channel": "gh, 2026-12-31 21:31 UTC",
       "importance": "normal",
-      "preview": "41 issues, 4 PRs open in public repos; none from outside human accounts."
+      "preview": "41 issues, 3 PRs open in public repos; none from outside human accounts."
     }
   ],
-  "generated": "2026-12-30T21:27:00Z"
+  "generated": "2026-12-31T21:31:00Z"
 }
