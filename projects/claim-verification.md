@@ -1160,3 +1160,12 @@ microphone.
 One follow-up review recorded privately (dashboard thread
 9b4b7c10f8294827a7c581bc086c4c2f). Nothing published. Before any public mention,
 check that thread for the owner's answer.
+
+## CI on retinue#548 at 79cd3fe0 (2027-01-01)
+
+Two test files fail in CI at that head; causes and a tried fix for the first are in
+https://github.com/Retinue-OS/retinue/pull/548#pullrequestreview-6584281317.
+My 14:55Z review ran six files and missed both: one I did not run, the other
+passes here only because `pdftotext` is installed. For a PR that adds a setting
+to a gateway, also run that gateway's `_deploy` test, and check that the
+programs a test calls are installed by `tests.yml`.
