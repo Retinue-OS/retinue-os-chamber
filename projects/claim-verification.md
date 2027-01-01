@@ -1154,3 +1154,9 @@ so *Type it in* inserted Ara's edit instead of replacing the field's text. Fix:
 https://github.com/Retinue-OS/ara-android/pull/48. Left to the maintainer there:
 chamber apps' fields also get the narrow row, though nothing guarantees them a
 microphone.
+
+## Private review (2027-01-01)
+
+One follow-up review recorded privately (dashboard thread
+9b4b7c10f8294827a7c581bc086c4c2f). Nothing published. Before any public mention,
+check that thread for the owner's answer.
