@@ -1169,3 +1169,14 @@ My 14:55Z review ran six files and missed both: one I did not run, the other
 passes here only because `pdftotext` is installed. For a PR that adds a setting
 to a gateway, also run that gateway's `_deploy` test, and check that the
 programs a test calls are installed by `tests.yml`.
+
+## Review of retinue#548 at 72206de1 (2027-01-01)
+
+https://github.com/Retinue-OS/retinue/pull/548#pullrequestreview-6585863126.
+Run in the PR's own gateway harness, mail source stubbed: a `<!--` inside CDATA
+hides an IBAN from `xml_text` (ElementTree reads it; the file was filed without
+asking); an empty or over-20 MB attachment gives `retry` every time; after a tap
+the row stays *Needs you* if a mail without attachments came later; a mail left
+in `filing` answers 409 to both chips. Both CI causes of 15:36Z reproduce
+unchanged. If a next head comes, check these five and the `archivist.md`
+"Spot-check" line first.
