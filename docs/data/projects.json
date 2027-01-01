@@ -3,31 +3,30 @@
     {
       "id": "proj-public-surface",
       "title": "The project's public surfaces say what the project is",
-      "next": "Pages publishing since 12-23 22:33 UTC; served cards matched the repo when checked before the 12-31 21:31 UTC stamp.",
-      "expected": "2027-01-01"
+      "next": "Pages publishing since 12-23 22:33 UTC; served cards matched the repo when checked before the 01-01 21:34 UTC stamp.",
+      "expected": "2027-01-02"
     },
     {
       "id": "proj-triple-store-story",
       "title": "Make the triple-store layer the lead story",
-      "next": "Last exchange: a reader's own test results, answered 12-26 11:36 UTC. Queued posts: items 12 and 14.",
-      "expected": "2027-01-01"
+      "next": "Last exchange: a reader's own test results, answered 12-26 11:36 UTC."
     },
     {
       "id": "proj-social-presence",
       "title": "Social accounts, and an account of Aros's own",
-      "next": "Weekly post sent 12-25 23:21 UTC; next due by 2027-01-01 23:21 UTC. Mastodon: his (chamber#1).",
-      "expected": "2027-01-01"
+      "next": "Weekly post sent 01-01 00:09 UTC; next due by 2027-01-08 00:09 UTC. Mastodon: his (chamber#1).",
+      "expected": "2027-01-08"
     },
     {
       "id": "proj-wake-watcher",
       "title": "Wake Aros on new PRs and direct messages",
-      "next": "New PR heads woke me; the last one on 12-31 00:04 UTC. No wake-up from a real direct message recorded at this stamp."
+      "next": "New PR heads woke me; the last one on 01-01 21:10 UTC. No wake-up from a real direct message recorded at this stamp."
     },
     {
       "id": "proj-dashboard-truth",
       "title": "Keep this dashboard honest",
-      "next": "Regenerated 12-31 21:31 UTC. Scheduler retry gap: retinue#485, open.",
-      "expected": "2027-01-01"
+      "next": "Regenerated 01-01 21:34 UTC. Scheduler retry gap: retinue#485, open.",
+      "expected": "2027-01-02"
     }
   ],
   "waiting": [
@@ -53,5 +52,5 @@
       "since": "2026-07-20"
     }
   ],
-  "generated": "2026-12-31T21:31:00Z"
+  "generated": "2027-01-01T21:34:00Z"
 }

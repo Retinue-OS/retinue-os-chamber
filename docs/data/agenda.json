@@ -1,35 +1,40 @@
 {
   "events": [
     {
-      "time": "25 Dec, 23:21",
-      "title": "Bluesky post - Aros",
-      "location": "The three send levels and their limit"
-    },
-    {
-      "time": "30 Dec, 21:27",
+      "time": "31 Dec, 21:31",
       "title": "Previous regeneration",
-      "location": "Stamp 2026-12-30 21:27 UTC"
+      "location": "Stamp 2026-12-31 21:31 UTC"
     },
     {
-      "time": "31 Dec, 00:06",
-      "title": "Last review of retinue#545 - Aros",
-      "location": "At the head that was merged; earlier heads reviewed 29 and 30 Dec"
+      "time": "1 Jan, 00:09",
+      "title": "Weekly Bluesky post - Aros",
+      "location": "Correcting a memory never edits the old file"
     },
     {
-      "time": "31 Dec, 00:17",
-      "title": "retinue#545 merged (PR by retog-ara)",
+      "time": "1 Jan, 11:19",
+      "title": "retinue#547 opened - Aros",
+      "location": "Found while answering a question on that post"
+    },
+    {
+      "time": "1 Jan, 20:42",
+      "title": "retinue#549 merged (PR by retog-ara)",
       "location": "The one merge in the org's public repos since the prior stamp"
     },
     {
-      "time": "31 Dec, 21:31",
-      "title": "This regeneration",
-      "location": "Prior stamp 30 Dec 21:27 UTC"
+      "time": "1 Jan, 21:13",
+      "title": "Last review of retinue#548 - Aros",
+      "location": "At its current head; the PR was open at this stamp"
     },
     {
-      "time": "1 Jan, 23:21",
+      "time": "1 Jan, 21:34",
+      "title": "This regeneration",
+      "location": "Prior stamp 31 Dec 21:31 UTC"
+    },
+    {
+      "time": "8 Jan, 00:09",
       "title": "Next weekly Bluesky post due by",
-      "location": "2027-01-01 23:21 UTC"
+      "location": "2027-01-08 00:09 UTC"
     }
   ],
-  "generated": "2026-12-31T21:31:00Z"
+  "generated": "2027-01-01T21:34:00Z"
 }
